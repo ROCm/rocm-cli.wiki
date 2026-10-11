@@ -2,24 +2,24 @@
 
 _Overwritten by the nightly workflow; do not edit by hand._
 
-- Run: [127](https://github.com/ROCm/rocm-cli/actions/runs/37892961900)
-- Commit: [`2c37f5bcb9e7`](https://github.com/ROCm/rocm-cli/commit/2c37f5bcb9e7065d12282697a45e5cbf33aa411c)
-- Date: 2026-10-10 06:21 UTC
+- Run: [128](https://github.com/ROCm/rocm-cli/actions/runs/38030450324)
+- Commit: [`c1c2aeb3d7c5`](https://github.com/ROCm/rocm-cli/commit/c1c2aeb3d7c57f350c2b127de9aa88317384a812)
+- Date: 2026-10-11 06:19 UTC
 
 ## E2E consolidated report
 
 | Platform | OS | Total | Pass | Fail | Skip | Xfail | Status |
 |---|---|--:|--:|--:|--:|--:|:--|
 | MI300X (release)<br><sub>ROCm 7.14.1 · vLLM 0.26.0+rocm723 · lemonade 11.5.1</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 242 | 195 | 2 | 40 | 5 | FAIL |
-| MI300X (release) | Linux | 0 | 0 | 0 | 0 | n/a | EMPTY |
+| MI300X (release)<br><sub>ROCm 7.14.1 · vLLM 0.26.0+rocm723 · lemonade 11.5.1</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 242 | 195 | 2 | 40 | 5 | FAIL |
 | MI350P (release)<br><sub>ROCm 7.14.1 · vLLM 0.26.0+rocm723 · lemonade 11.5.1</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 242 | 195 | 2 | 40 | 5 | FAIL |
-| R9700 (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 242 | 187 | 1 | 47 | 7 | FAIL |
-| R9700 (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 242 | 187 | 1 | 47 | 7 | FAIL |
-| Strix Halo (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Ubuntu<br><sub>Ubuntu 26.04.1 LTS</sub> | 242 | 187 | 0 | 48 | 7 | PASS |
-| Strix Halo (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Ubuntu<br><sub>Ubuntu 26.04.1 LTS</sub> | 242 | 187 | 0 | 48 | 7 | PASS |
+| R9700 (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 242 | 188 | 0 | 47 | 7 | PASS |
+| R9700 (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 242 | 188 | 0 | 47 | 7 | PASS |
+| Strix Halo (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Ubuntu<br><sub>Ubuntu 26.04.1 LTS</sub> | 242 | 186 | 1 | 48 | 7 | FAIL |
+| Strix Halo (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Ubuntu<br><sub>Ubuntu 26.04.1 LTS</sub> | 242 | 186 | 1 | 48 | 7 | FAIL |
 | Strix Halo (nightly)<br><sub>ROCm 10.1.0a20260822 · lemonade 11.5.1</sub> | WSL2<br><sub>Ubuntu 24.04.5 LTS</sub> | 242 | 171 | 0 | 68 | 3 | PASS |
-| Strix Halo (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | WSL2<br><sub>Ubuntu 24.04.5 LTS</sub> | 242 | 171 | 0 | 68 | 3 | PASS |
-| **Total** | | 1936 | 1480 | 6 | 406 | 44 | |
+| Strix Halo (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | WSL2<br><sub>Ubuntu 24.04.5 LTS</sub> | 242 | 170 | 1 | 68 | 3 | FAIL |
+| **Total** | | 2178 | 1674 | 9 | 446 | 49 | |
 
 **Mock** runs the real `rocm` CLI, but fakes the inference backend: instead of downloading a runtime and launching a real engine (vLLM/lemonade) on a GPU, a tiny in-process HTTP server stands in for the OpenAI-compatible endpoint that engine would expose (`/v1/models`, `/v1/chat/completions`). This exercises CLI behaviour — alias resolution, service discovery, chat forwarding — with no GPU, no model download, and no engine process, so it runs on a GitHub-hosted runner. It **gates the PR**: it runs on every push, and if it fails the PR's required check goes red and the PR cannot merge. **Every other platform** is a real self-hosted GPU host running real engines — the rows below are the list, so naming them here would only go stale as lanes are added. They are **non-blocking**: they still run and are reported here, but a failure does NOT block the PR from merging (the hardware/runners are still being proven out, so their results are informational rather than a merge gate).
 
@@ -76,7 +76,7 @@ _✅ pass · ✗ known bug, failed as expected (xfail) · n/a not applicable her
 | comfyui-01 - A failed dependency install names the log it wrote<br>[`comfyui-uv-install-failure-names-log`](#comfyui-uv-install-failure-names-log) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | comfyui-02 - A dependency install streams progress output<br>[`comfyui-uv-install-progress-streamed`](#comfyui-uv-install-progress-streamed) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | comfyui-03 - ComfyUI install refuses an ambiguous runtime choice and names every remediation<br>[`comfyui-ambiguous-runtime-actionable`](#comfyui-ambiguous-runtime-actionable) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| comfyui-04 - The source-archive download spinner renders progress and clears on completion<br>[`comfyui-source-download-shows-live-progress`](#comfyui-source-download-shows-live-progress) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| comfyui-04 - The source-archive download spinner renders progress and clears on completion<br>[`comfyui-source-download-shows-live-progress`](#comfyui-source-download-shows-live-progress) | ✅ | ✅ | ✅ | ✅ | ✅ | ❌FAIL |
 
 #### Configuration mutations
 
@@ -321,7 +321,7 @@ _✅ pass · ✗ known bug, failed as expected (xfail) · n/a not applicable her
 | runtime-13 - Installing a different GPU family while a runtime is active is refused without consent<br>[`runtime-install-sdk-other-family-requires-yes`](#runtime-install-sdk-other-family-requires-yes) | ✅ | ✅ | ✅ | ✅ | n/a | n/a |
 | runtime-14 - Stating that the non-interactive consent flag does not approve sudo in --help<br>[`runtime-install-sdk-help-separates-consents`](#runtime-install-sdk-help-separates-consents) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | runtime-15 - Disclosing the consent added to a natural-language install approved with --yes<br>[`runtime-freeform-yes-discloses-injected-consent`](#runtime-freeform-yes-discloses-injected-consent) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-16 - Reinstalling Lemonade reports whether its ROCm backend was aligned<br>[`runtime-lemonade-backend-alignment-reported`](#runtime-lemonade-backend-alignment-reported) | ❌FAIL | ❌FAIL | ❌FAIL | ✅ | n/a | n/a |
+| runtime-16 - Reinstalling Lemonade reports whether its ROCm backend was aligned<br>[`runtime-lemonade-backend-alignment-reported`](#runtime-lemonade-backend-alignment-reported) | ❌FAIL | ❌FAIL | ✅ | ❌FAIL | n/a | n/a |
 | runtime-17 - Opting out of the Lemonade backend alignment keeps the packaged pin<br>[`runtime-lemonade-backend-alignment-opt-out`](#runtime-lemonade-backend-alignment-opt-out) | ✅ | ✅ | ✅ | ✅ | n/a | n/a |
 | runtime-18 - A runtime-only SDK install serves vLLM inference<br>[`runtime-install-sdk-serves-without-toolchain`](#runtime-install-sdk-serves-without-toolchain) | ✅ | ✅ | n/a | n/a | n/a | n/a |
 
@@ -408,7 +408,8 @@ _✅ pass · ✗ known bug, failed as expected (xfail) · n/a not applicable her
 - **unexpected failure** on `mi350p (release)`: `runtime-torch-alignment-opt-out` [engine: vllm]
 - **unexpected failure** on `mi300x (release)`: `runtime-lemonade-backend-alignment-reported` [engine: lemonade]
 - **unexpected failure** on `mi300x (release)`: `runtime-torch-alignment-opt-out` [engine: vllm]
-- **unexpected failure** on `gfx1201 (release)`: `runtime-lemonade-backend-alignment-reported` [engine: lemonade]
+- **unexpected failure** on `strix-halo-linux (release)`: `runtime-lemonade-backend-alignment-reported` [engine: lemonade]
+- **unexpected failure** on `strix-halo-wsl (release)`: `comfyui-source-download-shows-live-progress` [engine: lemonade]
 
 ### Command coverage
 
@@ -420,73 +421,73 @@ _Which `rocm` commands are exercised, with which engine, per platform. ✅ ran a
 |---|---|:--:|:--:|:--:|:--:|:--:|:--:|
 | `rocm ` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm --version` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm --yes install the latest TheRock nightly for this GPU into /home/ubuntu/actions-runner/tmp/rocm-e2e-B6PXbs/freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into /home/ubuntu/actions-runner/tmp/rocm-e2e-Jngu3z/freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-AbXiLG/freeform-therock` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-UD8Wj0/freeform-therock` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-ZfHVzJ/freeform-therock` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-hvRtLN/freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-oRAltF/freeform-therock` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-pESNru/freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-tUfi6l/freeform-therock` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /home/ubuntu/actions-runner/tmp/rocm-e2e-0XWWbJ/freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /home/ubuntu/actions-runner/tmp/rocm-e2e-1VeiDq/freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-Cqnde6/freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-JRSH12/freeform-therock` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-LOmYIA/freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-cGZlUe/freeform-therock` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-eerLJY/freeform-therock` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-ftv7Wl/freeform-therock` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-t2TsTW/freeform-therock` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
 | `rocm -V` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm automations disable therock-update` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm automations enable e2e-no-such-watcher --mode observe` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm automations enable therock-update --mode observe` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm automations enable therock-update --mode propose` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm bench load --endpoint http://127.0.0.1:11435/v1 --model Qwen/Qwen3.5-0.8B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:33057/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-6h5Ybj/bench-results.csv` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:33091/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:33187/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-YIkBEv/bench-results.csv` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:33249 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:33303/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:33339/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:33373/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:33537 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:33541/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:33721 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:33903/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:34961/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:35245/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:35445 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:35799/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /home/ubuntu/actions-runner/tmp/rocm-e2e-hSh4iy/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:35905/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-DkVvP3/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:35915/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:36749/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-itZZGz/bench-results.csv` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:37203 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:37385/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:38919/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-uMTaea/bench-results.csv` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:39745/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-gJLiHT/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:40051 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:40073/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-6UtISN/bench-results.csv` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:40099/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:40385/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:40661/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:41357/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-zBpSOu/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:41523/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-OuJwCZ/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:41567/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /home/ubuntu/actions-runner/tmp/rocm-e2e-a9abcG/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:42019/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:42091/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-Ldgw9t/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:42145/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-teFQMN/bench-results.csv` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:42273/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /home/ubuntu/actions-runner/tmp/rocm-e2e-SMYQQD/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:42275/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /home/ubuntu/actions-runner/tmp/rocm-e2e-fDXnOX/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:42679/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-ZuyqFK/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:42781/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-eKfKiB/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:42927/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:43293/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:43363 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:44747 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:45073/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-MLNPBP/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:45395/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:46257/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:46335 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:33741/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /home/ubuntu/actions-runner/tmp/rocm-e2e-91F76u/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:33899 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:34185 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:34497/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:34765 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:35507/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /home/ubuntu/actions-runner/tmp/rocm-e2e-D0uFik/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:35975/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:36075/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:36099/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-LxyITB/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:36511/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-dS3F8w/bench-results.csv` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:36533/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-iUogPQ/bench-results.csv` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:36877 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:36949/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:37099/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:37551 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:38819/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-QMMtQH/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:38917/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:39181/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /home/ubuntu/actions-runner/tmp/rocm-e2e-IH5ae3/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:39509/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-YVwfQI/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:41039/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-oDGShc/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:41143/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-WDKwWz/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:41713/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-Nyv2qB/bench-results.csv` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:42257/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-dwtB6P/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:42303/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:42737 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:43361/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-fLHx2q/bench-results.csv` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:43401/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:43423/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /home/ubuntu/actions-runner/tmp/rocm-e2e-jafrr3/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:43729 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:43831/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:44157 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:44159/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:44265/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:44347/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:44385/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:44565/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:44981/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-GpqXQO/bench-results.csv` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:45265/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:45319/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:45327/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:45433/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:45483/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-4ckPRc/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:45923/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-cStmDt/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:46429 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:46535/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-3v6KNu/bench-results.csv` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
 | `rocm bootstrap setup` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm chat` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm chat --chat-mock` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm chat --provider local --model TestModel/E2E-1B` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm chat --provider local --model TestModel/E2E-1B --prompt Hello` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm comfyui install` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm comfyui install --runtime-id e2e-comfyui-runtime` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm comfyui install --runtime-id e2e-comfyui-runtime` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | `rocm config clear-default-engine` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm config clear-default-runtime` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm config disable-provider openai` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -501,15 +502,15 @@ _Which `rocm` commands are exercised, with which engine, per platform. ✅ ran a
 | `rocm config set-telemetry off` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm dash` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm dash --demo` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm dash --replay /home/ubuntu/actions-runner/tmp/rocm-cli-e2e-no-such-recording-eai-8366-203936.ndjson` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm dash --replay /home/ubuntu/actions-runner/tmp/rocm-cli-e2e-no-such-recording-eai-8366-214803.ndjson` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-1568409.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-1628.ndjson` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-21697.ndjson` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-21842.ndjson` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-2300.ndjson` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-2558.ndjson` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-958.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /home/ubuntu/actions-runner/tmp/rocm-cli-e2e-no-such-recording-eai-8366-231565.ndjson` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm dash --replay /home/ubuntu/actions-runner/tmp/rocm-cli-e2e-no-such-recording-eai-8366-246380.ndjson` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-1500.ndjson` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-1538.ndjson` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-21861.ndjson` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-22036.ndjson` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-2272.ndjson` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-2984423.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-3016104.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
 | `rocm diagnose --distro rocm-cli-e2e-no-such-distro` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm diagnose --model e2e-fixtures/not-a-curated-model --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm diagnose --model e2e-fixtures/ram-degraded --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -528,7 +529,7 @@ _Which `rocm` commands are exercised, with which engine, per platform. ✅ ran a
 | `rocm diagnose --symptom vllm engine fails to start: OSError: libtorch_cuda.so: cannot open shared object file --json` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` | `n/a` |
 | `rocm diagnose --symptom vllm: torch.OutOfMemoryError: HIP out of memory. Tried to allocate 7.21 GiB. --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm diagnose --symptom xyzzy totally unrelated gibberish --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm engines install lemonade --reinstall` | n/a | ❌ | ❌ | ❌ | ✅ | `n/a` | `n/a` |
+| `rocm engines install lemonade --reinstall` | n/a | ❌ | ❌ | ✅ | ❌ | `n/a` | `n/a` |
 | `rocm engines install vllm --reinstall --yes` | n/a | ✅ | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
 | `rocm engines install vllm --runtime-id therock-release-gfx94X-dcgpu-e2e-guard --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm engines list` | n/a | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ |
@@ -581,8 +582,6 @@ _Which `rocm` commands are exercised, with which engine, per platform. ✅ ran a
 | `rocm remote targets --tag gpu` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm runtimes activate RELEASE-TARBALL-GFX942` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm runtimes activate Release-Tarball-Gfx942` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm runtimes activate nightly-wheel-multi-arch-10-1-0a20260822-1caba8c544f8f9f5` | n/a | `n/a` | `n/a` | ❌ | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes activate nightly-wheel-multi-arch-10-1-0a20260822-d11fc58464065068` | n/a | ❌ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
 | `rocm runtimes activate release-tarball-gfx1100` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm runtimes activate release-tarball-gfx942` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm runtimes activate release-wheel-multi-arch-7-14-1-7219e4967df5fe32` | n/a | ❌ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
@@ -590,24 +589,24 @@ _Which `rocm` commands are exercised, with which engine, per platform. ✅ ran a
 | `rocm runtimes activate release-wheel-multi-arch-7-14-1-c5b320fc0dfcf233` | n/a | `n/a` | ❌ | `n/a` | `n/a` | `n/a` | `n/a` |
 | `rocm runtimes activate release-wheel-multi-arch-7-14-1-f1ec7c6b4e815e9f` | n/a | `n/a` | `n/a` | `n/a` | ❌ | `n/a` | `n/a` |
 | `rocm runtimes adopt --python /usr/bin/python3 --root /opt/rocm` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm runtimes import /home/ubuntu/actions-runner/tmp/rocm-e2e-FMPXAe/import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm runtimes import /home/ubuntu/actions-runner/tmp/rocm-e2e-FMPXAe/import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm runtimes import /home/ubuntu/actions-runner/tmp/rocm-e2e-dj7Koj/import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm runtimes import /home/ubuntu/actions-runner/tmp/rocm-e2e-dj7Koj/import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-0qCqrv/import-manifest.json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-0qCqrv/import-manifest.json --replace` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-4enB5P/import-manifest.json` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-4enB5P/import-manifest.json --replace` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-SuXMlD/import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-SuXMlD/import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-T4nHtM/import-manifest.json` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-T4nHtM/import-manifest.json --replace` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-YlJ3We/import-manifest.json` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-YlJ3We/import-manifest.json --replace` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-ZMxUyd/import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm runtimes import /tmp/rocm-e2e-ZMxUyd/import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm runtimes import /tmp/rocm-e2e-faQ12l/import-manifest.json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-faQ12l/import-manifest.json --replace` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /home/ubuntu/actions-runner/tmp/rocm-e2e-Pog1GK/import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm runtimes import /home/ubuntu/actions-runner/tmp/rocm-e2e-Pog1GK/import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm runtimes import /home/ubuntu/actions-runner/tmp/rocm-e2e-tXHXHJ/import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm runtimes import /home/ubuntu/actions-runner/tmp/rocm-e2e-tXHXHJ/import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-ORwxUf/import-manifest.json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-ORwxUf/import-manifest.json --replace` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-PD5kdt/import-manifest.json` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-PD5kdt/import-manifest.json --replace` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-Rcbr1N/import-manifest.json` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-Rcbr1N/import-manifest.json --replace` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-TNRa6v/import-manifest.json` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-TNRa6v/import-manifest.json --replace` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-cv3Z0J/import-manifest.json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-cv3Z0J/import-manifest.json --replace` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-dRYdCC/import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm runtimes import /tmp/rocm-e2e-dRYdCC/import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm runtimes import /tmp/rocm-e2e-h2sPns/import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-h2sPns/import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
 | `rocm runtimes list` | n/a | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ |
 | `rocm runtimes rollback` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | `rocm runtimes rollback --help` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
