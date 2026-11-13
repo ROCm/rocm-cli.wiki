@@ -2,9 +2,9 @@
 
 _Overwritten by the nightly workflow; do not edit by hand._
 
-- Run: [169](https://github.com/ROCm/rocm-cli/actions/runs/42829000570)
-- Commit: [`a09c920425a9`](https://github.com/ROCm/rocm-cli/commit/a09c920425a9a5e24c5e742435b69c6907fa5f47)
-- Date: 2026-11-11 14:31 UTC
+- Run: [172](https://github.com/ROCm/rocm-cli/actions/runs/43166455592)
+- Commit: [`be9ede5d116d`](https://github.com/ROCm/rocm-cli/commit/be9ede5d116d6ca0fd0c739727b28abbcb3d6ea4)
+- Date: 2026-11-13 06:17 UTC
 
 ## Release Readiness — ❌ NO-GO
 
@@ -19,7 +19,7 @@ Failing gates:
 - E2E (5 failure(s))
 - E2E (lane report check: failure)
 
-### New Features (19)
+### New Features (22)
 
 - confirm before quitting while a model is still serving (#595)
 - offer a Doctor report on the Diagnose screen, review first (#647)
@@ -40,8 +40,11 @@ Failing gates:
 - translate tool use on the Anthropic /v1/messages endpoint (#986)
 - choose the Python for a ROCm 10 SDK install with --python-version (#989)
 - translate streaming requests on the Anthropic /v1/messages endpoint (#987)
+- one node-efficiency implementation, with a held flag, shared by every surface (ROCMAI-62 follow-up, ROCMAI-938) (#1017)
+- let a caller withhold an inherited endpoint key file (#1034)
+- read the current stable and nightly TheRock hosts by default, keep earlier pins on the old ones (#1033)
 
-### Bug Fixes (55)
+### Bug Fixes (61)
 
 - serialize concurrent managed-uv bootstraps (#609)
 - unlink a symlinked root instead of emptying its target (#562)
@@ -98,6 +101,12 @@ Failing gates:
 - drop stale default paths from the gen\_cast and gen\_screenshots examples (#984)
 - keep the whole SDK torch stack when torch alignment is disabled (#995)
 - report amdkfd\_loaded and amdgpu\_loaded when built into the kernel (#694)
+- report the release tag instead of the frozen 0.1.0 (#818)
+- configure fish even when it is not the login shell (#816)
+- never replace an unreadable config.json with defaults (ROCMAI-532) (#541)
+- stop managed services through one rocm-core routine shared by rocm and rocmd, with Windows identity, liveness and tree-kill hardening; adds services remove --force, System32 tool resolution (incl. ComfyUI) and a stricter failed-launch cleanup (#960)
+- render the CPU graphs continuously (ROCMAI-796) (#856)
+- keep the runtime's torch when install sdk runs with the alignment opt-out (#1031)
 
 ### Breaking Changes (0)
 
@@ -141,31 +150,51 @@ _Unfiltered; see the narrative below for the issues judged relevant to end-user 
 
 ## Narrative (drafted by an LLM from public issue and commit text; not the verdict)
 
-> Summary of changes since v0.2.0 follows. The first three sections are the commit buckets, and the last two are Known Issues and Considerations.
+> The v0.2.0 window adds features in several areas. Model serving gains a confirmation before quitting while a model is still serving, recent serving throughput in the instance detail modal, a context-size and memory estimate for GGUF models, and richer OOM guidance in the serve summary. An Anthropic-compatible /v1/messages endpoint arrives, with tool-use and streaming translation. Doctor reporting adds an offer on the Diagnose screen, mailbox-export counting, a note that report mail carries the sender's address, a weekly trend with a sharp-rise flag, and a stop when the CLI predates the catalog contract. Windows gets the AMD driver version with old-driver flags and in-process GPU/memory metrics. SDK installs gain announced progress with storage reporting, a `--python-version` choice for ROCm 10, and default reads of the current stable and nightly TheRock hosts. Smaller additions include prettier progress output with a completion banner, a shared node-efficiency implementation, the ability to withhold an inherited endpoint key file, a no-GPU-refusal exemption for reusing a running service, and the nightly release-readiness wiki summary.
 > 
-> **New Features.** This release adds an Anthropic-compatible `/v1/messages` endpoint, including tool-use translation (#986) and streaming translation (#987). Doctor reporting grew: the Diagnose screen offers a report that is reviewed first (#647), a weekly trend flags a sharp rise (#775), reports can be counted from a mailbox export (#751), and the mail now says it carries the sender's address (#758). The doctor skill stops when the CLI predates the catalog contract (#641). Windows support improved: the AMD driver version is shown with a flag for old drivers (#680), and GPU/memory metrics are collected in-process (#715). Serving and install workflows gained a quit confirmation while a model is serving (#595), an exemption from the no-GPU refusal for reusing a running service (#703), recent throughput in the instance detail modal (#721), richer OOM guidance (#284), and context-size and memory estimates for GGUF models (#826). Installs are now announced, show progress, and are reported in storage (#853). The ROCm 10 SDK install accepts `--python-version` (#989). Progress output and the completion banner were polished (#207), and a nightly release-readiness wiki summary was added (#655).
+> The bug fixes concentrate on a few themes. Safety around deletion and state:
+> - A symlinked root is unlinked instead of emptying its target.
+> - ComfyUI reinstall replaces only code, never user files.
+> - An unreadable config.json is never replaced with defaults.
+> - The installer's PATH change is undone, and a failed read no longer wipes the Windows User PATH.
+> - JSONL stores no longer lose records to concurrent writers.
 > 
-> **Bug Fixes.** The fixes mostly harden data safety and process handling. Several protect user files and PATH: a symlinked root is unlinked rather than emptied (#562), ComfyUI reinstall replaces only its code (#546), the Windows User PATH is no longer wiped on a failed read (#691), and the installer's PATH change is undone on uninstall (#636). Dry runs no longer create the folders they list for removal (#907). Service and process handling improved: process identity is verified before stopping a managed service (#499), unconfirmed stops are no longer reported as stopped (#799), managed services are kept when the registry can't be read (#927), serving ports are collision-safe (#243), and child pipes are drained concurrently (#526). Concurrent JSONL writers no longer lose records (#738, #822). Install and version handling was corrected for signature verification (#550), runtime ordering by PEP 440 (#566), torch/torchaudio/flash-attn pinning (#630, #755, #995), and backend alignment on Windows (#576). Other fixes cover Windows output and links, os-release parsing, `\[y/N\]` prompts, log tails, and diagnostic and examine reporting.
+> Service management:
+> - Process identity is verified before stopping a managed service.
+> - An unconfirmed stop is no longer reported as stopped.
+> - Stopping goes through one shared routine with Windows hardening.
+> - Serving ports are collision-safe.
+> - Managed services are kept when the registry cannot be read.
 > 
-> **Breaking Changes.** None in this range.
+> Runtime and SDK installs:
+> - Torch, torchaudio, flash-attn and amd-aiter pins are corrected.
+> - Runtime versions are ordered by PEP 440 so updates never offer a downgrade.
+> - Dry-run previews no longer create folders or prepare Python or uv.
+> - `--require-signatures` now verifies the signature.
+> 
+> Platform and output:
+> - Windows command lines and link opening are fixed.
+> - fish is configured even when it isn't the login shell.
+> - The release tag is reported instead of the frozen 0.1.0.
+> - GPU detection is fixed on WSL.
+> - Log tails are no longer reported as empty.
+> - Confirmation prompts report unrecognized answers.
+> 
+> Breaking Changes: none in this range.
 > 
 > ## Known Issues
 > 
-> These open issues would plausibly affect end users:
-> 
-> - #533: a failing `bin/python` makes the SDK wheel install delete the entire `--prefix`, whether or not rocm owns it. This is a data-loss risk.
-> - #537: `runtimes uninstall` deletes ComfyUI models, workflows, and outputs stored inside the runtime without listing them. This is a data-loss risk.
-> - #539: `engines install lemonade --reinstall` deletes `runtime/` before the new archive is extracted, so a failed extraction can leave no working install.
-> - #531: `rocm uninstall` has no protected-location guard on config, data, and cache roots.
-> - #494: the runtime delete guard can be escaped by a symlink inside the user's home.
-> - #515 and #536: a corrupt or unreadable config file is silently overwritten with defaults.
-> - #516: an error sent inside a chat stream is dropped, and the partial answer is shown as complete.
+> - #533: a failing `bin/python` makes the SDK wheel install delete the entire `--prefix`, whether or not rocm owns it. This is potential data loss.
+> - #537: `runtimes uninstall` deletes ComfyUI models, workflows and outputs stored inside the runtime without listing them. This is potential data loss.
+> - #539: `engines install lemonade --reinstall` removes the runtime directory before the new archive is extracted, so a failed extraction can leave no working engine.
+> - #531: `rocm uninstall` has no protected-location guard on config, data and cache roots.
+> - #494: the runtime delete guard can be bypassed through a symlink inside the user's home.
+> - #516: `rocm chat` drops an error sent inside the stream and shows the answer as complete.
+> - #523: the `rocm serve` summary says the service is ready even when the post-launch smoke test failed.
 > - #808: `rocm install sdk --version 10.1` searches the 7.x index and fails.
 > - #806: `rocm serve` ends on "not ready yet" after 45s with no load progress.
-> - #523: the serve launch summary reports ready even when the post-launch smoke test failed.
 > - #947: the startup update check can download uv and a managed Python and print progress ahead of an unrelated command.
-> - #805: the Linux installer leaves fish unconfigured unless fish is the login shell.
 > 
 > ## Considerations for Next Release
 > 
-> The mechanical gates list two failing entries against v0.2.0. One is E2E with 5 failures. The other is the E2E lane report check, which reports failure. Release managers will want to look at which scenarios account for those 5 failures. There are no breaking changes, but the 19 features and 52 fixes are a broad surface, especially the new `/v1/messages` endpoint and the install and uninstall paths. Several open issues describe destructive behavior in those same install, reinstall, and uninstall paths: #533, #537, #539, and #531. The config-overwrite issues (#515, #536) and the chat stream error handling (#516) also touch user-visible state. Each of these remains open in the list provided.
+> The mechanical gates list two failing entries: E2E with 5 failure(s), and the E2E lane report check, which reports failure. The build was not skipped. The failing-test count is what the evidence shows, and the individual failures are not itemized here. The breaking-change bucket is empty. Several fixes in this window touch deletion, PATH handling, service stopping and Windows behavior, so those areas may merit attention when reading the E2E results. Among the open issues, a release manager may want to weigh the destructive-path ones (#533, #537, #539, #531, #494) and the misleading-status ones (#516, #523), since they affect user data or user trust in reported state.
