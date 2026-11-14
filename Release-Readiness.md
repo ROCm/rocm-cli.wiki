@@ -2,9 +2,9 @@
 
 _Overwritten by the nightly workflow; do not edit by hand._
 
-- Run: [172](https://github.com/ROCm/rocm-cli/actions/runs/43166455592)
-- Commit: [`be9ede5d116d`](https://github.com/ROCm/rocm-cli/commit/be9ede5d116d6ca0fd0c739727b28abbcb3d6ea4)
-- Date: 2026-11-13 06:17 UTC
+- Run: [175](https://github.com/ROCm/rocm-cli/actions/runs/43376987418)
+- Commit: [`691834a04540`](https://github.com/ROCm/rocm-cli/commit/691834a04540743d0dced173bd2ef70c1244b351)
+- Date: 2026-11-14 09:48 UTC
 
 ## Release Readiness — ❌ NO-GO
 
@@ -13,13 +13,13 @@ Commits considered: since `v0.2.0`
 | Area | Evidence | Status |
 |---|---|:--:|
 | Build (Linux + Windows nightly) | nightly / windows-nightly jobs | ✅ |
-| E2E | 5 failure(s) across all platforms | ❌ |
+| E2E | 3 failure(s) across all platforms | ❌ |
 
 Failing gates:
-- E2E (5 failure(s))
+- E2E (3 failure(s))
 - E2E (lane report check: failure)
 
-### New Features (22)
+### New Features (23)
 
 - confirm before quitting while a model is still serving (#595)
 - offer a Doctor report on the Diagnose screen, review first (#647)
@@ -43,8 +43,9 @@ Failing gates:
 - one node-efficiency implementation, with a held flag, shared by every surface (ROCMAI-62 follow-up, ROCMAI-938) (#1017)
 - let a caller withhold an inherited endpoint key file (#1034)
 - read the current stable and nightly TheRock hosts by default, keep earlier pins on the old ones (#1033)
+- attribute VRAM and power to managed rocm serve services by process ancestry (ROCMAI-941) (#1026)
 
-### Bug Fixes (61)
+### Bug Fixes (65)
 
 - serialize concurrent managed-uv bootstraps (#609)
 - unlink a symlinked root instead of emptying its target (#562)
@@ -107,12 +108,16 @@ Failing gates:
 - stop managed services through one rocm-core routine shared by rocm and rocmd, with Windows identity, liveness and tree-kill hardening; adds services remove --force, System32 tool resolution (incl. ComfyUI) and a stricter failed-launch cleanup (#960)
 - render the CPU graphs continuously (ROCMAI-796) (#856)
 - keep the runtime's torch when install sdk runs with the alignment opt-out (#1031)
+- one throughput aggregate for both Observe heroes, and skip faulty power readings in node efficiency (ROCMAI-938 follow-up) (#1030)
+- give a chat reply 2 minutes by default and make the wait configurable (#1021)
+- initialise ADLX once on a resident thread (#1020)
+- point Lemonade at the small assistant's GGUF build (#1044)
 
 ### Breaking Changes (0)
 
 _None._
 
-### Known Issues — raw list (31 open, `bug`-labeled)
+### Known Issues — raw list (33 open, `bug`-labeled)
 
 _Unfiltered; see the narrative below for the issues judged relevant to end-user experience._
 
@@ -147,54 +152,33 @@ _Unfiltered; see the narrative below for the issues judged relevant to end-user 
 - #947 The startup update check can download uv and a managed Python and print its progress ahead of an unrelated command (👍 0)
 - #969 dashboard: bench-run overlay starts rocm bench load without approval and opens no job console (👍 0)
 - #971 Hardware panel shows disk and network throughput that the host collector never collects (👍 0)
+- #1082 ROCm 10.2/10.3 nightly runtimes segfault on GPU init on WSL2 with librocdxg 1.2.2 (undefined symbol hsaKmtSetPersistingCacheSize) (👍 0)
+- #1083 vLLM fails at startup on ROCm 10.1.0: tensorizer KeyError under Python 3.14 (cp314 is the only published build) (👍 0)
 
 ## Narrative (drafted by an LLM from public issue and commit text; not the verdict)
 
-> The v0.2.0 window adds features in several areas. Model serving gains a confirmation before quitting while a model is still serving, recent serving throughput in the instance detail modal, a context-size and memory estimate for GGUF models, and richer OOM guidance in the serve summary. An Anthropic-compatible /v1/messages endpoint arrives, with tool-use and streaming translation. Doctor reporting adds an offer on the Diagnose screen, mailbox-export counting, a note that report mail carries the sender's address, a weekly trend with a sharp-rise flag, and a stop when the CLI predates the catalog contract. Windows gets the AMD driver version with old-driver flags and in-process GPU/memory metrics. SDK installs gain announced progress with storage reporting, a `--python-version` choice for ROCm 10, and default reads of the current stable and nightly TheRock hosts. Smaller additions include prettier progress output with a completion banner, a shared node-efficiency implementation, the ability to withhold an inherited endpoint key file, a no-GPU-refusal exemption for reusing a running service, and the nightly release-readiness wiki summary.
+> The release adds Doctor reporting, Windows support, and an Anthropic-compatible serving endpoint. Doctor reporting now lets the Diagnose screen offer a report for review first, counts received reports from a mailbox export (#751), says the report mail carries the sender's address (#758), and shows a weekly trend that flags a sharp rise (#775). The doctor skill also stops when the CLI predates the catalog contract (#641). On Windows, the CLI shows the AMD driver version and flags old drivers (#680), and collects GPU and memory metrics in-process (#715). Serving gains an Anthropic-compatible /v1/messages endpoint (#883), with tool-use translation (#986) and streaming translation (#987). Serving also gains recent throughput in the instance detail modal (#721), VRAM and power attribution to managed services (#1026), and one shared node-efficiency implementation (#1017). Install and SDK work adds install announcements and progress with storage reporting (#853), a `--python-version` choice for ROCm 10 SDK installs (#989), and current stable and nightly TheRock hosts by default (#1033). Other additions include a quit confirmation while a model is serving (#595), GGUF context and memory estimates (#826), improved OOM guidance (#284), prettier progress output (#207), reuse of a running service despite the no-GPU refusal (#703), the ability to withhold an inherited endpoint key file (#1034), and the nightly release-readiness summary (#655).
 > 
-> The bug fixes concentrate on a few themes. Safety around deletion and state:
-> - A symlinked root is unlinked instead of emptying its target.
-> - ComfyUI reinstall replaces only code, never user files.
-> - An unreadable config.json is never replaced with defaults.
-> - The installer's PATH change is undone, and a failed read no longer wipes the Windows User PATH.
-> - JSONL stores no longer lose records to concurrent writers.
-> 
-> Service management:
-> - Process identity is verified before stopping a managed service.
-> - An unconfirmed stop is no longer reported as stopped.
-> - Stopping goes through one shared routine with Windows hardening.
-> - Serving ports are collision-safe.
-> - Managed services are kept when the registry cannot be read.
-> 
-> Runtime and SDK installs:
-> - Torch, torchaudio, flash-attn and amd-aiter pins are corrected.
-> - Runtime versions are ordered by PEP 440 so updates never offer a downgrade.
-> - Dry-run previews no longer create folders or prepare Python or uv.
-> - `--require-signatures` now verifies the signature.
-> 
-> Platform and output:
-> - Windows command lines and link opening are fixed.
-> - fish is configured even when it isn't the login shell.
-> - The release tag is reported instead of the frozen 0.1.0.
-> - GPU detection is fixed on WSL.
-> - Log tails are no longer reported as empty.
-> - Confirmation prompts report unrecognized answers.
+> Bug fixes mostly concentrate on safer destructive operations, install and SDK correctness, Windows behavior, and diagnostics. Safety fixes include unlinking a symlinked root instead of emptying its target (#562), ComfyUI reinstall replacing only its code (#546), verifying process identity before stopping a managed service (#499), a shared service-stop routine with Windows hardening (#960), never replacing an unreadable config.json with defaults (#541), and not wiping the Windows User PATH on a failed read (#691). Concurrency and robustness fixes cover serialized managed-uv bootstraps (#609), JSONL stores losing records to concurrent writers (#738), torn JSONL tails (#822), collision-safe serving ports (#243), concurrent child-pipe draining (#526), and a stream cut off before its final chunk (#527). Install and SDK fixes cover torch, torchaudio, flash-attn and amd-aiter pinning and alignment (#630, #755, #995, #1031, #754), PEP 440 runtime ordering so updates never offer a downgrade (#566), dry-run previews that no longer create folders or fetch uv (#907, #906, #954), fish configuration (#816), and the release tag in version output (#818). The remainder covers Windows output and link handling, diagnostics and examine accuracy, and dashboard and chat refinements, such as a longer default chat reply wait (#1021) and the Lemonade GGUF fix (#1044).
 > 
 > Breaking Changes: none in this range.
 > 
 > ## Known Issues
 > 
-> - #533: a failing `bin/python` makes the SDK wheel install delete the entire `--prefix`, whether or not rocm owns it. This is potential data loss.
+> These open issues would plausibly affect end users:
+> 
+> - #533: a failing `bin/python` makes the SDK wheel install delete the whole `--prefix`, whether or not rocm owns it. This is potential data loss.
 > - #537: `runtimes uninstall` deletes ComfyUI models, workflows and outputs stored inside the runtime without listing them. This is potential data loss.
-> - #539: `engines install lemonade --reinstall` removes the runtime directory before the new archive is extracted, so a failed extraction can leave no working engine.
-> - #531: `rocm uninstall` has no protected-location guard on config, data and cache roots.
-> - #494: the runtime delete guard can be bypassed through a symlink inside the user's home.
-> - #516: `rocm chat` drops an error sent inside the stream and shows the answer as complete.
-> - #523: the `rocm serve` summary says the service is ready even when the post-launch smoke test failed.
+> - #539: `engines install lemonade --reinstall` deletes the runtime before extraction, so a failed extraction leaves no working install.
+> - #531: `rocm uninstall` lacks a protected-location guard on config, data and cache roots.
+> - #494: the runtime delete guard can be escaped through a symlink inside the user's home.
+> - #515 and #536: a corrupt `config.toml` or `config.json` can be silently overwritten with defaults.
+> - #1082: ROCm 10.2 and 10.3 nightly runtimes segfault on GPU init on WSL2, and `rocm examine` gives no warning.
+> - #1083: vLLM fails at startup on ROCm 10.1.0 under Python 3.14.
 > - #808: `rocm install sdk --version 10.1` searches the 7.x index and fails.
-> - #806: `rocm serve` ends on "not ready yet" after 45s with no load progress.
-> - #947: the startup update check can download uv and a managed Python and print progress ahead of an unrelated command.
+> - #516: an error sent inside a chat stream is dropped and the answer is shown as complete.
+> - #523: the serve launch summary says the service is ready even when the smoke test failed.
 > 
 > ## Considerations for Next Release
 > 
-> The mechanical gates list two failing entries: E2E with 5 failure(s), and the E2E lane report check, which reports failure. The build was not skipped. The failing-test count is what the evidence shows, and the individual failures are not itemized here. The breaking-change bucket is empty. Several fixes in this window touch deletion, PATH handling, service stopping and Windows behavior, so those areas may merit attention when reading the E2E results. Among the open issues, a release manager may want to weigh the destructive-path ones (#533, #537, #539, #531, #494) and the misleading-status ones (#516, #523), since they affect user data or user trust in reported state.
+> The mechanical gates list two failing entries: E2E with 3 failure(s), and the E2E lane report check, which reports failure. The build was not skipped. The release is measured since v0.2.0 and carries 23 feature commits and 64 fix commits. The fix bucket includes several changes to destructive-path and process-stopping behavior (#562, #546, #499, #960), and these deserve attention given the open data-loss issues #533, #537 and #539. Several open issues cover install and runtime paths that fixes in this range do not address, notably #1082, #1083 and #808. No breaking changes are recorded.
