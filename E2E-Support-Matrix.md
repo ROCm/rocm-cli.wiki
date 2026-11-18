@@ -2,826 +2,1331 @@
 
 _Overwritten by the nightly workflow; do not edit by hand._
 
-- Run: [154](https://github.com/ROCm/rocm-cli/actions/runs/40642561487)
-- Commit: [`79f6e08c42b9`](https://github.com/ROCm/rocm-cli/commit/79f6e08c42b9b2e6cf7f21edad059c96cb9983f1)
-- Date: 2026-10-28 23:02 UTC
+- Run: [181](https://github.com/ROCm/rocm-cli/actions/runs/44249566114)
+- Commit: [`3a7cb1b03f7f`](https://github.com/ROCm/rocm-cli/commit/3a7cb1b03f7f0f7a58f48aed0e59e2b07846ad96)
+- Date: 2026-11-18 15:23 UTC
+
+## Queue lanes
+
+_No queue lanes are in this report: none of the newest queue runs of the last 24 hours tested main with a readable log and results. The GPUs the shared queue tests are not shown tonight._
 
 ## E2E consolidated report
 
 | Platform | OS | Total | Pass | Fail | Skip | Xfail | Status |
 |---|---|--:|--:|--:|--:|--:|:--|
-| MI300X (release)<br><sub>ROCm 7.14.1 · vLLM 0.26.0+rocm723 · lemonade 11.5.1</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 310 | 250 | 2 | 53 | 5 | FAIL |
-| MI300X (release)<br><sub>ROCm 7.14.1 · vLLM 0.26.0+rocm723 · lemonade 11.5.1</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 310 | 250 | 2 | 53 | 5 | FAIL |
-| MI350P (release)<br><sub>ROCm 7.14.1 · vLLM 0.26.0+rocm723 · lemonade 11.5.1</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 310 | 250 | 2 | 53 | 5 | FAIL |
-| R9700 (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 310 | 241 | 1 | 61 | 7 | FAIL |
-| R9700 (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 310 | 241 | 1 | 61 | 7 | FAIL |
-| Strix Halo (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Ubuntu<br><sub>Ubuntu 26.04.1 LTS</sub> | 310 | 240 | 1 | 62 | 7 | FAIL |
-| Strix Halo (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Ubuntu<br><sub>Ubuntu 26.04.1 LTS</sub> | 310 | 240 | 1 | 62 | 7 | FAIL |
-| Strix Halo (nightly)<br><sub>ROCm 10.1.0a20260822 · lemonade 11.5.1</sub> | WSL2<br><sub>Ubuntu 24.04.5 LTS</sub> | 310 | 226 | 0 | 81 | 3 | PASS |
-| Strix Halo (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | WSL2<br><sub>Ubuntu 24.04.5 LTS</sub> | 310 | 226 | 0 | 81 | 3 | PASS |
-| Strix Halo (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Windows | 310 | 160 | 7 | 140 | 3 | FAIL |
-| Strix Halo (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Windows | 310 | 165 | 2 | 140 | 3 | FAIL |
-| W7900 (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 310 | 241 | 1 | 61 | 7 | FAIL |
-| W7900 (release)<br><sub>ROCm 7.14.1 · lemonade 11.5.1</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 310 | 241 | 1 | 61 | 7 | FAIL |
-| **Total** | | 4030 | 2971 | 21 | 969 | 69 | |
+| MI300X (release)<br><sub>ROCm 10.2.0 · vLLM 0.32.1.dev0+g5df63a720.d20261116.rocm102 · lemonade 2026.44.1</sub><br><sub>GFX gfx942 · source https://stable.repo.amd.com/rocm/whl-next (next-v1)</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 582 | 486 | 5 | 87 | 4 | FAIL |
+| MI300X (release)<br><sub>ROCm 10.2.0 · vLLM 0.32.1.dev0+g5df63a720.d20261116.rocm102 · lemonade 2026.44.1</sub><br><sub>GFX gfx942 · source https://stable.repo.amd.com/rocm/whl-next (next-v1)</sub> | Linux<br><sub>Ubuntu 24.04.4 LTS</sub> | 582 | 486 | 5 | 87 | 4 | FAIL |
+| Strix Halo (release)<br><sub>ROCm 10.1.0 · lemonade 2026.44.1</sub><br><sub>GFX gfx1151 · source https://stable.repo.amd.com/rocm/whl-next (next-v1)</sub> | Ubuntu<br><sub>Ubuntu 24.04.5 LTS</sub> | 582 | 476 | 3 | 95 | 8 | FAIL |
+| Strix Halo (release)<br><sub>ROCm 10.1.0 · lemonade 2026.44.1</sub><br><sub>GFX gfx1151 · source https://stable.repo.amd.com/rocm/whl-next (next-v1)</sub> | Ubuntu<br><sub>Ubuntu 24.04.5 LTS</sub> | 582 | 483 | 2 | 95 | 2 | FAIL |
+| Strix Halo (nightly)<br><sub>ROCm 10.3.0a20261117 · lemonade 2026.44.1</sub><br><sub>GFX gfx1151 · source https://nightly.repo.amd.com/rocm/whl-next (next-v1)</sub> | WSL2<br><sub>Ubuntu 24.04.5 LTS</sub> | 582 | 447 | 0 | 133 | 2 | PASS |
+| Strix Halo (release)<br><sub>ROCm 10.1.0 · lemonade 2026.44.1</sub><br><sub>GFX gfx1151 · source https://stable.repo.amd.com/rocm/whl-next (next-v1)</sub> | WSL2<br><sub>Ubuntu 24.04.5 LTS</sub> | 582 | 447 | 0 | 133 | 2 | PASS |
+| Strix Halo (release)<br><sub>ROCm 10.1.0 · lemonade 2026.44.1</sub><br><sub>GFX gfx1151 · source https://stable.repo.amd.com/rocm/whl-next (next-v1)</sub> | Windows | 582 | 286 | 1 | 292 | 3 | FAIL |
+| Strix Halo (release)<br><sub>ROCm 10.1.0 · lemonade 2026.44.1</sub><br><sub>GFX gfx1151 · source https://stable.repo.amd.com/rocm/whl-next (next-v1)</sub> | Windows | 582 | 286 | 1 | 292 | 3 | FAIL |
+| **Total** | | 4656 | 3397 | 17 | 1214 | 28 | |
 
 **Mock** runs the real `rocm` CLI, but fakes the inference backend: instead of downloading a runtime and launching a real engine (vLLM/lemonade) on a GPU, a tiny in-process HTTP server stands in for the OpenAI-compatible endpoint that engine would expose (`/v1/models`, `/v1/chat/completions`). This exercises CLI behaviour — alias resolution, service discovery, chat forwarding — with no GPU, no model download, and no engine process, so it runs on a GitHub-hosted runner. It **gates the PR**: it runs on every push, and if it fails the PR's required check goes red and the PR cannot merge. **Every other platform** is a real self-hosted GPU host running real engines — the rows below are the list, so naming them here would only go stale as lanes are added. They are **non-blocking**: they still run and are reported here, but a failure does NOT block the PR from merging (the hardware/runners are still being proven out, so their results are informational rather than a merge gate).
 
-Column meanings: **Pass** = scenarios that passed as expected; **Xfail** = known bugs that failed as expected (healthy — the bug still reproduces); **Skip** = not applicable on this platform (e.g. a GPU-only scenario on Mock); **Fail** = unexpected — a scenario that should pass but failed, or a known bug that unexpectedly passed (its tag is now stale). **Status** is PASS unless a platform has any Fail.
+Column meanings: **Pass** = scenarios that passed as expected; **Xfail** = known bugs that failed as expected (healthy — the bug still reproduces); **Skip** = not applicable on this platform (e.g. a GPU-only scenario on Mock); **Fail** = unexpected — a scenario that should pass but failed, or a known bug that unexpectedly passed (its tag is now stale). **Status** is PASS unless a platform has any Fail, or the harness failed its lane check after the run (listed under Needs attention: platforms).
 
 ### Expectation grid (scenario × platform)
 
 _✅ pass · ✗ known bug, failed as expected (xfail) · n/a not applicable here · ❌FAIL regression · ⚠️XPASS bug fixed here (stale entry) · ✅XPASS (flaky) known flaky bug passed this run · ⚠️n/a-ran ran despite being marked n/a · ⚠️no-result expected to run but no result recorded · · no data._
 
+#### A local server record held by a process rocm cannot query
+
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| service-unqueryable-01 - A record whose process cannot be queried is stopped as unverified, refused by remove, and cleared by remove --force<br>[`service-unqueryable-remove-force-clears-an-unverified-record`](#service-unqueryable-remove-force-clears-an-unverified-record) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| service-unqueryable-02 - --force is refused for a record whose process is confirmed running<br>[`service-unqueryable-force-never-passes-a-running-process`](#service-unqueryable-force-never-passes-a-running-process) | ✅ | ✅ | n/a | ✅ | ✅ |
+
 #### Artifact prefetch cleanup
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| artifact-prefetch-01 - A failed artifact cache write leaves no temporary marker<br>[`artifact-prefetch-failed-marker-leaves-no-temp`](#artifact-prefetch-failed-marker-leaves-no-temp) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| artifact-prefetch-01 - A failed artifact cache write leaves no temporary marker<br>[`artifact-prefetch-failed-marker-leaves-no-temp`](#artifact-prefetch-failed-marker-leaves-no-temp) | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 #### Automation watchers
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| automations-01 - Enabling a watcher confirms its mode<br>[`automations-enable-confirms-mode`](#automations-enable-confirms-mode) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| automations-02 - Disabling a watcher is confirmed<br>[`automations-disable-confirmed`](#automations-disable-confirmed) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| automations-03 - Enabling an unknown watcher is refused<br>[`automations-enable-unknown-refused`](#automations-enable-unknown-refused) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| automations-04 - Enabling during an in-flight daemon spawn starts no second daemon<br>[`automations-autostart-defers-during-spawn-window`](#automations-autostart-defers-during-spawn-window) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| automations-05 - A pending artifact-download proposal shows its approved cap in binary units<br>[`automations-proposal-size-uses-binary-units`](#automations-proposal-size-uses-binary-units) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| automations-01 - Enabling a watcher confirms its mode<br>[`automations-enable-confirms-mode`](#automations-enable-confirms-mode) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| automations-02 - Disabling a watcher is confirmed<br>[`automations-disable-confirmed`](#automations-disable-confirmed) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| automations-03 - Enabling an unknown watcher is refused<br>[`automations-enable-unknown-refused`](#automations-enable-unknown-refused) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| automations-04 - Enabling during an in-flight daemon spawn starts no second daemon<br>[`automations-autostart-defers-during-spawn-window`](#automations-autostart-defers-during-spawn-window) | ✅ | ✅ | n/a | ✅ | ✅ |
+| automations-05 - A pending artifact-download proposal shows its approved cap in binary units<br>[`automations-proposal-size-uses-binary-units`](#automations-proposal-size-uses-binary-units) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| automations-06 - Listing automations tolerates a torn audit-log tail<br>[`automations-tolerates-torn-audit-tail`](#automations-tolerates-torn-audit-tail) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| automations-07 - A full audit log is set aside and its recent history stays visible<br>[`automations-audit-log-rotates-at-cap`](#automations-audit-log-rotates-at-cap) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| automations-08 - Approving a proposal trims old review history but keeps older pending proposals<br>[`automations-review-compaction-keeps-pending`](#automations-review-compaction-keeps-pending) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| automations-09 - A further rotation shifts the whole chain and drops the oldest generation<br>[`automations-rotation-chain-shifts-and-drops-oldest`](#automations-rotation-chain-shifts-and-drops-oldest) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| automations-10 - A command still records its audit event when the torn audit log cannot be replaced<br>[`automations-torn-audit-tail-repaired-when-log-cannot-be-replaced`](#automations-torn-audit-tail-repaired-when-log-cannot-be-replaced) | ✅ | ✅ | n/a | n/a | n/a |
+| automations-11 - The background helper stops on its own once no watcher is enabled<br>[`automations-helper-stops-when-no-watcher-is-enabled`](#automations-helper-stops-when-no-watcher-is-enabled) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| automations-12 - A repeated thermal alert queues no second stop request while the first waits behind newer proposals<br>[`automations-thermal-stop-not-requeued-behind-newer-proposals`](#automations-thermal-stop-not-requeued-behind-newer-proposals) | ✅ | ✅ | n/a | ✅ | ✅ |
 
 #### Benchmarking a served endpoint
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| bench-01 - Benchmarking a running server reports measured throughput<br>[`bench-load-reports-throughput`](#bench-load-reports-throughput) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| bench-02 - A plain host address is accepted and still reaches the server<br>[`bench-load-accepts-plain-address`](#bench-load-accepts-plain-address) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| bench-03 - A benchmark whose every request is rejected fails loudly<br>[`bench-load-surfaces-failures`](#bench-load-surfaces-failures) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| bench-04 - The recorded CSV row carries the engine and per-output-token latency<br>[`bench-load-records-engine-and-tpot`](#bench-load-records-engine-and-tpot) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| bench-05 - Appending over results that predate the engine column warns about the split<br>[`bench-load-warns-on-engine-split`](#bench-load-warns-on-engine-split) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| bench-06 - Benchmarking a really served model reports throughput<br>[`bench-load-real-serve`](#bench-load-real-serve) | ✅ | ✅ | ✗ | ✗ | ❌FAIL | n/a | n/a | ✗ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| bench-01 - Benchmarking a running server reports measured throughput<br>[`bench-load-reports-throughput`](#bench-load-reports-throughput) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| bench-02 - A plain host address is accepted and still reaches the server<br>[`bench-load-accepts-plain-address`](#bench-load-accepts-plain-address) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| bench-03 - A benchmark whose every request is rejected fails loudly<br>[`bench-load-surfaces-failures`](#bench-load-surfaces-failures) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| bench-04 - The recorded CSV row carries the engine and per-output-token latency<br>[`bench-load-records-engine-and-tpot`](#bench-load-records-engine-and-tpot) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| bench-05 - Appending over results that predate the engine column warns about the split<br>[`bench-load-warns-on-engine-split`](#bench-load-warns-on-engine-split) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| bench-06 - Benchmarking a really served model reports throughput<br>[`bench-load-real-serve`](#bench-load-real-serve) | ✅ | ✅XPASS (flaky) | ✅ | n/a | n/a |
 
 #### Chat and endpoint detection
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| chat-01 - A served model is discoverable through the services list<br>[`chat-served-model-discoverable`](#chat-served-model-discoverable) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| chat-02 - The privacy notice is shown before using a local endpoint<br>[`chat-privacy-notice-accurate`](#chat-privacy-notice-accurate) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| chat-03 - Interactive chat uses a running managed model<br>[`chat-managed-model-interactive`](#chat-managed-model-interactive) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| chat-04 - The assistant is told what machine it is running on<br>[`chat-assistant-is-told-which-machine-it-is-on`](#chat-assistant-is-told-which-machine-it-is-on) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| chat-05 - A served model's endpoint is shown in the services list<br>[`chat-endpoint-shown-in-services`](#chat-endpoint-shown-in-services) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| chat-06 - Chat requests that include tool definitions are accepted<br>[`chat-tool-definitions-accepted`](#chat-tool-definitions-accepted) | ✗ | ✗ | ✗ | ✗ | ❌FAIL | ✅ | ✅ | ✗ |
-| chat-07 - End-to-end chat through a locally served model<br>[`chat-end-to-end-local-model`](#chat-end-to-end-local-model) | ✅ | ✅ | ✗ | ✗ | ❌FAIL | ✅ | ✅ | ✗ |
-| chat-08 - The chat CLI answers a one-shot prompt against a local server<br>[`chat-cli-oneshot-prompt`](#chat-cli-oneshot-prompt) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| chat-09 - The chat CLI reads a one-shot prompt from stdin<br>[`chat-cli-stdin-prompt`](#chat-cli-stdin-prompt) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| chat-01 - A served model is discoverable through the services list<br>[`chat-served-model-discoverable`](#chat-served-model-discoverable) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| chat-02 - The privacy notice is shown before using a local endpoint<br>[`chat-privacy-notice-accurate`](#chat-privacy-notice-accurate) | ✅ | ✅ | n/a | ✅ | ✅ |
+| chat-03 - Interactive chat uses a running managed model<br>[`chat-managed-model-interactive`](#chat-managed-model-interactive) | ✅ | ✅ | n/a | ✅ | ✅ |
+| chat-04 - The assistant is told what machine it is running on<br>[`chat-assistant-is-told-which-machine-it-is-on`](#chat-assistant-is-told-which-machine-it-is-on) | ✅ | ✅ | n/a | ✅ | ✅ |
+| chat-05 - A served model's endpoint is shown in the services list<br>[`chat-endpoint-shown-in-services`](#chat-endpoint-shown-in-services) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| chat-06 - Chat requests that include tool definitions are accepted<br>[`chat-tool-definitions-accepted`](#chat-tool-definitions-accepted) | ✗ | ✗ | ✅ | ✅ | ✅ |
+| chat-07 - End-to-end chat through a locally served model<br>[`chat-end-to-end-local-model`](#chat-end-to-end-local-model) | ✅ | ✅XPASS (flaky) | ✅ | ✅ | ✅ |
+| chat-08 - The chat CLI answers a one-shot prompt against a local server<br>[`chat-cli-oneshot-prompt`](#chat-cli-oneshot-prompt) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| chat-09 - The chat CLI reads a one-shot prompt from stdin<br>[`chat-cli-stdin-prompt`](#chat-cli-stdin-prompt) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| chat-10 - A vague request approved with --yes consults the planning assistant once<br>[`chat-freeform-yes-plans-once`](#chat-freeform-yes-plans-once) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| chat-11 - Asking the chat assistant to plan a vague request consults the planning assistant once<br>[`chat-assistant-plan-tool-plans-once`](#chat-assistant-plan-tool-plans-once) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| chat-12 - A client asking for a vague request to be planned gets the same plan as text and as action<br>[`chat-plan-tool-text-matches-action`](#chat-plan-tool-text-matches-action) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| chat-13 - A plan that serves on the CPU is refused, not shown<br>[`chat-planning-assistant-cpu-serve-refused`](#chat-planning-assistant-cpu-serve-refused) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| chat-14 - A plan that binds the server publicly is refused, not shown<br>[`chat-planning-assistant-public-bind-serve-refused`](#chat-planning-assistant-public-bind-serve-refused) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| chat-15 - A plan that binds a non-local host is refused, not shown<br>[`chat-planning-assistant-non-local-host-serve-refused`](#chat-planning-assistant-non-local-host-serve-refused) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| chat-16 - A plan that serves in the foreground is refused, not shown<br>[`chat-planning-assistant-unmanaged-serve-refused`](#chat-planning-assistant-unmanaged-serve-refused) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| chat-17 - A tool call carrying two sets of arguments is refused before any approval prompt<br>[`chat-ambiguous-tool-call-refused-before-approval`](#chat-ambiguous-tool-call-refused-before-approval) | ✅ | ✅ | n/a | ✅ | ✅ |
+| chat-18 - A whole tool-call request handed to the CLI runs the tool it names<br>[`chat-mcp-call-runs-a-whole-tool-call-request`](#chat-mcp-call-runs-a-whole-tool-call-request) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| chat-19 - A direct tool request carrying two sets of arguments is refused and runs nothing<br>[`chat-mcp-call-refuses-two-sets-of-arguments`](#chat-mcp-call-refuses-two-sets-of-arguments) | ✅ | ✅ | ✅ | ✅ | ✅ |
 
-#### ComfyUI install reports progress and makes failures actionable
+#### ComfyUI install reports progress, makes failures actionable and preserves the runtime
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| comfyui-01 - A failed dependency install names the log it wrote<br>[`comfyui-uv-install-failure-names-log`](#comfyui-uv-install-failure-names-log) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| comfyui-02 - A dependency install streams progress output<br>[`comfyui-uv-install-progress-streamed`](#comfyui-uv-install-progress-streamed) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| comfyui-03 - ComfyUI install refuses an ambiguous runtime choice and names every remediation<br>[`comfyui-ambiguous-runtime-actionable`](#comfyui-ambiguous-runtime-actionable) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| comfyui-04 - The source-archive download spinner renders progress and clears on completion<br>[`comfyui-source-download-shows-live-progress`](#comfyui-source-download-shows-live-progress) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| comfyui-05 - Reinstalling ComfyUI replaces its code and keeps the user's own files<br>[`comfyui-reinstall-keeps-user-data`](#comfyui-reinstall-keeps-user-data) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| comfyui-06 - A ComfyUI reinstall whose download fails leaves the existing install untouched<br>[`comfyui-reinstall-failed-download-changes-nothing`](#comfyui-reinstall-failed-download-changes-nothing) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| comfyui-07 - A ComfyUI reinstall dry run says what it replaces and keeps<br>[`comfyui-reinstall-dry-run-names-kept-folders`](#comfyui-reinstall-dry-run-names-kept-folders) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| comfyui-08 - A ComfyUI reinstall waits until the running ComfyUI is stopped<br>[`comfyui-reinstall-refused-while-running`](#comfyui-reinstall-refused-while-running) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| comfyui-09 - ComfyUI will not start a half-replaced install until the reinstall is finished<br>[`comfyui-interrupted-reinstall-blocks-start`](#comfyui-interrupted-reinstall-blocks-start) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| comfyui-10 - Reinstalling ComfyUI renames a folder of the user's that the new release also ships<br>[`comfyui-reinstall-sets-aside-colliding-entry`](#comfyui-reinstall-sets-aside-colliding-entry) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| comfyui-11 - A ComfyUI reinstall that fails after replacing the code says what it replaced and how to finish<br>[`comfyui-reinstall-failing-after-swap-names-the-finish`](#comfyui-reinstall-failing-after-swap-names-the-finish) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| comfyui-12 - A ComfyUI started while a reinstall downloads stops the reinstall before it replaces any code<br>[`comfyui-reinstall-rechecks-running-before-swap`](#comfyui-reinstall-rechecks-running-before-swap) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| comfyui-13 - A ComfyUI reinstall whose download is not a ComfyUI release leaves the install untouched<br>[`comfyui-reinstall-rejects-download-without-main-py`](#comfyui-reinstall-rejects-download-without-main-py) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| comfyui-01 - A failed dependency install names the log it wrote<br>[`comfyui-uv-install-failure-names-log`](#comfyui-uv-install-failure-names-log) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| comfyui-02 - A dependency install streams progress output<br>[`comfyui-uv-install-progress-streamed`](#comfyui-uv-install-progress-streamed) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| comfyui-03 - ComfyUI install refuses an ambiguous runtime choice and names every remediation<br>[`comfyui-ambiguous-runtime-actionable`](#comfyui-ambiguous-runtime-actionable) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| comfyui-04 - The source-archive download spinner renders progress and clears on completion<br>[`comfyui-source-download-shows-live-progress`](#comfyui-source-download-shows-live-progress) | ✅ | ✅ | n/a | ✅ | ✅ |
+| comfyui-05 - Reinstalling ComfyUI replaces its code and keeps the user's own files<br>[`comfyui-reinstall-keeps-user-data`](#comfyui-reinstall-keeps-user-data) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| comfyui-06 - A ComfyUI reinstall whose download fails leaves the existing install untouched<br>[`comfyui-reinstall-failed-download-changes-nothing`](#comfyui-reinstall-failed-download-changes-nothing) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| comfyui-07 - A ComfyUI reinstall dry run says what it replaces and keeps<br>[`comfyui-reinstall-dry-run-names-kept-folders`](#comfyui-reinstall-dry-run-names-kept-folders) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| comfyui-08 - A ComfyUI reinstall waits until the running ComfyUI is stopped<br>[`comfyui-reinstall-refused-while-running`](#comfyui-reinstall-refused-while-running) | ✅ | ✅ | n/a | ✅ | ✅ |
+| comfyui-09 - ComfyUI will not start a half-replaced install until the reinstall is finished<br>[`comfyui-interrupted-reinstall-blocks-start`](#comfyui-interrupted-reinstall-blocks-start) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| comfyui-10 - Reinstalling ComfyUI renames a folder of the user's that the new release also ships<br>[`comfyui-reinstall-sets-aside-colliding-entry`](#comfyui-reinstall-sets-aside-colliding-entry) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| comfyui-11 - A ComfyUI reinstall that fails after replacing the code says what it replaced and how to finish<br>[`comfyui-reinstall-failing-after-swap-names-the-finish`](#comfyui-reinstall-failing-after-swap-names-the-finish) | ✅ | ✅ | n/a | ✅ | ✅ |
+| comfyui-12 - A ComfyUI started while a reinstall downloads stops the reinstall before it replaces any code<br>[`comfyui-reinstall-rechecks-running-before-swap`](#comfyui-reinstall-rechecks-running-before-swap) | ✅ | ✅ | n/a | ✅ | ✅ |
+| comfyui-13 - A ComfyUI reinstall whose download is not a ComfyUI release leaves the install untouched<br>[`comfyui-reinstall-rejects-download-without-main-py`](#comfyui-reinstall-rejects-download-without-main-py) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| comfyui-14 - Installing ComfyUI does not replace the ROCm runtime with a CUDA one<br>[`comfyui-install-preserves-the-rocm-runtime`](#comfyui-install-preserves-the-rocm-runtime) | ❌FAIL | ✅ | n/a | n/a | n/a |
+| comfyui-15 - A ComfyUI install preview finds the runtime setup created without writing the registry<br>[`comfyui-install-finds-the-runtime-setup-created`](#comfyui-install-finds-the-runtime-setup-created) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| comfyui-16 - A ComfyUI install restores the registry entry of the runtime setup created<br>[`comfyui-install-restores-the-runtime-setup-created`](#comfyui-install-restores-the-runtime-setup-created) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| comfyui-17 - The install command a ComfyUI install preview prints works from the state the preview left<br>[`comfyui-install-preview-command-works-as-printed`](#comfyui-install-preview-command-works-as-printed) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| comfyui-18 - The install command a ComfyUI install preview prints reports a registry that cannot take the runtime back<br>[`comfyui-install-reports-a-registry-it-cannot-write`](#comfyui-install-reports-a-registry-it-cannot-write) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| comfyui-19 - A setup runtime that is no longer usable does not stop a ComfyUI install that has one ready runtime<br>[`comfyui-install-uses-the-ready-runtime-beside-an-unusable-setup-runtime`](#comfyui-install-uses-the-ready-runtime-beside-an-unusable-setup-runtime) | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 #### Configuration mutations
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| config-01 - Setting and clearing the default engine is confirmed<br>[`config-default-engine-set-and-cleared`](#config-default-engine-set-and-cleared) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| config-02 - Setting and clearing the default runtime is confirmed<br>[`config-default-runtime-set-and-cleared`](#config-default-runtime-set-and-cleared) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| config-03 - Choosing a telemetry mode is confirmed with its policy<br>[`config-telemetry-mode-confirmed`](#config-telemetry-mode-confirmed) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| config-04 - Choosing a permissions mode is confirmed<br>[`config-permissions-mode-confirmed`](#config-permissions-mode-confirmed) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| config-05 - Configuring an engine requires a target<br>[`config-set-engine-requires-target`](#config-set-engine-requires-target) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| config-06 - Enabling and disabling a cloud provider is confirmed<br>[`config-provider-enable-disable`](#config-provider-enable-disable) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| config-07 - The always-on local provider cannot be toggled as a cloud provider<br>[`config-local-provider-not-toggleable`](#config-local-provider-not-toggleable) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| config-08 - Saving a provider key without secure storage fails without leaking the key<br>[`config-provider-key-no-secret-storage`](#config-provider-key-no-secret-storage) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| config-01 - Setting and clearing the default engine is confirmed<br>[`config-default-engine-set-and-cleared`](#config-default-engine-set-and-cleared) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| config-02 - Setting and clearing the default runtime is confirmed<br>[`config-default-runtime-set-and-cleared`](#config-default-runtime-set-and-cleared) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| config-03 - Choosing a telemetry mode is confirmed with its policy<br>[`config-telemetry-mode-confirmed`](#config-telemetry-mode-confirmed) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| config-04 - Choosing a permissions mode is confirmed<br>[`config-permissions-mode-confirmed`](#config-permissions-mode-confirmed) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| config-05 - Configuring an engine requires a target<br>[`config-set-engine-requires-target`](#config-set-engine-requires-target) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| config-06 - Enabling and disabling a cloud provider is confirmed<br>[`config-provider-enable-disable`](#config-provider-enable-disable) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| config-07 - The always-on local provider cannot be toggled as a cloud provider<br>[`config-local-provider-not-toggleable`](#config-local-provider-not-toggleable) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| config-08 - Saving a provider key without secure storage fails without leaking the key<br>[`config-provider-key-no-secret-storage`](#config-provider-key-no-secret-storage) | ✅ | ✅ | n/a | ✅ | ✅ |
+| config-09 - A settings file the CLI cannot read stops it instead of hiding the user's runtimes<br>[`config-unreadable-settings-not-guessed`](#config-unreadable-settings-not-guessed) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| config-10 - Changing a setting keeps a private settings file private<br>[`config-save-keeps-a-private-settings-file-private`](#config-save-keeps-a-private-settings-file-private) | ✅ | ✅ | n/a | ✅ | ✅ |
+| config-11 - Changing a setting through a linked settings file keeps the link<br>[`config-save-keeps-a-linked-settings-file-linked`](#config-save-keeps-a-linked-settings-file-linked) | ✅ | ✅ | n/a | ✅ | ✅ |
 
 #### Diagnosing failures and listing fixes
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| diagnose-01 - Diagnosing a recognised failure reports a likely cause and a fix<br>[`diagnose-matches-known-symptom`](#diagnose-matches-known-symptom) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-02 - Diagnosing any failure always gives the user a way to escalate<br>[`diagnose-always-offers-a-way-forward`](#diagnose-always-offers-a-way-forward) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-03 - A diagnosis is available in machine-readable form for tooling<br>[`diagnose-json-has-match-flag`](#diagnose-json-has-match-flag) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-04 - The user can see every fix the CLI knows how to apply<br>[`diagnose-fix-lists-known-recipes`](#diagnose-fix-lists-known-recipes) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-05 - Previewing a fix explains the change without making it<br>[`diagnose-fix-dry-run-changes-nothing`](#diagnose-fix-dry-run-changes-nothing) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-06 - Asking for a fix the CLI does not know is refused clearly<br>[`diagnose-fix-unknown-id-rejected`](#diagnose-fix-unknown-id-rejected) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-07 - Asking for a fix by its position in the diagnosis is corrected<br>[`diagnose-fix-position-argument-rejected`](#diagnose-fix-position-argument-rejected) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-08 - A fix that changes the machine is not applied without agreement<br>[`diagnose-fix-requires-agreement-before-changing-anything`](#diagnose-fix-requires-agreement-before-changing-anything) | ✅ | ✅ | ✅ | ✅ | n/a | n/a | n/a | ✅ |
-| diagnose-09 - A tool is told plainly when no cause was established<br>[`diagnose-json-states-when-nothing-matched`](#diagnose-json-states-when-nothing-matched) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-10 - A platform the catalog does not cover says so and routes onward<br>[`diagnose-states-whether-the-platform-is-covered`](#diagnose-states-whether-the-platform-is-covered) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-11 - A fix meant for another operating system is declined, not attempted<br>[`diagnose-fix-inapplicable-here-is-declined-not-attempted`](#diagnose-fix-inapplicable-here-is-declined-not-attempted) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-12 - The CLI offers every fix its catalog documents<br>[`diagnose-fix-catalog-is-complete`](#diagnose-fix-catalog-is-complete) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-13 - A vLLM engine-startup import failure is recognised from its error text<br>[`diagnose-recognises-the-engine-import-failure`](#diagnose-recognises-the-engine-import-failure) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| diagnose-14 - A fix whose steps span two shells says which shell each step runs in<br>[`diagnose-fix-says-which-shell-each-step-runs-in`](#diagnose-fix-says-which-shell-each-step-runs-in) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-15 - A fix whose helper command fails explains why, on stderr, with exit code 4<br>[`diagnose-fix-command-failure-reported-on-stderr`](#diagnose-fix-command-failure-reported-on-stderr) | ✅ | ✅ | ✅ | ✅ | n/a | n/a | n/a | ✅ |
-| diagnose-16 - Declining the confirmation prompt on a real terminal is reported the same way<br>[`diagnose-fix-interactive-decline-reported`](#diagnose-fix-interactive-decline-reported) | ✅ | ✅ | ✅ | ✅ | n/a | n/a | n/a | ✅ |
-| diagnose-17 - A WSL machine is never given a bare-metal cause<br>[`diagnose-wsl-never-reports-bare-metal-causes`](#diagnose-wsl-never-reports-bare-metal-causes) | n/a | n/a | n/a | n/a | n/a | ✅ | ✅ | n/a |
-| diagnose-18 - A WSL remedy is explained rather than carried out<br>[`diagnose-wsl-fix-is-explained-not-attempted`](#diagnose-wsl-fix-is-explained-not-attempted) | n/a | n/a | n/a | n/a | n/a | ✅ | ✅ | n/a |
-| diagnose-19 - Asking about a machine that cannot be reached is refused, not substituted<br>[`diagnose-unreachable-machine-is-refused-not-substituted`](#diagnose-unreachable-machine-is-refused-not-substituted) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-20 - Previewing a fix that needs sudo and a re-login says so, and that it's auto-applicable here<br>[`diagnose-fix-preview-states-required-flags`](#diagnose-fix-preview-states-required-flags) | ✅ | ✅ | ✅ | ✅ | n/a | n/a | n/a | ✅ |
-| diagnose-21 - A model this machine cannot serve is refused before anything is downloaded<br>[`diagnose-model-too-large-is-refused-with-something-that-fits`](#diagnose-model-too-large-is-refused-with-something-that-fits) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-22 - A model this machine can serve is reported ready, with the engine that would serve it<br>[`diagnose-model-that-fits-is-ready-and-names-the-engine`](#diagnose-model-that-fits-is-ready-and-names-the-engine) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-23 - A recipe catalog that cannot be read is not reported as an incompatible model<br>[`diagnose-model-unreachable-catalog-is-not-an-incompatible-model`](#diagnose-model-unreachable-catalog-is-not-an-incompatible-model) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-24 - A model outside the curated catalog is undetermined, not blocked<br>[`diagnose-model-not-curated-is-undetermined-not-blocked`](#diagnose-model-not-curated-is-undetermined-not-blocked) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-25 - A model that runs below its recommended system RAM is degraded, not blocked<br>[`diagnose-model-below-recommended-ram-is-degraded-not-blocked`](#diagnose-model-below-recommended-ram-is-degraded-not-blocked) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-26 - Asking --model with --distro is refused before answering for the wrong machine<br>[`diagnose-model-with-distro-is-refused-not-answered-for-the-local-host`](#diagnose-model-with-distro-is-refused-not-answered-for-the-local-host) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-27 - A fix that only explains itself here is not advertised as one the CLI will run<br>[`diagnose-fix-applicability-is-per-machine`](#diagnose-fix-applicability-is-per-machine) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-28 - A fix that needs more information says what it needs and changes nothing<br>[`diagnose-fix-needing-an-argument-says-so`](#diagnose-fix-needing-an-argument-says-so) | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | n/a | ✅ |
-| diagnose-29 - Asking what a report would say shows it and sends nothing<br>[`diagnose-report-is-shown-and-not-sent`](#diagnose-report-is-shown-and-not-sent) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-30 - What a report would carry never identifies the machine<br>[`diagnose-report-carries-no-identifying-detail`](#diagnose-report-carries-no-identifying-detail) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-31 - Asking the CLI for a way to send a report, without asking to see it first, is refused<br>[`diagnose-send-without-report-is-refused`](#diagnose-send-without-report-is-refused) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-32 - Asking to send on a machine with no desktop prints the address and a link instead of starting a mail client<br>[`diagnose-send-on-a-headless-machine-prints-instead-of-opening`](#diagnose-send-on-a-headless-machine-prints-instead-of-opening) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| diagnose-33 - The fix for a shadowed compilation library changes nothing and recommends nothing<br>[`diagnose-fix-comgr-conflict-is-advisory-only`](#diagnose-fix-comgr-conflict-is-advisory-only) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| diagnose-34 - A tool can read the catalog without parsing prose<br>[`diagnose-fix-catalog-is-machine-readable`](#diagnose-fix-catalog-is-machine-readable) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-35 - Asking to apply one fix in machine-readable form is refused<br>[`diagnose-fix-catalog-json-rejects-a-fix-id`](#diagnose-fix-catalog-json-rejects-a-fix-id) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| diagnose-36 - A vLLM startup OOM receives conditional remediation<br>[`diagnose-vllm-oom-is-conditional`](#diagnose-vllm-oom-is-conditional) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| diagnose-37 - Another engine's OOM is not blamed on a vLLM mention elsewhere in the paste<br>[`diagnose-vllm-oom-not-attributed-across-rendered-lines`](#diagnose-vllm-oom-not-attributed-across-rendered-lines) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| diagnose-38 - Fixing a missing PATH entry prepends it and survives an apostrophe already on the real PATH<br>[`diagnose-fix-path-prepends-with-apostrophe-intact`](#diagnose-fix-path-prepends-with-apostrophe-intact) | n/a | n/a | n/a | n/a | ✅ | n/a | n/a | n/a |
-| diagnose-39 - A fix-6-path run that cannot read the real User PATH aborts instead of wiping it<br>[`diagnose-fix-path-aborts-on-unreadable-user-path`](#diagnose-fix-path-aborts-on-unreadable-user-path) | n/a | n/a | n/a | n/a | ✅ | n/a | n/a | n/a |
-| diagnose-40 - A GPU with no ROCm build is explained, and nothing is offered to install<br>[`diagnose-unsupported-gpu-is-explained-not-fixed`](#diagnose-unsupported-gpu-is-explained-not-fixed) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| diagnose-41 - On Windows the diagnosis agrees with the inspection about the old display driver<br>[`diagnose-windows-display-driver-advice-follows-the-inspection`](#diagnose-windows-display-driver-advice-follows-the-inspection) | n/a | n/a | n/a | n/a | ✅ | n/a | n/a | n/a |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| diagnose-01 - Diagnosing a recognised failure reports a likely cause and a fix<br>[`diagnose-matches-known-symptom`](#diagnose-matches-known-symptom) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-02 - Diagnosing any failure always gives the user a way to escalate<br>[`diagnose-always-offers-a-way-forward`](#diagnose-always-offers-a-way-forward) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-03 - A diagnosis is available in machine-readable form for tooling<br>[`diagnose-json-has-match-flag`](#diagnose-json-has-match-flag) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-04 - The user can see every fix the CLI knows how to apply<br>[`diagnose-fix-lists-known-recipes`](#diagnose-fix-lists-known-recipes) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-05 - Previewing a fix explains the change without making it<br>[`diagnose-fix-dry-run-changes-nothing`](#diagnose-fix-dry-run-changes-nothing) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-06 - Asking for a fix the CLI does not know is refused clearly<br>[`diagnose-fix-unknown-id-rejected`](#diagnose-fix-unknown-id-rejected) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-07 - Asking for a fix by its position in the diagnosis is corrected<br>[`diagnose-fix-position-argument-rejected`](#diagnose-fix-position-argument-rejected) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-08 - A fix that changes the machine is not applied without agreement<br>[`diagnose-fix-requires-agreement-before-changing-anything`](#diagnose-fix-requires-agreement-before-changing-anything) | ✅ | ✅ | n/a | n/a | n/a |
+| diagnose-09 - A tool is told plainly when no cause was established<br>[`diagnose-json-states-when-nothing-matched`](#diagnose-json-states-when-nothing-matched) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-10 - A platform the catalog does not cover says so and routes onward<br>[`diagnose-states-whether-the-platform-is-covered`](#diagnose-states-whether-the-platform-is-covered) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-11 - A fix meant for another operating system is declined, not attempted<br>[`diagnose-fix-inapplicable-here-is-declined-not-attempted`](#diagnose-fix-inapplicable-here-is-declined-not-attempted) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-12 - The CLI offers every fix its catalog documents<br>[`diagnose-fix-catalog-is-complete`](#diagnose-fix-catalog-is-complete) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-13 - A vLLM engine-startup import failure is recognised from its error text<br>[`diagnose-recognises-the-engine-import-failure`](#diagnose-recognises-the-engine-import-failure) | ✅ | ✅ | n/a | ✅ | ✅ |
+| diagnose-14 - A fix whose steps span two shells says which shell each step runs in<br>[`diagnose-fix-says-which-shell-each-step-runs-in`](#diagnose-fix-says-which-shell-each-step-runs-in) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-15 - A fix whose helper command fails explains why, on stderr, with exit code 4<br>[`diagnose-fix-command-failure-reported-on-stderr`](#diagnose-fix-command-failure-reported-on-stderr) | ✅ | ✅ | n/a | n/a | n/a |
+| diagnose-16 - Declining the confirmation prompt on a real terminal is reported the same way<br>[`diagnose-fix-interactive-decline-reported`](#diagnose-fix-interactive-decline-reported) | ✅ | ✅ | n/a | n/a | n/a |
+| diagnose-17 - A WSL machine is never given a bare-metal cause<br>[`diagnose-wsl-never-reports-bare-metal-causes`](#diagnose-wsl-never-reports-bare-metal-causes) | n/a | n/a | n/a | ✅ | ✅ |
+| diagnose-18 - A WSL remedy is explained rather than carried out<br>[`diagnose-wsl-fix-is-explained-not-attempted`](#diagnose-wsl-fix-is-explained-not-attempted) | n/a | n/a | n/a | ✅ | ✅ |
+| diagnose-19 - Asking about a machine that cannot be reached is refused, not substituted<br>[`diagnose-unreachable-machine-is-refused-not-substituted`](#diagnose-unreachable-machine-is-refused-not-substituted) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-20 - Previewing a fix that needs sudo and a re-login says so, and that it's auto-applicable here<br>[`diagnose-fix-preview-states-required-flags`](#diagnose-fix-preview-states-required-flags) | ✅ | ✅ | n/a | n/a | n/a |
+| diagnose-21 - A model this machine cannot serve is refused before anything is downloaded<br>[`diagnose-model-too-large-is-refused-with-something-that-fits`](#diagnose-model-too-large-is-refused-with-something-that-fits) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-22 - A model this machine can serve is reported ready, with the engine that would serve it<br>[`diagnose-model-that-fits-is-ready-and-names-the-engine`](#diagnose-model-that-fits-is-ready-and-names-the-engine) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-23 - A recipe catalog that cannot be read is not reported as an incompatible model<br>[`diagnose-model-unreachable-catalog-is-not-an-incompatible-model`](#diagnose-model-unreachable-catalog-is-not-an-incompatible-model) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-24 - A model outside the curated catalog is undetermined, not blocked<br>[`diagnose-model-not-curated-is-undetermined-not-blocked`](#diagnose-model-not-curated-is-undetermined-not-blocked) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-25 - A model that runs below its recommended system RAM is degraded, not blocked<br>[`diagnose-model-below-recommended-ram-is-degraded-not-blocked`](#diagnose-model-below-recommended-ram-is-degraded-not-blocked) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-26 - Asking --model with --distro is refused before answering for the wrong machine<br>[`diagnose-model-with-distro-is-refused-not-answered-for-the-local-host`](#diagnose-model-with-distro-is-refused-not-answered-for-the-local-host) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-27 - A fix that only explains itself here is not advertised as one the CLI will run<br>[`diagnose-fix-applicability-is-per-machine`](#diagnose-fix-applicability-is-per-machine) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-28 - A fix that needs more information says what it needs and changes nothing<br>[`diagnose-fix-needing-an-argument-says-so`](#diagnose-fix-needing-an-argument-says-so) | ✅ | ✅ | ✅ | n/a | n/a |
+| diagnose-29 - Asking what a report would say shows it and sends nothing<br>[`diagnose-report-is-shown-and-not-sent`](#diagnose-report-is-shown-and-not-sent) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-30 - What a report would carry never identifies the machine<br>[`diagnose-report-carries-no-identifying-detail`](#diagnose-report-carries-no-identifying-detail) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-31 - Asking the CLI for a way to send a report, without asking to see it first, is refused<br>[`diagnose-send-without-report-is-refused`](#diagnose-send-without-report-is-refused) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-32 - Asking to send on a machine with no desktop prints the address and a link instead of starting a mail client<br>[`diagnose-send-on-a-headless-machine-prints-instead-of-opening`](#diagnose-send-on-a-headless-machine-prints-instead-of-opening) | ✅ | ✅ | n/a | ✅ | ✅ |
+| diagnose-33 - The fix for a shadowed compilation library changes nothing and recommends nothing<br>[`diagnose-fix-comgr-conflict-is-advisory-only`](#diagnose-fix-comgr-conflict-is-advisory-only) | ✅ | ✅ | n/a | ✅ | ✅ |
+| diagnose-34 - A tool can read the catalog without parsing prose, and the shared exit code 2 can be told apart<br>[`diagnose-fix-catalog-is-machine-readable`](#diagnose-fix-catalog-is-machine-readable) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-35 - Asking to apply one fix in machine-readable form is refused<br>[`diagnose-fix-catalog-json-rejects-a-fix-id`](#diagnose-fix-catalog-json-rejects-a-fix-id) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-36 - A vLLM startup OOM receives conditional remediation<br>[`diagnose-vllm-oom-is-conditional`](#diagnose-vllm-oom-is-conditional) | ✅ | ✅ | n/a | ✅ | ✅ |
+| diagnose-37 - Another engine's OOM is not blamed on a vLLM mention elsewhere in the paste<br>[`diagnose-vllm-oom-not-attributed-across-rendered-lines`](#diagnose-vllm-oom-not-attributed-across-rendered-lines) | ✅ | ✅ | n/a | ✅ | ✅ |
+| diagnose-38 - Fixing a missing PATH entry prepends it and survives an apostrophe already on the real PATH<br>[`diagnose-fix-path-prepends-with-apostrophe-intact`](#diagnose-fix-path-prepends-with-apostrophe-intact) | n/a | n/a | ✅ | n/a | n/a |
+| diagnose-39 - A fix-6-path run that cannot read the real User PATH aborts instead of wiping it<br>[`diagnose-fix-path-aborts-on-unreadable-user-path`](#diagnose-fix-path-aborts-on-unreadable-user-path) | n/a | n/a | ✅ | n/a | n/a |
+| diagnose-40 - A GPU with no ROCm build is explained, and nothing is offered to install<br>[`diagnose-unsupported-gpu-is-explained-not-fixed`](#diagnose-unsupported-gpu-is-explained-not-fixed) | ✅ | ✅ | n/a | ✅ | ✅ |
+| diagnose-41 - On Windows the diagnosis agrees with the inspection about the old display driver<br>[`diagnose-windows-display-driver-advice-follows-the-inspection`](#diagnose-windows-display-driver-advice-follows-the-inspection) | n/a | n/a | ✅ | n/a | n/a |
+| diagnose-42 - Stale repo advice on Ubuntu 24.04 names the planted repo files and a driver reinstall that exists<br>[`diagnose-stale-repos-advice-names-the-driver-reinstall`](#diagnose-stale-repos-advice-names-the-driver-reinstall) | ✅ | ✅ | n/a | ✅ | ✅ |
+| diagnose-43 - The lines printed for the MSVC runtime fix avoid the constructs known to break in Windows PowerShell, and the verify line is a PowerShell command<br>[`diagnose-msvc-verify-line-text-is-powershell-safe`](#diagnose-msvc-verify-line-text-is-powershell-safe) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-44 - The lines printed for the GPU override fix avoid the constructs known to break in Windows PowerShell<br>[`diagnose-override-fix-lines-are-powershell-safe`](#diagnose-override-fix-lines-are-powershell-safe) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-45 - The lines printed for the PATH fix avoid the constructs known to break in Windows PowerShell<br>[`diagnose-path-fix-lines-are-powershell-safe`](#diagnose-path-fix-lines-are-powershell-safe) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-46 - The verify line printed for the GPU override cause reads the override and uses python3<br>[`diagnose-override-verify-line-names-python3`](#diagnose-override-verify-line-names-python3) | ✅ | ✅ | n/a | ✅ | ✅ |
+| diagnose-47 - The verify line printed for the PATH cause is rocminfo alone, with no hipcc<br>[`diagnose-path-verify-line-is-rocminfo-alone`](#diagnose-path-verify-line-is-rocminfo-alone) | ✅ | ✅ | n/a | ✅ | ✅ |
+| diagnose-48 - On Windows the diagnosis lists the HIP SDK cause only when the inspection finds something that needs it<br>[`diagnose-windows-hip-sdk-advice-follows-the-inspection`](#diagnose-windows-hip-sdk-advice-follows-the-inspection) | n/a | n/a | ✅ | n/a | n/a |
+| diagnose-49 - A GGUF outside the catalog is sized from its header and reported as an estimate, not a verdict<br>[`diagnose-model-gguf-is-estimated-from-its-header-not-judged`](#diagnose-model-gguf-is-estimated-from-its-header-not-judged) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-50 - The text report labels a GGUF estimate as an estimate and never calls the file ready or blocked<br>[`diagnose-model-gguf-estimate-is-labelled-in-the-text-report`](#diagnose-model-gguf-estimate-is-labelled-in-the-text-report) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-51 - A prepared problem report never asks the hub about a model<br>[`diagnose-report-never-reaches-the-hub-for-a-model`](#diagnose-report-never-reaches-the-hub-for-a-model) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-52 - Naming a model's multimodal projector says what it is and names the model<br>[`diagnose-a-projector-named-exactly-is-answered-as-a-projector`](#diagnose-a-projector-named-exactly-is-answered-as-a-projector) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-53 - The context options are refused without a model to apply them to<br>[`diagnose-context-options-need-a-model`](#diagnose-context-options-need-a-model) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-54 - A curated model is told the context options do not apply to it<br>[`diagnose-context-options-do-not-apply-to-a-curated-model`](#diagnose-context-options-do-not-apply-to-a-curated-model) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-55 - A GGUF path that does not exist is answered as a path to check, not a model to report<br>[`diagnose-a-missing-gguf-path-is-a-path-to-check`](#diagnose-a-missing-gguf-path-is-a-path-to-check) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-56 - A bare repository with a context size is told to name a quantization, and nothing is fetched<br>[`diagnose-a-bare-repository-with-a-context-size-asks-for-a-quantization`](#diagnose-a-bare-repository-with-a-context-size-asks-for-a-quantization) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-57 - A quantization that matches nothing lists the repository's files, projectors marked<br>[`diagnose-a-quantization-that-matches-nothing-lists-every-gguf`](#diagnose-a-quantization-that-matches-nothing-lists-every-gguf) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-58 - A problem report names the CLI version that rocm version prints<br>[`diagnose-report-names-the-cli-version`](#diagnose-report-names-the-cli-version) | ✅ | ✅ | n/a | ✅ | ✅ |
+| diagnose-59 - A pasted error piped to the diagnosis is diagnosed the same as if it had been passed safely<br>[`diagnose-a-piped-paste-is-diagnosed-as-pasted`](#diagnose-a-piped-paste-is-diagnosed-as-pasted) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-60 - Pasting the error at the terminal is explained, and the paste is diagnosed when the user ends it<br>[`diagnose-a-paste-at-the-terminal-is-explained-and-diagnosed`](#diagnose-a-paste-at-the-terminal-is-explained-and-diagnosed) | ✅ | ✅ | n/a | ✅ | ✅ |
+| diagnose-61 - An error file that cannot be read, or is not text, is refused as a usage error<br>[`diagnose-an-unreadable-error-file-is-a-usage-error`](#diagnose-an-unreadable-error-file-is-a-usage-error) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-62 - A tool can tell which causes the pasted error contributed to<br>[`diagnose-json-says-which-causes-the-paste-contributed-to`](#diagnose-json-says-which-causes-the-paste-contributed-to) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-63 - The human-readable diagnosis marks a cause the pasted error did not contribute to<br>[`diagnose-text-marks-causes-the-paste-did-not-contribute-to`](#diagnose-text-marks-causes-the-paste-did-not-contribute-to) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-64 - Without a pasted error no cause is credited to one, and none is marked<br>[`diagnose-without-a-paste-credits-no-cause-to-one`](#diagnose-without-a-paste-credits-no-cause-to-one) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-65 - The verify line printed for the render-group fix shows who owns the GPU compute device<br>[`diagnose-render-group-verify-line-shows-who-owns-the-gpu-device`](#diagnose-render-group-verify-line-shows-who-owns-the-gpu-device) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-66 - The fix for a mismatched framework wheel names the part of the version it compares<br>[`diagnose-wheel-mismatch-fix-names-the-release-it-compares`](#diagnose-wheel-mismatch-fix-names-the-release-it-compares) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-67 - Diagnosing a failed load of the ROCm runtime library names the release the framework and the system must share<br>[`diagnose-wheel-mismatch-cause-names-the-release-it-compares`](#diagnose-wheel-mismatch-cause-names-the-release-it-compares) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| diagnose-68 - A fix whose helper command never finishes says the change may be partial and how to check it<br>[`diagnose-fix-command-timeout-says-change-may-be-partial`](#diagnose-fix-command-timeout-says-change-may-be-partial) | ✅ | ✅ | n/a | n/a | n/a |
+| diagnose-69 - Clearing the GPU override stops when the saved value cannot be read, instead of calling it gone<br>[`diagnose-fix-override-aborts-on-unreadable-user-scope`](#diagnose-fix-override-aborts-on-unreadable-user-scope) | n/a | n/a | ✅ | n/a | n/a |
+| diagnose-70 - A dry run of the discrete-GPU pin that cannot read the saved device setting stops with exit code 4 and previews no change<br>[`diagnose-fix-igpu-aborts-on-unreadable-user-scope`](#diagnose-fix-igpu-aborts-on-unreadable-user-scope) | n/a | n/a | ✅ | n/a | n/a |
 
 #### Download-progress spinner under a real terminal
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| download-progress-01 - The tarball download spinner renders progress and clears on completion<br>[`download-progress-linux-tarball-install-shows-live-progress`](#download-progress-linux-tarball-install-shows-live-progress) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| download-progress-01 - The tarball download spinner renders progress and clears on completion<br>[`download-progress-linux-tarball-install-shows-live-progress`](#download-progress-linux-tarball-install-shows-live-progress) | ✅ | ✅ | n/a | ✅ | ✅ |
 
 #### Driver installation planning
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| driver-install-01 - Previewing the WSL driver install produces an actionable packaged plan<br>[`driver-install-wsl-dry-run-plan`](#driver-install-wsl-dry-run-plan) | n/a | n/a | n/a | n/a | n/a | ✅ | ✅ | n/a |
-| driver-install-02 - Reviewing the WSL driver install requires approval before execution<br>[`driver-install-wsl-review-requires-approval`](#driver-install-wsl-review-requires-approval) | n/a | n/a | n/a | n/a | n/a | ✅ | ✅ | n/a |
-| driver-install-03 - Installing a ROCDXG release with no known digest is refused<br>[`driver-install-wsl-unverified-release-refused`](#driver-install-wsl-unverified-release-refused) | n/a | n/a | n/a | n/a | n/a | ✅ | ✅ | n/a |
-| driver-install-04 - On Windows the driver install reports the display driver and changes nothing<br>[`driver-install-windows-reports-and-changes-nothing`](#driver-install-windows-reports-and-changes-nothing) | n/a | n/a | n/a | n/a | ✅ | n/a | n/a | n/a |
-| driver-install-05 - On Windows approving the driver install still changes nothing<br>[`driver-install-windows-approval-changes-nothing`](#driver-install-windows-approval-changes-nothing) | n/a | n/a | n/a | n/a | ✅ | n/a | n/a | n/a |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| driver-install-01 - Previewing the WSL driver install produces an actionable packaged plan<br>[`driver-install-wsl-dry-run-plan`](#driver-install-wsl-dry-run-plan) | n/a | n/a | n/a | ✅ | ✅ |
+| driver-install-02 - Reviewing the WSL driver install requires approval before execution<br>[`driver-install-wsl-review-requires-approval`](#driver-install-wsl-review-requires-approval) | n/a | n/a | n/a | ✅ | ✅ |
+| driver-install-03 - Installing a ROCDXG release with no known digest is refused<br>[`driver-install-wsl-unverified-release-refused`](#driver-install-wsl-unverified-release-refused) | n/a | n/a | n/a | ✅ | ✅ |
+| driver-install-04 - On Windows the driver install reports the display driver and changes nothing<br>[`driver-install-windows-reports-and-changes-nothing`](#driver-install-windows-reports-and-changes-nothing) | n/a | n/a | ✅ | n/a | n/a |
+| driver-install-05 - On Windows approving the driver install still changes nothing<br>[`driver-install-windows-approval-changes-nothing`](#driver-install-windows-approval-changes-nothing) | n/a | n/a | ✅ | n/a | n/a |
+| driver-install-06 - Previewing the driver install on a real bare-metal host plans release-appropriate driver setup<br>[`driver-install-bare-metal-host-plan`](#driver-install-bare-metal-host-plan) | ✅ | ✅ | n/a | n/a | n/a |
+| driver-install-07 - An invalid ROCM_CLI_AMDGPU_DRIVER_VERSION override refuses the plan<br>[`driver-install-invalid-version-override-refused`](#driver-install-invalid-version-override-refused) | ✅ | ✅ | n/a | n/a | n/a |
+| driver-install-08 - A retired version pin variable refuses the plan until the advised variable replaces it<br>[`driver-install-retired-version-variable-refused`](#driver-install-retired-version-variable-refused) | ✅ | ✅ | n/a | n/a | n/a |
 
 #### Engine shell
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| engine-shell-01 - Entering an engine shell is visibly different from the shell you left<br>[`engine-shell-marks-the-prompt`](#engine-shell-marks-the-prompt) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| engine-shell-01 - Entering an engine shell is visibly different from the shell you left<br>[`engine-shell-marks-the-prompt`](#engine-shell-marks-the-prompt) | ✅ | ✅ | n/a | ✅ | ✅ |
 
 #### GPU detection and system inspection
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| examine-01 - The CLI reports its version<br>[`examine-version`](#examine-version) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| examine-02 - The CLI lists all supported engines<br>[`examine-engines-list`](#examine-engines-list) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| examine-03 - The help output lists subcommands in alphabetical order<br>[`examine-help-lists-subcommands-alphabetically`](#examine-help-lists-subcommands-alphabetically) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| examine-04 - System inspection detects the GPU and driver<br>[`examine-detects-gpu-and-driver`](#examine-detects-gpu-and-driver) | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | n/a | ✅ |
-| examine-05 - System inspection names the engine this machine serves on<br>[`examine-reports-host-default-engine`](#examine-reports-host-default-engine) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| examine-06 - System inspection distinguishes CLI-managed from pre-existing ROCm<br>[`examine-distinguishes-unmanaged-rocm`](#examine-distinguishes-unmanaged-rocm) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| examine-07 - What the inspection tells a tool matches what it tells a person<br>[`examine-machine-readable-report`](#examine-machine-readable-report) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| examine-08 - Both forms of the inspection agree about the GPU<br>[`examine-both-forms-agree-on-gpu`](#examine-both-forms-agree-on-gpu) | ✅ | ✅ | ✅ | ✅ | ✅ | ✗ | ✗ | ✅ |
-| examine-09 - Inspecting a machine reports what it finds without failing<br>[`examine-reports-without-failing`](#examine-reports-without-failing) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| examine-10 - The user can leave the frameworks out of the inspection<br>[`examine-can-skip-framework-probing`](#examine-can-skip-framework-probing) | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | n/a | ✅ |
-| examine-11 - System inspection recognizes a WSL host<br>[`examine-detects-wsl`](#examine-detects-wsl) | n/a | n/a | n/a | n/a | n/a | ✅ | ✅ | n/a |
-| examine-12 - The driver install dry-run shows the effective repo version<br>[`examine-install-driver-dry-run-resolves-repo-version`](#examine-install-driver-dry-run-resolves-repo-version) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| examine-13 - Listing engines explains the default-engine marker<br>[`examine-engines-list-shows-default-engine-legend`](#examine-engines-list-shows-default-engine-legend) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| examine-14 - Inspecting the system explains the default-engine marker<br>[`examine-shows-default-engine-legend`](#examine-shows-default-engine-legend) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| examine-15 - The framework report describes the runtime the engines will use<br>[`examine-framework-names-the-interpreter-that-answered`](#examine-framework-names-the-interpreter-that-answered) | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | n/a | ✅ |
-| examine-16 - The scripting form names the setup runtime folder unaided<br>[`examine-json-names-the-setup-runtime-folder`](#examine-json-names-the-setup-runtime-folder) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| examine-17 - The machine-readable report lists every GPU the kernel sees<br>[`examine-lists-every-gpu-with-its-address-and-target`](#examine-lists-every-gpu-with-its-address-and-target) | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | n/a | ✅ |
-| examine-18 - The inspection says which code object manager libraries the machine holds<br>[`examine-reports-code-object-manager-copies`](#examine-reports-code-object-manager-copies) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| examine-19 - The inspection finds the compilation library the CLI installed itself<br>[`examine-finds-the-managed-runtimes-own-compilation-library`](#examine-finds-the-managed-runtimes-own-compilation-library) | ✅ | ✅ | ✅ | ✅ | n/a | n/a | n/a | ✅ |
-| examine-20 - The inspection names a distribution whose release file uses single quotes<br>[`examine-reads-single-quoted-os-release`](#examine-reads-single-quoted-os-release) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| examine-21 - The inspection names the distribution a repeated release-file entry ends on<br>[`examine-reads-last-os-release-assignment`](#examine-reads-last-os-release-assignment) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| examine-22 - The inspection says which line of an unreadable release file it could not read<br>[`examine-reports-unreadable-os-release`](#examine-reports-unreadable-os-release) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| examine-23 - An unreadable release file degrades the verdict on a machine with a GPU<br>[`examine-degrades-on-unreadable-os-release`](#examine-degrades-on-unreadable-os-release) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| examine-24 - GPU telemetry survives an amd-smi that outruns the pipe buffer<br>[`examine-telemetry-survives-large-amd-smi-output`](#examine-telemetry-survives-large-amd-smi-output) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| examine-25 - A stalled amd-smi leaves a bounded note that names the timeout<br>[`examine-telemetry-note-is-bounded-when-amd-smi-stalls`](#examine-telemetry-note-is-bounded-when-amd-smi-stalls) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| examine-26 - A stalled monitor probe keeps the static data and explains itself<br>[`examine-telemetry-note-names-the-stalled-monitor-probe`](#examine-telemetry-note-names-the-stalled-monitor-probe) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| examine-27 - The inspection falls back to /usr/lib/os-release when /etc/os-release is absent<br>[`examine-falls-back-to-usr-lib-os-release`](#examine-falls-back-to-usr-lib-os-release) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| examine-28 - An unreadable release file degrades the verdict on a machine with a GPU<br>[`examine-degrades-on-unreadable-release-file`](#examine-degrades-on-unreadable-release-file) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| examine-29 - On Windows the inspection reports the display driver and judges its age by its date<br>[`examine-windows-driver-version-date-and-age`](#examine-windows-driver-version-date-and-age) | n/a | n/a | n/a | n/a | ✅ | n/a | n/a | n/a |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| examine-01 - The CLI reports its version<br>[`examine-version`](#examine-version) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| examine-02 - The CLI lists all supported engines<br>[`examine-engines-list`](#examine-engines-list) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| examine-03 - The help output lists subcommands in alphabetical order<br>[`examine-help-lists-subcommands-alphabetically`](#examine-help-lists-subcommands-alphabetically) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| examine-04 - System inspection detects the GPU and driver<br>[`examine-detects-gpu-and-driver`](#examine-detects-gpu-and-driver) | ✅ | ✅ | ✅ | n/a | n/a |
+| examine-05 - System inspection names the engine this machine serves on<br>[`examine-reports-host-default-engine`](#examine-reports-host-default-engine) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| examine-06 - System inspection distinguishes CLI-managed from pre-existing ROCm<br>[`examine-distinguishes-unmanaged-rocm`](#examine-distinguishes-unmanaged-rocm) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| examine-07 - What the inspection tells a tool matches what it tells a person<br>[`examine-machine-readable-report`](#examine-machine-readable-report) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| examine-08 - Both forms of the inspection agree about the GPU<br>[`examine-both-forms-agree-on-gpu`](#examine-both-forms-agree-on-gpu) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| examine-09 - Inspecting a machine reports what it finds without failing<br>[`examine-reports-without-failing`](#examine-reports-without-failing) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| examine-10 - The user can leave the frameworks out of the inspection<br>[`examine-can-skip-framework-probing`](#examine-can-skip-framework-probing) | ✅ | ✅ | ✅ | n/a | n/a |
+| examine-11 - System inspection recognizes a WSL host<br>[`examine-detects-wsl`](#examine-detects-wsl) | n/a | n/a | n/a | ✅ | ✅ |
+| examine-12 - The driver install dry-run shows the effective repo version<br>[`examine-install-driver-dry-run-resolves-repo-version`](#examine-install-driver-dry-run-resolves-repo-version) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-13 - Listing engines explains the default-engine marker<br>[`examine-engines-list-shows-default-engine-legend`](#examine-engines-list-shows-default-engine-legend) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| examine-14 - Inspecting the system explains the default-engine marker<br>[`examine-shows-default-engine-legend`](#examine-shows-default-engine-legend) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| examine-15 - The framework report describes the runtime the engines will use<br>[`examine-framework-names-the-interpreter-that-answered`](#examine-framework-names-the-interpreter-that-answered) | ✅ | ✅ | ✅ | n/a | n/a |
+| examine-16 - The scripting form names the setup runtime folder unaided<br>[`examine-json-names-the-setup-runtime-folder`](#examine-json-names-the-setup-runtime-folder) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| examine-17 - The machine-readable report lists every GPU the kernel sees<br>[`examine-lists-every-gpu-with-its-address-and-target`](#examine-lists-every-gpu-with-its-address-and-target) | ✅ | ✅ | ✅ | n/a | n/a |
+| examine-18 - The inspection says which code object manager libraries the machine holds<br>[`examine-reports-code-object-manager-copies`](#examine-reports-code-object-manager-copies) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-19 - The inspection finds the compilation library the CLI installed itself<br>[`examine-finds-the-managed-runtimes-own-compilation-library`](#examine-finds-the-managed-runtimes-own-compilation-library) | ✅ | ✅ | n/a | n/a | n/a |
+| examine-20 - The inspection names a distribution whose release file uses single quotes<br>[`examine-reads-single-quoted-os-release`](#examine-reads-single-quoted-os-release) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-21 - The inspection names the distribution a repeated release-file entry ends on<br>[`examine-reads-last-os-release-assignment`](#examine-reads-last-os-release-assignment) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-22 - The inspection says which line of an unreadable release file it could not read<br>[`examine-reports-unreadable-os-release`](#examine-reports-unreadable-os-release) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-23 - An unreadable release file degrades the verdict on a machine with a GPU<br>[`examine-degrades-on-unreadable-os-release`](#examine-degrades-on-unreadable-os-release) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-24 - GPU telemetry survives an amd-smi that outruns the pipe buffer<br>[`examine-telemetry-survives-large-amd-smi-output`](#examine-telemetry-survives-large-amd-smi-output) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-25 - A stalled amd-smi leaves a bounded note that names the timeout<br>[`examine-telemetry-note-is-bounded-when-amd-smi-stalls`](#examine-telemetry-note-is-bounded-when-amd-smi-stalls) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-26 - A stalled monitor probe keeps the static data and explains itself<br>[`examine-telemetry-note-names-the-stalled-monitor-probe`](#examine-telemetry-note-names-the-stalled-monitor-probe) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-27 - The inspection falls back to /usr/lib/os-release when /etc/os-release is absent<br>[`examine-falls-back-to-usr-lib-os-release`](#examine-falls-back-to-usr-lib-os-release) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-28 - An unreadable release file degrades the verdict on a machine with a GPU<br>[`examine-degrades-on-unreadable-release-file`](#examine-degrades-on-unreadable-release-file) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-29 - On Windows the inspection reports the display driver and judges its age by its date<br>[`examine-windows-driver-version-date-and-age`](#examine-windows-driver-version-date-and-age) | n/a | n/a | ✅ | n/a | n/a |
+| examine-30 - System inspection reports a current install-method name, not the retired amdgpu-install naming<br>[`examine-reports-a-current-install-method-name`](#examine-reports-a-current-install-method-name) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-31 - An unopenable KFD device stops amd-smi being launched at all<br>[`examine-telemetry-declines-an-unopenable-kfd-device`](#examine-telemetry-declines-an-unopenable-kfd-device) | ✅ | ✅ | n/a | n/a | n/a |
+| examine-32 - The inspection reports ROCDXG ready when the loader reaches it through LD_LIBRARY_PATH<br>[`examine-rocdxg-ready-from-ld-library-path`](#examine-rocdxg-ready-from-ld-library-path) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-33 - The inspection reports ROCDXG missing when neither the linker cache nor LD_LIBRARY_PATH reaches it<br>[`examine-rocdxg-missing-without-loader-path`](#examine-rocdxg-missing-without-loader-path) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-34 - The inspection reports ROCDXG ready when the library sits beside the runtime that opens it<br>[`examine-rocdxg-ready-beside-runtime`](#examine-rocdxg-ready-beside-runtime) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-35 - Both reports find a rocminfo that sits in a PATH directory<br>[`examine-rocminfo-on-path-is-found-by-both-reports`](#examine-rocminfo-on-path-is-found-by-both-reports) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-36 - Neither report reads an empty PATH entry as the working directory<br>[`examine-rocminfo-in-working-directory-is-not-installed`](#examine-rocminfo-in-working-directory-is-not-installed) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-37 - Both reports search a PATH that is not valid Unicode<br>[`examine-rocminfo-on-a-path-that-is-not-unicode-is-found`](#examine-rocminfo-on-a-path-that-is-not-unicode-is-found) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-38 - Both reports find a rocminfo in the working directory when PATH names it<br>[`examine-rocminfo-in-working-directory-named-on-path-is-found`](#examine-rocminfo-in-working-directory-named-on-path-is-found) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-39 - The inspection reports kfd on a machine whose module list has no amdkfd<br>[`examine-reports-kfd-built-into-the-kernel`](#examine-reports-kfd-built-into-the-kernel) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-40 - The inspection reports kfd as not loaded on a machine without it<br>[`examine-reports-kfd-absent-without-kfd-interfaces`](#examine-reports-kfd-absent-without-kfd-interfaces) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-41 - A built-in amdgpu is reported as loaded and diagnose finds no driver fault<br>[`examine-reports-amdgpu-built-into-the-kernel`](#examine-reports-amdgpu-built-into-the-kernel) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-42 - The inspection reports kfd and amdgpu from the kernel's kfd node when no module list can be read<br>[`examine-reports-drivers-from-kfd-without-a-module-list`](#examine-reports-drivers-from-kfd-without-a-module-list) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-43 - The summary and the examination report the same kernel release<br>[`examine-reports-one-kernel-release-in-both-forms`](#examine-reports-one-kernel-release-in-both-forms) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-44 - Neither report keeps a kernel release from a uname that failed<br>[`examine-reports-no-kernel-release-from-a-failing-uname`](#examine-reports-no-kernel-release-from-a-failing-uname) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-45 - The summary and the examination report the same CPU model and its vendor<br>[`examine-reports-one-cpu-in-both-forms`](#examine-reports-one-cpu-in-both-forms) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-46 - Both reports name a CPU that cpuinfo gives only as Hardware<br>[`examine-reports-a-hardware-line-cpu-in-both-forms`](#examine-reports-a-hardware-line-cpu-in-both-forms) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-47 - On WSL the summary reports the CPU and the examination does not<br>[`examine-reports-no-cpu-model-on-wsl-where-the-summary-has-one`](#examine-reports-no-cpu-model-on-wsl-where-the-summary-has-one) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-48 - A PCI listing tool that leaves a background process behind does not hold up the inspection<br>[`examine-lspci-leaving-a-background-process-does-not-hold-up-the-inspection`](#examine-lspci-leaving-a-background-process-does-not-hold-up-the-inspection) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-49 - The inspection lists a managed runtime's librocdxg that its own runtime does not load<br>[`examine-lists-a-runtime-librocdxg-its-runtime-does-not-load`](#examine-lists-a-runtime-librocdxg-its-runtime-does-not-load) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-50 - The inspection lists nothing when the runtime has librocdxg.so beside its own copy<br>[`examine-lists-no-runtime-librocdxg-when-the-runtime-loads-its-own`](#examine-lists-no-runtime-librocdxg-when-the-runtime-loads-its-own) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-51 - Running the command the inspection advises clears the runtime librocdxg finding<br>[`examine-runtime-librocdxg-advice-clears-the-finding`](#examine-runtime-librocdxg-advice-clears-the-finding) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-52 - The inspection lists no runtime librocdxg on a machine that is not WSL<br>[`examine-lists-no-runtime-librocdxg-off-wsl`](#examine-lists-no-runtime-librocdxg-off-wsl) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-53 - A dangling librocdxg.so link is listed and the advised command replaces it<br>[`examine-lists-a-dangling-runtime-librocdxg-link-and-the-advice-clears-it`](#examine-lists-a-dangling-runtime-librocdxg-link-and-the-advice-clears-it) | ✅ | ✅ | n/a | ✅ | ✅ |
+| examine-54 - Examining the system says where the active runtime came from<br>[`examine-reports-where-the-active-runtime-came-from`](#examine-reports-where-the-active-runtime-came-from) | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+#### How the daemon and an engine read each other over stdio
+
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| engine-ipc-01 - An engine that answers the stop and then exits non-zero is read as having answered it<br>[`engine-ipc-reads-an-answer-printed-before-a-failing-exit`](#engine-ipc-reads-an-answer-printed-before-a-failing-exit) | ✅ | ✅ | n/a | ✅ | ✅ |
+| engine-ipc-02 - An engine that prints something unreadable and fails reports its stderr, and the stop still completes<br>[`engine-ipc-reports-an-unreadable-answer-with-the-engines-stderr`](#engine-ipc-reports-an-unreadable-answer-with-the-engines-stderr) | ✅ | ✅ | n/a | ✅ | ✅ |
+| engine-ipc-03 - An engine's answer in an engine protocol this release cannot use is refused, and the stop still completes<br>[`engine-ipc-refuses-an-answer-in-a-protocol-it-cannot-use`](#engine-ipc-refuses-an-answer-in-a-protocol-it-cannot-use) | ✅ | ✅ | n/a | ✅ | ✅ |
+| engine-ipc-04 - An engine's answer with a log line before it on stdout is refused, and the stop still completes<br>[`engine-ipc-refuses-an-answer-with-other-output-on-stdout`](#engine-ipc-refuses-an-answer-with-other-output-on-stdout) | ✅ | ✅ | n/a | ✅ | ✅ |
+| engine-ipc-05 - An engine that answers in this release's engine protocol is read as having answered<br>[`engine-ipc-reads-an-answer-in-its-own-protocol`](#engine-ipc-reads-an-answer-in-its-own-protocol) | ✅ | ✅ | n/a | ✅ | ✅ |
+| engine-ipc-06 - An engine that answers in a newer engine protocol that only adds to this release's is read as having answered<br>[`engine-ipc-reads-an-answer-in-a-newer-compatible-protocol`](#engine-ipc-reads-an-answer-in-a-newer-compatible-protocol) | ✅ | ✅ | n/a | ✅ | ✅ |
+| engine-ipc-07 - An engine that names no engine protocol, as one from before the field, is read as having answered<br>[`engine-ipc-reads-an-answer-that-names-no-protocol`](#engine-ipc-reads-an-answer-that-names-no-protocol) | ✅ | ✅ | n/a | ✅ | ✅ |
+| engine-ipc-08 - An engine asked to stop a server in an engine protocol it cannot serve refuses, and leaves the server running<br>[`engine-ipc-engine-refuses-a-request-in-a-protocol-it-cannot-serve`](#engine-ipc-engine-refuses-a-request-in-a-protocol-it-cannot-serve) | ✅ | ✅ | n/a | ✅ | ✅ |
+| engine-ipc-09 - An engine sent a method it does not have, in an engine protocol it cannot serve, refuses it for the protocol<br>[`engine-ipc-engine-refuses-an-unknown-method-in-a-protocol-it-cannot-serve`](#engine-ipc-engine-refuses-an-unknown-method-in-a-protocol-it-cannot-serve) | ✅ | ✅ | n/a | ✅ | ✅ |
+| engine-ipc-10 - An engine asked to stop a server with a protocol version that is not text refuses, and leaves the server running<br>[`engine-ipc-engine-refuses-a-version-that-is-not-text`](#engine-ipc-engine-refuses-a-version-that-is-not-text) | ✅ | ✅ | n/a | ✅ | ✅ |
+| engine-ipc-11 - An engine sent a method it does not have, in its own engine protocol, says it has no such method<br>[`engine-ipc-engine-answers-an-unknown-method`](#engine-ipc-engine-answers-an-unknown-method) | ✅ | ✅ | n/a | ✅ | ✅ |
+| engine-ipc-12 - An engine sent something that is not a request says so in an answer<br>[`engine-ipc-engine-answers-input-that-is-not-a-request`](#engine-ipc-engine-answers-input-that-is-not-a-request) | ✅ | ✅ | n/a | ✅ | ✅ |
 
 #### Interactive dashboard
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| dash-01 - A user opens the dashboard and navigates to ROCm setup<br>[`dash-opens-and-navigates`](#dash-opens-and-navigates) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-02 - A user receives a response in interactive chat<br>[`dash-chat-offline-reply`](#dash-chat-offline-reply) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-03 - The dashboard reports a model that is still loading as loading<br>[`dash-loading-service-status`](#dash-loading-service-status) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-04 - Observe displays metrics from a managed model<br>[`dash-managed-service-metrics`](#dash-managed-service-metrics) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-05 - A user can discover dashboard help and next-step guidance<br>[`dash-help-guidance`](#dash-help-guidance) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-06 - A user navigates to Serving through the command palette<br>[`dash-command-palette-navigation`](#dash-command-palette-navigation) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-07 - A managed model is visible in the dashboard<br>[`dash-managed-service-visible`](#dash-managed-service-visible) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-08 - Gen throughput stays visible for the validity window after a scrape failure<br>[`dash-gen-tps-held-after-scrape-failure`](#dash-gen-tps-held-after-scrape-failure) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-09 - Gen throughput expires after the validity window following sustained failure<br>[`dash-gen-tps-expiry-boundary`](#dash-gen-tps-expiry-boundary) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-10 - The launcher front door shows a live serving model rather than idle<br>[`dash-launcher-shows-live-serving-instance`](#dash-launcher-shows-live-serving-instance) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-11 - Escape closes a manager overlay on any tab<br>[`dash-manager-escape-closes-on-any-tab`](#dash-manager-escape-closes-on-any-tab) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-12 - A surfaced tool call defaults to Deny and confirming without moving denies it<br>[`dash-chat-approval-defaults-to-deny`](#dash-chat-approval-defaults-to-deny) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-13 - Opening instance detail dims the screen behind the popup<br>[`dash-instance-detail-dims-backdrop`](#dash-instance-detail-dims-backdrop) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-14 - Escape opens the menu when idle on the Chat tab<br>[`dash-chat-idle-escape-opens-menu`](#dash-chat-idle-escape-opens-menu) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-15 - Opening the theme picker dims the screen behind it<br>[`dash-theme-picker-dims-backdrop`](#dash-theme-picker-dims-backdrop) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-16 - Replaying a missing recording fails before entering the dashboard<br>[`dash-replay-missing-file-fails-fast`](#dash-replay-missing-file-fails-fast) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-17 - A SIGTERM restores the terminal and exits 143<br>[`dash-sigterm-restores-terminal`](#dash-sigterm-restores-terminal) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-18 - A SIGINT restores the terminal and exits 130<br>[`dash-sigint-restores-terminal`](#dash-sigint-restores-terminal) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-19 - A SIGTERM to the launcher hub restores the terminal after a session<br>[`dash-launcher-sigterm-restores-terminal-across-a-session`](#dash-launcher-sigterm-restores-terminal-across-a-session) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-20 - Typing Ctrl-C in the dashboard restores the terminal and exits 130<br>[`dash-ctrl-c-restores-terminal`](#dash-ctrl-c-restores-terminal) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-21 - Typing Ctrl-C at the launcher front door restores the terminal and exits 130<br>[`dash-launcher-ctrl-c-restores-terminal`](#dash-launcher-ctrl-c-restores-terminal) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-22 - Instance detail shows a scroll hint when content overflows<br>[`dash-instance-detail-scroll-hint`](#dash-instance-detail-scroll-hint) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-23 - The onboarding Configure step opens the install-folder browser<br>[`dash-onboarding-configure-folder-browse`](#dash-onboarding-configure-folder-browse) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-24 - Dashboard displays GPU telemetry through WSL<br>[`dash-reports-wsl-gpu-telemetry`](#dash-reports-wsl-gpu-telemetry) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| dash-25 - Adopt existing opens the folder browser rooted at the session's own working directory<br>[`dash-onboarding-adopt-honors-spawn-cwd`](#dash-onboarding-adopt-honors-spawn-cwd) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-26 - Quitting while a model is being served asks for confirmation first<br>[`dash-quit-confirm-when-serving`](#dash-quit-confirm-when-serving) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-27 - Quitting the launcher while a model is being served asks for confirmation first<br>[`dash-launcher-quit-confirm-when-serving`](#dash-launcher-quit-confirm-when-serving) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-28 - Running the quit prompt's printed stop command actually stops the model<br>[`dash-quit-prompt-stop-command-actually-works`](#dash-quit-prompt-stop-command-actually-works) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-29 - Quitting chat with /quit while a model is being served asks for confirmation first<br>[`dash-chat-quit-confirm-when-serving`](#dash-chat-quit-confirm-when-serving) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-30 - Quitting a dashboard opened from the launcher does not ask twice<br>[`dash-launcher-hosted-dashboard-quit-is-not-asked-twice`](#dash-launcher-hosted-dashboard-quit-is-not-asked-twice) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-31 - Quitting chat opened from the launcher does not ask twice<br>[`dash-launcher-hosted-chat-quit-is-not-asked-twice`](#dash-launcher-hosted-chat-quit-is-not-asked-twice) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-32 - Ctrl-C quits immediately even while a model is being served<br>[`dash-ctrl-c-skips-the-quit-confirm-while-serving`](#dash-ctrl-c-skips-the-quit-confirm-while-serving) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-33 - Quitting with nothing serving exits immediately, without asking<br>[`dash-quit-skips-confirm-with-nothing-serving`](#dash-quit-skips-confirm-with-nothing-serving) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-34 - Choosing Quit from the Esc menu while a model is being served asks for confirmation first<br>[`dash-esc-menu-quit-row-confirms-when-serving`](#dash-esc-menu-quit-row-confirms-when-serving) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-35 - The compact GPU row shows VRAM in binary units<br>[`dash-gpu-vram-uses-binary-units`](#dash-gpu-vram-uses-binary-units) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-36 - Adopting a folder whose own path contains a space quotes it in the approval preview<br>[`dash-onboarding-adopt-whitespace-cwd-quotes-approval-preview`](#dash-onboarding-adopt-whitespace-cwd-quotes-approval-preview) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| dash-37 - A user reviews a Doctor report in the dashboard before anything is sent<br>[`dash-doctor-report-is-reviewed-before-sending`](#dash-doctor-report-is-reviewed-before-sending) | ❌FAIL | ❌FAIL | ❌FAIL | ❌FAIL | n/a | ✅ | ✅ | ❌FAIL |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| dash-01 - A user opens the dashboard and navigates to ROCm setup<br>[`dash-opens-and-navigates`](#dash-opens-and-navigates) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-02 - A user receives a response in interactive chat<br>[`dash-chat-offline-reply`](#dash-chat-offline-reply) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-03 - The dashboard reports a model that is still loading as loading<br>[`dash-loading-service-status`](#dash-loading-service-status) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-04 - Observe displays metrics from a managed model<br>[`dash-managed-service-metrics`](#dash-managed-service-metrics) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-05 - A user can discover dashboard help and next-step guidance<br>[`dash-help-guidance`](#dash-help-guidance) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-06 - A user navigates to Serving through the command palette<br>[`dash-command-palette-navigation`](#dash-command-palette-navigation) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-07 - A managed model is visible in the dashboard<br>[`dash-managed-service-visible`](#dash-managed-service-visible) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-08 - Gen throughput stays visible for the validity window after a scrape failure<br>[`dash-gen-tps-held-after-scrape-failure`](#dash-gen-tps-held-after-scrape-failure) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-09 - Gen throughput expires after the validity window following sustained failure<br>[`dash-gen-tps-expiry-boundary`](#dash-gen-tps-expiry-boundary) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-10 - The launcher front door shows a live serving model rather than idle<br>[`dash-launcher-shows-live-serving-instance`](#dash-launcher-shows-live-serving-instance) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-11 - Escape closes a manager overlay on any tab<br>[`dash-manager-escape-closes-on-any-tab`](#dash-manager-escape-closes-on-any-tab) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-12 - A surfaced tool call defaults to Deny and confirming without moving denies it<br>[`dash-chat-approval-defaults-to-deny`](#dash-chat-approval-defaults-to-deny) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-13 - Opening instance detail dims the screen behind the popup<br>[`dash-instance-detail-dims-backdrop`](#dash-instance-detail-dims-backdrop) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-14 - Escape opens the menu when idle on the Chat tab<br>[`dash-chat-idle-escape-opens-menu`](#dash-chat-idle-escape-opens-menu) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-15 - Opening the theme picker dims the screen behind it<br>[`dash-theme-picker-dims-backdrop`](#dash-theme-picker-dims-backdrop) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-16 - Replaying a missing recording fails before entering the dashboard<br>[`dash-replay-missing-file-fails-fast`](#dash-replay-missing-file-fails-fast) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-17 - A SIGTERM restores the terminal and exits 143<br>[`dash-sigterm-restores-terminal`](#dash-sigterm-restores-terminal) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-18 - A SIGINT restores the terminal and exits 130<br>[`dash-sigint-restores-terminal`](#dash-sigint-restores-terminal) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-19 - A SIGTERM to the launcher hub restores the terminal after a session<br>[`dash-launcher-sigterm-restores-terminal-across-a-session`](#dash-launcher-sigterm-restores-terminal-across-a-session) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-20 - Typing Ctrl-C in the dashboard restores the terminal and exits 130<br>[`dash-ctrl-c-restores-terminal`](#dash-ctrl-c-restores-terminal) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-21 - Typing Ctrl-C at the launcher front door restores the terminal and exits 130<br>[`dash-launcher-ctrl-c-restores-terminal`](#dash-launcher-ctrl-c-restores-terminal) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-22 - Instance detail shows a scroll hint when content overflows<br>[`dash-instance-detail-scroll-hint`](#dash-instance-detail-scroll-hint) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-23 - The onboarding Configure step opens the install-folder browser<br>[`dash-onboarding-configure-folder-browse`](#dash-onboarding-configure-folder-browse) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-24 - Dashboard displays GPU telemetry through WSL<br>[`dash-reports-wsl-gpu-telemetry`](#dash-reports-wsl-gpu-telemetry) | n/a | n/a | n/a | n/a | n/a |
+| dash-25 - Adopt existing opens the folder browser rooted at the session's own working directory<br>[`dash-onboarding-adopt-honors-spawn-cwd`](#dash-onboarding-adopt-honors-spawn-cwd) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-26 - Quitting while a model is being served asks for confirmation first<br>[`dash-quit-confirm-when-serving`](#dash-quit-confirm-when-serving) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-27 - Quitting the launcher while a model is being served asks for confirmation first<br>[`dash-launcher-quit-confirm-when-serving`](#dash-launcher-quit-confirm-when-serving) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-28 - Running the quit prompt's printed stop command actually stops the model<br>[`dash-quit-prompt-stop-command-actually-works`](#dash-quit-prompt-stop-command-actually-works) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-29 - Quitting chat with /quit while a model is being served asks for confirmation first<br>[`dash-chat-quit-confirm-when-serving`](#dash-chat-quit-confirm-when-serving) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-30 - Quitting a dashboard opened from the launcher does not ask twice<br>[`dash-launcher-hosted-dashboard-quit-is-not-asked-twice`](#dash-launcher-hosted-dashboard-quit-is-not-asked-twice) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-31 - Quitting chat opened from the launcher does not ask twice<br>[`dash-launcher-hosted-chat-quit-is-not-asked-twice`](#dash-launcher-hosted-chat-quit-is-not-asked-twice) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-32 - Ctrl-C quits immediately even while a model is being served<br>[`dash-ctrl-c-skips-the-quit-confirm-while-serving`](#dash-ctrl-c-skips-the-quit-confirm-while-serving) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-33 - Quitting with nothing serving exits immediately, without asking<br>[`dash-quit-skips-confirm-with-nothing-serving`](#dash-quit-skips-confirm-with-nothing-serving) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-34 - Choosing Quit from the Esc menu while a model is being served asks for confirmation first<br>[`dash-esc-menu-quit-row-confirms-when-serving`](#dash-esc-menu-quit-row-confirms-when-serving) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-35 - The compact GPU row shows VRAM in binary units<br>[`dash-gpu-vram-uses-binary-units`](#dash-gpu-vram-uses-binary-units) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-36 - Adopting a folder whose own path contains a space quotes it in the approval preview<br>[`dash-onboarding-adopt-whitespace-cwd-quotes-approval-preview`](#dash-onboarding-adopt-whitespace-cwd-quotes-approval-preview) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-37 - The hero shows placeholders, not fake zeros, when no GPU is detected<br>[`dash-reports-no-gpu-telemetry`](#dash-reports-no-gpu-telemetry) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-38 - A user reviews a Doctor report in the dashboard before anything is sent<br>[`dash-doctor-report-is-reviewed-before-sending`](#dash-doctor-report-is-reviewed-before-sending) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-39 - A user reads the warning behind the header badge<br>[`dash-warning-badge-opens-the-warning`](#dash-warning-badge-opens-the-warning) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-40 - The Services manager colors each service's status by its state<br>[`dash-services-status-colored-by-state`](#dash-services-status-colored-by-state) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-41 - Home counts a still-loading model as running and shows its stage<br>[`dash-home-lists-starting-service`](#dash-home-lists-starting-service) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-42 - Instance detail lists recent throughput samples for a serving model<br>[`dash-instance-detail-recent-throughput`](#dash-instance-detail-recent-throughput) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-43 - A managed model stays on screen while its registry cannot be read<br>[`dash-managed-model-survives-unreadable-registry`](#dash-managed-model-survives-unreadable-registry) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-44 - A newly served model appears while another record in the registry cannot be read<br>[`dash-new-model-appears-beside-unreadable-record`](#dash-new-model-appears-beside-unreadable-record) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-45 - Opening the serve wizard shows only the model, Advanced settings, and Launch<br>[`dash-serve-wizard-opens-collapsed`](#dash-serve-wizard-opens-collapsed) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-46 - Escape cancels an in-progress host edit without closing the serve wizard<br>[`dash-serve-wizard-escape-cancels-edit-without-closing`](#dash-serve-wizard-escape-cancels-edit-without-closing) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-47 - An automatic serve form stages a bare serve command with an automatic port<br>[`dash-serve-wizard-automatic-form-stages-bare-serve`](#dash-serve-wizard-automatic-form-stages-bare-serve) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-48 - A custom host with an automatic port is refused in the form<br>[`dash-serve-wizard-refuses-custom-host-with-automatic-port`](#dash-serve-wizard-refuses-custom-host-with-automatic-port) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-49 - A public host is refused in the form with the CLI pointer<br>[`dash-serve-wizard-refuses-public-host`](#dash-serve-wizard-refuses-public-host) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-50 - The CPU graph stays a line when the host is idle<br>[`dash-idle-cpu-graph-is-continuous`](#dash-idle-cpu-graph-is-continuous) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-51 - A modest core count puts the CPU graph beside the per-core strip<br>[`dash-cpu-boxes-side-by-side`](#dash-cpu-boxes-side-by-side) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-52 - A real managed Lemonade GPU model responds to inference and appears in the dashboard<br>[`dash-lemonade-managed-inference-journey`](#dash-lemonade-managed-inference-journey) | ✅XPASS (flaky) | ✅XPASS (flaky) | n/a | n/a | n/a |
+| dash-53 - External Lemonade protocol discovery displays every loaded model without adopting the service<br>[`dash-lemonade-external-protocol-discovery`](#dash-lemonade-external-protocol-discovery) | ✅ | ✅ | n/a | ✅ | ✅ |
+| dash-54 - External Lemonade protocol models disappear on unload, return on reload, and disappear again when the server stops responding<br>[`dash-lemonade-external-protocol-transitions`](#dash-lemonade-external-protocol-transitions) | ✅ | ✅ | n/a | ✅ | ✅ |
+
+#### Lemonade installs on disk
+
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| lemonade-installs-01 - A Lemonade install the drive cannot hold is refused before downloading<br>[`lemonade-installs-refused-without-space`](#lemonade-installs-refused-without-space) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| lemonade-installs-02 - Serving with Lemonade on a drive that cannot hold it is refused before downloading<br>[`lemonade-installs-serve-refused-without-space`](#lemonade-installs-serve-refused-without-space) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| lemonade-installs-03 - The disk report lists both Lemonade copies and flags the unused one<br>[`lemonade-installs-storage-lists-both-copies`](#lemonade-installs-storage-lists-both-copies) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| lemonade-installs-04 - Removing the ROCm install that held Lemonade clears its install record<br>[`lemonade-installs-runtime-uninstall-clears-record`](#lemonade-installs-runtime-uninstall-clears-record) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| lemonade-installs-05 - A record naming a folder with no install does not make the surviving copy reclaimable<br>[`lemonade-installs-dangling-record-keeps-the-survivor`](#lemonade-installs-dangling-record-keeps-the-survivor) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| lemonade-installs-06 - Uninstalling a read-only ROCm install leaves its Lemonade copy, and the report says so<br>[`lemonade-installs-read-only-runtime-keeps-its-copy`](#lemonade-installs-read-only-runtime-keeps-its-copy) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| lemonade-installs-07 - A Lemonade install on a host with too old a glibc and no OpenSSL 3 is refused before downloading<br>[`lemonade-installs-refused-on-too-old-host-libraries`](#lemonade-installs-refused-on-too-old-host-libraries) | ✅ | ✅ | n/a | ✅ | ✅ |
+| lemonade-installs-08 - Turning the host-library check off lets a Lemonade install go ahead with a warning<br>[`lemonade-installs-host-library-check-opt-out`](#lemonade-installs-host-library-check-opt-out) | ✅ | ✅ | n/a | ✅ | ✅ |
+| lemonade-installs-09 - Re-running a Lemonade install on a host too old for it leaves the installed copy as it is<br>[`lemonade-installs-refused-on-too-old-host-libraries-when-installed`](#lemonade-installs-refused-on-too-old-host-libraries-when-installed) | ✅ | ✅ | n/a | ✅ | ✅ |
 
 #### Local server record cleanup
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| service-cleanup-01 - Removing a stopped record deletes every file it owns<br>[`service-cleanup-removes-every-file-a-record-owns`](#service-cleanup-removes-every-file-a-record-owns) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| service-cleanup-02 - Removing a running local server is refused<br>[`service-cleanup-refuses-a-running-server`](#service-cleanup-refuses-a-running-server) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| service-cleanup-03 - Pruning previews first, then sweeps leftover engine state<br>[`service-cleanup-prunes-previews-then-sweeps-leftovers`](#service-cleanup-prunes-previews-then-sweeps-leftovers) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| service-cleanup-04 - The default keeps a fresh record and --any-age takes it<br>[`service-cleanup-any-age-takes-what-the-default-kept`](#service-cleanup-any-age-takes-what-the-default-kept) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| service-cleanup-05 - A record whose server died long ago is pruned by default<br>[`service-cleanup-prunes-a-server-that-died-long-ago`](#service-cleanup-prunes-a-server-that-died-long-ago) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| service-cleanup-06 - A file prune cannot remove is named and fails the command<br>[`service-cleanup-names-a-file-it-could-not-remove`](#service-cleanup-names-a-file-it-could-not-remove) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| service-cleanup-07 - Prune waits for an in-flight launch instead of sweeping its key<br>[`service-cleanup-prune-waits-for-a-launch-to-publish`](#service-cleanup-prune-waits-for-a-launch-to-publish) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| service-cleanup-01 - Removing a stopped record deletes every file it owns<br>[`service-cleanup-removes-every-file-a-record-owns`](#service-cleanup-removes-every-file-a-record-owns) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| service-cleanup-02 - Removing a running local server is refused<br>[`service-cleanup-refuses-a-running-server`](#service-cleanup-refuses-a-running-server) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| service-cleanup-03 - Pruning previews first, then sweeps leftover engine state<br>[`service-cleanup-prunes-previews-then-sweeps-leftovers`](#service-cleanup-prunes-previews-then-sweeps-leftovers) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| service-cleanup-04 - The default keeps a fresh record and --any-age takes it<br>[`service-cleanup-any-age-takes-what-the-default-kept`](#service-cleanup-any-age-takes-what-the-default-kept) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| service-cleanup-05 - A record whose server died long ago is pruned by default<br>[`service-cleanup-prunes-a-server-that-died-long-ago`](#service-cleanup-prunes-a-server-that-died-long-ago) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| service-cleanup-06 - A file prune cannot remove is named and fails the command<br>[`service-cleanup-names-a-file-it-could-not-remove`](#service-cleanup-names-a-file-it-could-not-remove) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| service-cleanup-07 - Prune waits for an in-flight launch instead of sweeping its key<br>[`service-cleanup-prune-waits-for-a-launch-to-publish`](#service-cleanup-prune-waits-for-a-launch-to-publish) | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 #### Local server records
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| server-records-01 - The disk report names the folder local server records are kept in<br>[`server-records-storage-report-names-the-folder`](#server-records-storage-report-names-the-folder) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| server-records-02 - The dashboard's services overlay counts records that are no longer running<br>[`server-records-dashboard-overlay-counts-them`](#server-records-dashboard-overlay-counts-them) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| server-records-01 - The disk report names the folder local server records are kept in<br>[`server-records-storage-report-names-the-folder`](#server-records-storage-report-names-the-folder) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| server-records-02 - The dashboard's services overlay counts records that are no longer running<br>[`server-records-dashboard-overlay-counts-them`](#server-records-dashboard-overlay-counts-them) | ✅ | ✅ | n/a | ✅ | ✅ |
 
 #### Log inspection
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| logs-01 - Searching logs reports how many recent lines match<br>[`logs-search-reports-match-count`](#logs-search-reports-match-count) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| logs-02 - Searching logs for an absent term reports no matches<br>[`logs-search-absent-term-no-matches`](#logs-search-absent-term-no-matches) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| logs-03 - Asking for a service and a search term at once is refused<br>[`logs-service-and-search-conflict`](#logs-service-and-search-conflict) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| logs-01 - Searching logs reports how many recent lines match<br>[`logs-search-reports-match-count`](#logs-search-reports-match-count) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| logs-02 - Searching logs for an absent term reports no matches<br>[`logs-search-absent-term-no-matches`](#logs-search-absent-term-no-matches) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| logs-03 - Asking for a service and a search term at once is refused<br>[`logs-service-and-search-conflict`](#logs-service-and-search-conflict) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| logs-04 - Following a stopped server's logs prints them and returns<br>[`logs-follow-stopped-service-returns`](#logs-follow-stopped-service-returns) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| logs-05 - Following without naming a server is refused<br>[`logs-follow-requires-service`](#logs-follow-requires-service) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| logs-06 - Following a stopped server's logs through the services command returns<br>[`logs-services-follow-stopped-service-returns`](#logs-services-follow-stopped-service-returns) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| logs-07 - Following a failed server's logs prints them and exits with an error<br>[`logs-follow-failed-service-exits-nonzero`](#logs-follow-failed-service-exits-nonzero) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| logs-08 - A log with a byte that is not valid text still yields its matching lines<br>[`logs-invalid-byte-keeps-matching-lines`](#logs-invalid-byte-keeps-matching-lines) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| logs-09 - A server log whose only line is longer than the read bound is not reported as having no output<br>[`logs-service-log-longer-than-the-read-bound-is-not-called-empty`](#logs-service-log-longer-than-the-read-bound-is-not-called-empty) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| logs-10 - An empty server log is reported as having no output yet<br>[`logs-service-log-empty-says-no-output-yet`](#logs-service-log-empty-says-no-output-yet) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| logs-11 - A ComfyUI log whose only line is longer than the read bound is not reported as empty<br>[`logs-comfyui-log-longer-than-the-read-bound-is-not-called-empty`](#logs-comfyui-log-longer-than-the-read-bound-is-not-called-empty) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| logs-12 - An empty ComfyUI log is reported as empty<br>[`logs-comfyui-log-empty-says-empty`](#logs-comfyui-log-empty-says-empty) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| logs-13 - The service_logs tool does not report a log with one over-long line as empty<br>[`logs-service-logs-tool-longer-than-the-read-bound-is-not-called-empty`](#logs-service-logs-tool-longer-than-the-read-bound-is-not-called-empty) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| logs-14 - The service_logs tool reports an empty log as having no output yet<br>[`logs-service-logs-tool-empty-says-no-output-yet`](#logs-service-logs-tool-empty-says-no-output-yet) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| logs-15 - A command log whose only line is longer than the read bound is not reported as no logs found<br>[`logs-command-log-longer-than-the-read-bound-is-not-called-absent`](#logs-command-log-longer-than-the-read-bound-is-not-called-absent) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| logs-16 - The service_logs tool reports the lines it returned, not the number it was asked for<br>[`logs-service-logs-tool-reports-lines-returned`](#logs-service-logs-tool-reports-lines-returned) | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+#### Model catalog listing
+
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| model-catalog-01 - Discovering available AIM images via rocm model<br>[`model-catalog-lists-aim-recipe`](#model-catalog-lists-aim-recipe) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| model-catalog-02 - AIM image is flagged unavailable with no Docker daemon<br>[`model-catalog-flags-aim-unavailable-with-no-docker-daemon`](#model-catalog-flags-aim-unavailable-with-no-docker-daemon) | ✅ | ✅ | n/a | ✅ | ✅ |
+| model-catalog-03 - A stale AIM catalog entry is flagged in rocm model --verbose<br>[`model-catalog-warns-on-stale-aim-entry`](#model-catalog-warns-on-stale-aim-entry) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| model-catalog-04 - A tool-using client asking about models gets the recommendations<br>[`model-catalog-tool-client-gets-the-recommendations`](#model-catalog-tool-client-gets-the-recommendations) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| model-catalog-05 - A tool-using client can still ask for the full diagnostics<br>[`model-catalog-tool-client-can-ask-for-diagnostics`](#model-catalog-tool-client-can-ask-for-diagnostics) | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 #### Model serving
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| serve-01 - Short model names are expanded to their full name<br>[`serve-short-name-expansion`](#serve-short-name-expansion) | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ |
-| serve-02 - Short name expansion is consistent across engines<br>[`serve-short-name-consistent-across-engines`](#serve-short-name-consistent-across-engines) | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ |
-| serve-03 - A running model server is discoverable by name<br>[`serve-discoverable-by-name`](#serve-discoverable-by-name) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| serve-04 - Running services show the correct connection details<br>[`serve-connection-details`](#serve-connection-details) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| serve-05 - A served model responds to inference requests on vLLM<br>[`serve-vllm-inference`](#serve-vllm-inference) | ✅ | ✅ | n/a | n/a | n/a | n/a | n/a | n/a |
-| serve-06 - A large platform-specific model serves and responds to inference<br>[`serve-large-model-inference`](#serve-large-model-inference) | ✅ | ✅ | ✅ | ✅ | ❌FAIL | n/a | n/a | ✅ |
-| serve-07 - A model served on lemonade responds to inference requests<br>[`serve-lemonade-inference`](#serve-lemonade-inference) | ✗ | ✗ | ✗ | ✗ | ❌FAIL | n/a | n/a | ✗ |
-| serve-08 - A canonical Hugging Face checkpoint serves and responds to inference<br>[`serve-hf-checkpoint-inference`](#serve-hf-checkpoint-inference) | ✅ | ✅ | ✅ | ✅ | ❌FAIL | n/a | n/a | ✅ |
-| serve-09 - Serving a model without specifying an engine produces a working endpoint<br>[`serve-default-engine-working-endpoint`](#serve-default-engine-working-endpoint) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| serve-10 - A default-engine served model responds to inference requests<br>[`serve-default-engine-inference`](#serve-default-engine-inference) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| serve-11 - vLLM is the default serving engine on Instinct<br>[`serve-vllm-default-on-instinct`](#serve-vllm-default-on-instinct) | ✅ | ✅ | n/a | n/a | n/a | n/a | n/a | n/a |
-| serve-12 - A service reported ready can immediately serve inference<br>[`serve-readiness-contract`](#serve-readiness-contract) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| serve-13 - Serving is refused on a host with no AMD GPU<br>[`serve-no-gpu-fails-fast`](#serve-no-gpu-fails-fast) | n/a | n/a | n/a | n/a | n/a | ✅ | ✅ | n/a |
-| serve-14 - Serving with a temperature below zero is refused with a clear reason<br>[`serve-negative-temperature-rejected`](#serve-negative-temperature-rejected) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| serve-15 - Serving is refused when every GPU is masked from view<br>[`serve-masked-devices-fail`](#serve-masked-devices-fail) | ✅ | ✅ | ✅ | ✅ | n/a | n/a | n/a | ✅ |
-| serve-16 - Serving pinned to a GPU that does not exist is refused<br>[`serve-absent-gpu-index-rejected`](#serve-absent-gpu-index-rejected) | ✅ | ✅ | ✅ | ✅ | n/a | n/a | n/a | ✅ |
-| serve-17 - Selecting both a runtime and an environment at once is refused<br>[`serve-runtime-and-env-selectors-conflict`](#serve-runtime-and-env-selectors-conflict) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| serve-18 - Repeated Lemonade preparation failure gives the user a recovery path<br>[`serve-lemonade-preparation-recovery`](#serve-lemonade-preparation-recovery) | n/a | n/a | n/a | n/a | n/a | ✅ | ✅ | n/a |
-| serve-19 - Serving pinned to a GPU hidden by the visibility mask is refused<br>[`serve-masked-gpu-index-rejected`](#serve-masked-gpu-index-rejected) | ✅ | ✅ | ✅ | ✅ | n/a | n/a | n/a | ✅ |
-| serve-20 - Serving pinned past the ROCR-reindexed visible set is refused<br>[`serve-rocr-reindexed-gpu-index-rejected`](#serve-rocr-reindexed-gpu-index-rejected) | ✅ | ✅ | ✅ | n/a | n/a | n/a | n/a | ✅ |
-| serve-21 - Serving is refused when ROCR hides every GPU a HIP mask names<br>[`serve-rocr-empty-mask-beats-hip-mask`](#serve-rocr-empty-mask-beats-hip-mask) | ✅ | ✅ | ✅ | ✅ | n/a | n/a | n/a | ✅ |
-| serve-22 - A failed local server is counted in the default list<br>[`serve-past-attempts-surfaced`](#serve-past-attempts-surfaced) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| serve-23 - A vLLM serve plan on a nearly-full GPU points at the memory knob<br>[`serve-vllm-low-vram-oom-guidance`](#serve-vllm-low-vram-oom-guidance) | ✅ | ✅ | n/a | n/a | n/a | n/a | n/a | n/a |
-| serve-24 - Reusing a running server without a key refuses a --require-api-key request<br>[`serve-require-api-key-refuses-unauthenticated-reuse`](#serve-require-api-key-refuses-unauthenticated-reuse) | ✅ | ✅ | ✅ | ✅ | n/a | n/a | n/a | ✅ |
-| serve-25 - The recommended model list prints ASCII-only text<br>[`serve-model-list-output-is-ascii`](#serve-model-list-output-is-ascii) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| serve-01 - Short model names are expanded to their full name<br>[`serve-short-name-expansion`](#serve-short-name-expansion) | ✗ | ✗ | ✗ | ✗ | ✗ |
+| serve-02 - Every engine expands a short name rather than serving it<br>[`serve-short-name-consistent-across-engines`](#serve-short-name-consistent-across-engines) | ✗ | ✗ | ✗ | ✗ | ✗ |
+| serve-03 - A running model server is discoverable by name<br>[`serve-discoverable-by-name`](#serve-discoverable-by-name) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| serve-04 - Running services show the correct connection details<br>[`serve-connection-details`](#serve-connection-details) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| serve-05 - A served model responds to inference requests on vLLM<br>[`serve-vllm-inference`](#serve-vllm-inference) | ✅ | n/a | n/a | n/a | n/a |
+| serve-06 - A large platform-specific model serves and responds to inference<br>[`serve-large-model-inference`](#serve-large-model-inference) | ✅ | ✅ | ✗ | n/a | n/a |
+| serve-07 - A model served on lemonade responds to inference requests<br>[`serve-lemonade-inference`](#serve-lemonade-inference) | ✅XPASS (flaky) | ✗ | ✅ | n/a | n/a |
+| serve-08 - A canonical Hugging Face checkpoint serves and responds to inference<br>[`serve-hf-checkpoint-inference`](#serve-hf-checkpoint-inference) | ❌FAIL | ✅ | ✅ | n/a | n/a |
+| serve-09 - Serving a model without specifying an engine produces a working endpoint<br>[`serve-default-engine-working-endpoint`](#serve-default-engine-working-endpoint) | n/a | n/a | n/a | n/a | n/a |
+| serve-10 - A default-engine served model responds to inference requests<br>[`serve-default-engine-inference`](#serve-default-engine-inference) | n/a | n/a | n/a | n/a | n/a |
+| serve-11 - vLLM is the default serving engine on Instinct<br>[`serve-vllm-default-on-instinct`](#serve-vllm-default-on-instinct) | ✅ | n/a | n/a | n/a | n/a |
+| serve-12 - A service reported ready can immediately serve inference<br>[`serve-readiness-contract`](#serve-readiness-contract) | n/a | n/a | n/a | n/a | n/a |
+| serve-13 - Serving is refused on a host with no AMD GPU<br>[`serve-no-gpu-fails-fast`](#serve-no-gpu-fails-fast) | n/a | n/a | n/a | ✅ | ✅ |
+| serve-14 - Serving with a temperature below zero is refused with a clear reason<br>[`serve-negative-temperature-rejected`](#serve-negative-temperature-rejected) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| serve-15 - Serving is refused when every GPU is masked from view<br>[`serve-masked-devices-fail`](#serve-masked-devices-fail) | ✅ | ✅ | n/a | n/a | n/a |
+| serve-16 - Serving pinned to a GPU that does not exist is refused<br>[`serve-absent-gpu-index-rejected`](#serve-absent-gpu-index-rejected) | ✅ | ✅ | ✅ | n/a | n/a |
+| serve-17 - Selecting both a runtime and an environment at once is refused<br>[`serve-runtime-and-env-selectors-conflict`](#serve-runtime-and-env-selectors-conflict) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| serve-18 - Repeated Lemonade preparation failure gives the user a recovery path<br>[`serve-lemonade-preparation-recovery`](#serve-lemonade-preparation-recovery) | n/a | n/a | n/a | ✅ | ✅ |
+| serve-19 - Serving pinned to a GPU hidden by the visibility mask is refused<br>[`serve-masked-gpu-index-rejected`](#serve-masked-gpu-index-rejected) | ✅ | ✅ | n/a | n/a | n/a |
+| serve-20 - Serving pinned past the ROCR-reindexed visible set is refused<br>[`serve-rocr-reindexed-gpu-index-rejected`](#serve-rocr-reindexed-gpu-index-rejected) | ✅ | n/a | n/a | n/a | n/a |
+| serve-21 - Serving is refused when ROCR hides every GPU a HIP mask names<br>[`serve-rocr-empty-mask-beats-hip-mask`](#serve-rocr-empty-mask-beats-hip-mask) | ✅ | ✅ | n/a | n/a | n/a |
+| serve-22 - A failed local server is counted in the default list<br>[`serve-past-attempts-surfaced`](#serve-past-attempts-surfaced) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| serve-23 - A vLLM serve plan on a nearly-full GPU points at the memory knob<br>[`serve-vllm-low-vram-oom-guidance`](#serve-vllm-low-vram-oom-guidance) | ✅ | n/a | n/a | n/a | n/a |
+| serve-24 - Reusing a running server without a key refuses a --require-api-key request<br>[`serve-require-api-key-refuses-unauthenticated-reuse`](#serve-require-api-key-refuses-unauthenticated-reuse) | ✅ | ✅ | n/a | n/a | n/a |
+| serve-25 - The recommended model list prints ASCII-only text<br>[`serve-model-list-output-is-ascii`](#serve-model-list-output-is-ascii) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| serve-26 - A model served on AIM responds to inference requests<br>[`serve-aim-inference`](#serve-aim-inference) | n/a | ✅ | n/a | n/a | n/a |
+| serve-27 - A stopped AIM service can be restarted and serves inference again<br>[`serve-aim-lifecycle-parity`](#serve-aim-lifecycle-parity) | n/a | ❌FAIL | n/a | n/a | n/a |
+| serve-28 - Reuse succeeds on a GPU-less host<br>[`serve-reuse-exempt-from-no-gpu-refusal`](#serve-reuse-exempt-from-no-gpu-refusal) | n/a | n/a | n/a | ✅ | ✅ |
+| serve-29 - A live service for another model does not soften the no-GPU refusal<br>[`serve-unrelated-live-service-still-fails-fast`](#serve-unrelated-live-service-still-fails-fast) | n/a | n/a | n/a | ✅ | ✅ |
+| serve-30 - A live service this invocation cannot reuse does not soften the no-GPU refusal<br>[`serve-unreusable-live-service-still-fails-fast`](#serve-unreusable-live-service-still-fails-fast) | n/a | n/a | n/a | ✅ | ✅ |
+| serve-31 - A reusable live service does not pull engine work ahead of --gpu validation<br>[`serve-live-reuse-candidate-does-not-preempt-gpu-validation`](#serve-live-reuse-candidate-does-not-preempt-gpu-validation) | ✅ | ✅ | n/a | n/a | n/a |
+| serve-32 - A live service with a different recipe does not soften the no-GPU refusal<br>[`serve-recipe-mismatched-live-service-still-fails-fast`](#serve-recipe-mismatched-live-service-still-fails-fast) | n/a | n/a | n/a | ✅ | ✅ |
+| serve-33 - Serving with vLLM on native Windows is refused before anything launches<br>[`serve-vllm-refused-on-native-windows`](#serve-vllm-refused-on-native-windows) | n/a | n/a | ✅ | n/a | n/a |
+| serve-34 - Installing vLLM on native Windows is refused with the platform reason<br>[`serve-vllm-install-refused-on-native-windows`](#serve-vllm-install-refused-on-native-windows) | n/a | n/a | ✅ | n/a | n/a |
+| serve-35 - Installing vLLM on native Windows with an active runtime never starts the install<br>[`serve-vllm-install-with-runtime-refused-on-native-windows`](#serve-vllm-install-with-runtime-refused-on-native-windows) | n/a | n/a | ✅ | n/a | n/a |
+| serve-36 - A gated AIM image is refused without a Hugging Face token<br>[`serve-gated-aim-refused-without-hf-token`](#serve-gated-aim-refused-without-hf-token) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| serve-37 - Passing the exported Hugging Face token clears the gated AIM refusal<br>[`serve-gated-aim-token-remedy-clears-refusal`](#serve-gated-aim-token-remedy-clears-refusal) | ✅ | ✅ | n/a | ✅ | ✅ |
+| serve-38 - An AIM image is refused on a GPU it has no profile for<br>[`serve-aim-refused-on-unsupported-gpu`](#serve-aim-refused-on-unsupported-gpu) | ✅ | ✅ | n/a | ✅ | ✅ |
+| serve-39 - An AIM image that needs several GPUs is refused<br>[`serve-aim-refused-when-it-needs-several-gpus`](#serve-aim-refused-when-it-needs-several-gpus) | ✅ | ✅ | n/a | ✅ | ✅ |
+| serve-40 - Serving a model with no automation enabled starts no background helper<br>[`serve-stop-leaves-no-background-helper`](#serve-stop-leaves-no-background-helper) | ✅XPASS (flaky) | ✗ | ✅ | n/a | n/a |
+| serve-41 - A launch that runs out of GPU memory names the memory knobs<br>[`serve-oom-launch-memory-guidance`](#serve-oom-launch-memory-guidance) | n/a | n/a | n/a | n/a | n/a |
+| serve-42 - Serving on a WSL host whose ROCDXG library the loader cannot find is refused with WSL advice<br>[`serve-wsl-refusal-names-the-wsl-driver-status`](#serve-wsl-refusal-names-the-wsl-driver-status) | ✅ | ✅ | n/a | ✅ | ✅ |
+| serve-43 - Waiting for readiness cannot be combined with attached mode<br>[`serve-wait-conflicts-with-attached-modes`](#serve-wait-conflicts-with-attached-modes) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| serve-44 - Serving with an out-of-range port is refused with a clear reason<br>[`serve-invalid-port-rejected`](#serve-invalid-port-rejected) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| serve-45 - Serving on a port another managed service already holds is refused<br>[`serve-explicit-port-reserved`](#serve-explicit-port-reserved) | n/a | n/a | n/a | n/a | n/a |
+| serve-46 - Serving on a port an untracked process already holds is refused<br>[`serve-explicit-port-in-use-by-untracked-process`](#serve-explicit-port-in-use-by-untracked-process) | n/a | n/a | n/a | n/a | n/a |
+| serve-47 - Automatic serving skips an occupied default port<br>[`serve-auto-port-skips-occupied`](#serve-auto-port-skips-occupied) | n/a | n/a | n/a | n/a | n/a |
+| serve-48 - An explicit port that differs from a running equivalent service is refused<br>[`serve-explicit-port-refused-for-live-equivalent`](#serve-explicit-port-refused-for-live-equivalent) | ✅ | ✅ | n/a | n/a | n/a |
+| serve-49 - Restarting a service whose port another service holds is refused<br>[`serve-restart-refused-when-port-claimed`](#serve-restart-refused-when-port-claimed) | ❌FAIL | ✅ | n/a | ✅ | ✅ |
+| serve-50 - A served model advertises an Anthropic-compatible endpoint<br>[`serve-anthropic-endpoint-advertised`](#serve-anthropic-endpoint-advertised) | ✅ | ✗ | ✅ | n/a | n/a |
+| serve-51 - A served model responds to an Anthropic Messages API request<br>[`serve-anthropic-messages-inference`](#serve-anthropic-messages-inference) | ✅ | ✅XPASS (flaky) | ✅ | n/a | n/a |
+| serve-52 - Readiness covers the Anthropic-compatible endpoint<br>[`serve-anthropic-endpoint-readiness`](#serve-anthropic-endpoint-readiness) | ✅ | ✗ | ✅ | n/a | n/a |
+| serve-53 - A served model handles tool use via the Anthropic Messages API<br>[`serve-anthropic-messages-tool-use`](#serve-anthropic-messages-tool-use) | ✗ | ✅XPASS (flaky) | ✅ | n/a | n/a |
+| serve-54 - A served model streams responses via the Anthropic Messages API<br>[`serve-anthropic-messages-streaming`](#serve-anthropic-messages-streaming) | ✅ | ✗ | ✅ | n/a | n/a |
+| serve-55 - The recommended small assistant serves from its short name alone<br>[`serve-small-assistant-short-name`](#serve-small-assistant-short-name) | ✅ | ✅ | ✅ | n/a | n/a |
+| serve-56 - Serving a Hugging Face repo with no quantization variant is refused<br>[`serve-missing-gguf-variant-refused`](#serve-missing-gguf-variant-refused) | ✅ | ✅ | ✅ | n/a | n/a |
+| serve-57 - A registered vision GGUF retains the Lemonade router and managed lifecycle<br>[`serve-lemonade-complex-registered-inference`](#serve-lemonade-complex-registered-inference) | ❌FAIL | ❌FAIL | n/a | n/a | n/a |
+| serve-58 - A simple registered GGUF name is served directly by the selected GPU backend<br>[`serve-lemonade-simple-registered-direct-route`](#serve-lemonade-simple-registered-direct-route) | ❌FAIL | ❌FAIL | n/a | n/a | n/a |
+| serve-59 - Only the user who started a key-protected server can read its key<br>[`serve-endpoint-key-readable-by-owner-only`](#serve-endpoint-key-readable-by-owner-only) | ✅ | ✅ | n/a | n/a | n/a |
+| serve-60 - A launch whose first chat request fails is not presented as ready<br>[`serve-smoke-failure-summary`](#serve-smoke-failure-summary) | n/a | n/a | n/a | n/a | n/a |
+| serve-61 - A key-protected vLLM endpoint refuses keyless requests outside the OpenAI API<br>[`serve-vllm-key-guards-every-route`](#serve-vllm-key-guards-every-route) | ✅ | n/a | n/a | n/a | n/a |
+| serve-62 - A vLLM install whose compiled extensions do not import is not reported as ready<br>[`serve-vllm-broken-extensions-reported-not-usable`](#serve-vllm-broken-extensions-reported-not-usable) | ✅ | ✅ | n/a | ✅ | ✅ |
+
+#### Naming a local server that does not exist
+
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| service-unknown-01 - Stopping an unknown local server says it does not exist<br>[`service-unknown-stop`](#service-unknown-stop) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| service-unknown-02 - Restarting an unknown local server says it does not exist<br>[`service-unknown-restart`](#service-unknown-restart) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| service-unknown-03 - Showing an unknown local server's logs says it does not exist<br>[`service-unknown-logs`](#service-unknown-logs) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| service-unknown-04 - Removing an unknown local server's record says it does not exist<br>[`service-unknown-remove`](#service-unknown-remove) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| service-unknown-05 - `rocm logs --service` for an unknown local server says it does not exist<br>[`service-unknown-logs-service`](#service-unknown-logs-service) | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 #### Native HTTP networking
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| networking-01 - The CLI reaches a served endpoint over the native HTTP stack<br>[`networking-native-http-endpoint-reachable`](#networking-native-http-endpoint-reachable) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| networking-02 - A chat round-trip over a local endpoint uses the native HTTP stack<br>[`networking-native-http-chat-round-trip`](#networking-native-http-chat-round-trip) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| networking-03 - Binding to a public interface without opt-in is refused up front<br>[`networking-public-bind-requires-opt-in`](#networking-public-bind-requires-opt-in) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| networking-01 - The CLI reaches a served endpoint over the native HTTP stack<br>[`networking-native-http-endpoint-reachable`](#networking-native-http-endpoint-reachable) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| networking-02 - A chat round-trip over a local endpoint uses the native HTTP stack<br>[`networking-native-http-chat-round-trip`](#networking-native-http-chat-round-trip) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| networking-03 - Binding to a public interface without opt-in is refused up front<br>[`networking-public-bind-requires-opt-in`](#networking-public-bind-requires-opt-in) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| networking-04 - A non-canonical host without an explicit port is refused up front<br>[`networking-custom-host-needs-explicit-port`](#networking-custom-host-needs-explicit-port) | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 #### Non-interactive bootstrap setup
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| bootstrap-01 - Running bootstrap setup without a terminal advertises the install-folder choice<br>[`bootstrap-setup-no-tty-advertises-install-folder`](#bootstrap-setup-no-tty-advertises-install-folder) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| bootstrap-01 - Running bootstrap setup without a terminal advertises the install-folder choice<br>[`bootstrap-setup-no-tty-advertises-install-folder`](#bootstrap-setup-no-tty-advertises-install-folder) | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 #### Release install lifecycle
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| lifecycle-01 - Linux - a bundle signed with a key file installs, verifies, and sets up the shell profile<br>[`lifecycle-linux-install-signed-keypath`](#lifecycle-linux-install-signed-keypath) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-02 - Linux - a bundle signed with an inline PEM installs and verifies<br>[`lifecycle-linux-install-signed-pem`](#lifecycle-linux-install-signed-pem) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-03 - Linux - an install with no public key falls back to the pinned trust root and rejects an untrusted signer<br>[`lifecycle-linux-reject-untrusted-key`](#lifecycle-linux-reject-untrusted-key) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-04 - Linux - a tampered checksum is rejected before activation<br>[`lifecycle-linux-reject-bad-checksum`](#lifecycle-linux-reject-bad-checksum) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-05 - Linux - a tampered signature is rejected before activation<br>[`lifecycle-linux-reject-bad-signature`](#lifecycle-linux-reject-bad-signature) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-06 - Linux - a missing signature is rejected when a signature is required<br>[`lifecycle-linux-reject-missing-signature`](#lifecycle-linux-reject-missing-signature) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-07 - Linux - reinstalling purges a stale prior entry and preserves config<br>[`lifecycle-linux-reinstall-purges-stale`](#lifecycle-linux-reinstall-purges-stale) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-08 - Linux - the installed binary opens and exits interactive chat through a pseudo-terminal<br>[`lifecycle-linux-installed-binary-pty`](#lifecycle-linux-installed-binary-pty) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-09 - Linux - uninstall removes binaries, manifest, XDG state, and the installer's PATH change<br>[`lifecycle-linux-uninstall-full-purge`](#lifecycle-linux-uninstall-full-purge) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-10 - Windows - a signed zip installs and verifies with native crypto<br>[`lifecycle-windows-install-signed`](#lifecycle-windows-install-signed) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-11 - Windows - a malformed current trust root falls through to the valid next key<br>[`lifecycle-windows-key-rotation-fallback`](#lifecycle-windows-key-rotation-fallback) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-12 - Windows - all malformed pinned trust roots fail deterministically<br>[`lifecycle-windows-all-pinned-keys-malformed`](#lifecycle-windows-all-pinned-keys-malformed) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-13 - Windows - a default install updates the user PATH and restores it afterwards<br>[`lifecycle-windows-updates-user-path`](#lifecycle-windows-updates-user-path) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-14 - Windows - the installer verifies with native crypto when openssl is absent from PATH<br>[`lifecycle-windows-verifies-without-openssl`](#lifecycle-windows-verifies-without-openssl) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-15 - Windows - a bad signature is rejected with native crypto when openssl is absent from PATH<br>[`lifecycle-windows-rejects-bad-signature-without-openssl`](#lifecycle-windows-rejects-bad-signature-without-openssl) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-16 - Windows - reinstalling purges a stale prior entry<br>[`lifecycle-windows-reinstall-purges-stale`](#lifecycle-windows-reinstall-purges-stale) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-17 - Windows - an install with no public key rejects an untrusted signer<br>[`lifecycle-windows-reject-untrusted-key`](#lifecycle-windows-reject-untrusted-key) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-18 - Windows - a tampered checksum is rejected before activation<br>[`lifecycle-windows-reject-bad-checksum`](#lifecycle-windows-reject-bad-checksum) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-19 - Windows - a tampered signature is rejected before activation<br>[`lifecycle-windows-reject-bad-signature`](#lifecycle-windows-reject-bad-signature) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-20 - Windows - a missing signature is rejected when a signature is required<br>[`lifecycle-windows-reject-missing-signature`](#lifecycle-windows-reject-missing-signature) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-21 - Windows - a signed bundle installs over a loopback HTTP download<br>[`lifecycle-windows-http-install`](#lifecycle-windows-http-install) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-22 - Windows - the installed binary honors isolated directories and removes itself on uninstall<br>[`lifecycle-windows-installed-binary-smoke`](#lifecycle-windows-installed-binary-smoke) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-23 - Linux - uninstall keeps the shell PATH change while another program shares the install directory<br>[`lifecycle-linux-uninstall-keeps-shared-path`](#lifecycle-linux-uninstall-keeps-shared-path) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-24 - Windows - uninstall takes the install directory back off the user PATH and keeps the rest of it<br>[`lifecycle-windows-uninstall-restores-user-path`](#lifecycle-windows-uninstall-restores-user-path) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-25 - Linux - uninstall that keeps the binaries keeps the shell PATH change<br>[`lifecycle-linux-uninstall-keep-binaries-keeps-path`](#lifecycle-linux-uninstall-keep-binaries-keeps-path) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-26 - Linux - uninstall that cannot undo the PATH change removes nothing, so it can be retried<br>[`lifecycle-linux-uninstall-path-failure-keeps-binaries`](#lifecycle-linux-uninstall-path-failure-keeps-binaries) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| lifecycle-27 - Linux - uninstall undoes the PATH change in a profile it finds only through the installer's record<br>[`lifecycle-linux-uninstall-follows-the-installer-record`](#lifecycle-linux-uninstall-follows-the-installer-record) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| lifecycle-01 - Linux - a bundle signed with a key file installs, verifies, and sets up the shell profile<br>[`lifecycle-linux-install-signed-keypath`](#lifecycle-linux-install-signed-keypath) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-02 - Linux - a bundle signed with an inline PEM installs and verifies<br>[`lifecycle-linux-install-signed-pem`](#lifecycle-linux-install-signed-pem) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-03 - Linux - an install with no public key falls back to the pinned trust root and rejects an untrusted signer<br>[`lifecycle-linux-reject-untrusted-key`](#lifecycle-linux-reject-untrusted-key) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-04 - Linux - a tampered checksum is rejected before activation<br>[`lifecycle-linux-reject-bad-checksum`](#lifecycle-linux-reject-bad-checksum) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-05 - Linux - a tampered signature is rejected before activation<br>[`lifecycle-linux-reject-bad-signature`](#lifecycle-linux-reject-bad-signature) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-06 - Linux - a missing signature is rejected when a signature is required<br>[`lifecycle-linux-reject-missing-signature`](#lifecycle-linux-reject-missing-signature) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-07 - Linux - reinstalling purges a stale prior entry and preserves config<br>[`lifecycle-linux-reinstall-purges-stale`](#lifecycle-linux-reinstall-purges-stale) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-08 - Linux - the installed binary opens and exits interactive chat through a pseudo-terminal<br>[`lifecycle-linux-installed-binary-pty`](#lifecycle-linux-installed-binary-pty) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-09 - Linux - uninstall removes binaries, manifest, XDG state, and the installer's PATH change<br>[`lifecycle-linux-uninstall-full-purge`](#lifecycle-linux-uninstall-full-purge) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-10 - Windows - a signed zip installs and verifies with native crypto<br>[`lifecycle-windows-install-signed`](#lifecycle-windows-install-signed) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-11 - Windows - a malformed current trust root falls through to the valid next key<br>[`lifecycle-windows-key-rotation-fallback`](#lifecycle-windows-key-rotation-fallback) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-12 - Windows - all malformed pinned trust roots fail deterministically<br>[`lifecycle-windows-all-pinned-keys-malformed`](#lifecycle-windows-all-pinned-keys-malformed) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-13 - Windows - a default install updates the user PATH and restores it afterwards<br>[`lifecycle-windows-updates-user-path`](#lifecycle-windows-updates-user-path) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-14 - Windows - the installer verifies with native crypto when openssl is absent from PATH<br>[`lifecycle-windows-verifies-without-openssl`](#lifecycle-windows-verifies-without-openssl) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-15 - Windows - a bad signature is rejected with native crypto when openssl is absent from PATH<br>[`lifecycle-windows-rejects-bad-signature-without-openssl`](#lifecycle-windows-rejects-bad-signature-without-openssl) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-16 - Windows - reinstalling purges a stale prior entry<br>[`lifecycle-windows-reinstall-purges-stale`](#lifecycle-windows-reinstall-purges-stale) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-17 - Windows - an install with no public key rejects an untrusted signer<br>[`lifecycle-windows-reject-untrusted-key`](#lifecycle-windows-reject-untrusted-key) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-18 - Windows - a tampered checksum is rejected before activation<br>[`lifecycle-windows-reject-bad-checksum`](#lifecycle-windows-reject-bad-checksum) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-19 - Windows - a tampered signature is rejected before activation<br>[`lifecycle-windows-reject-bad-signature`](#lifecycle-windows-reject-bad-signature) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-20 - Windows - a missing signature is rejected when a signature is required<br>[`lifecycle-windows-reject-missing-signature`](#lifecycle-windows-reject-missing-signature) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-21 - Windows - a signed bundle installs over a loopback HTTP download<br>[`lifecycle-windows-http-install`](#lifecycle-windows-http-install) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-22 - Windows - the installed binary honors isolated directories and removes itself on uninstall<br>[`lifecycle-windows-installed-binary-smoke`](#lifecycle-windows-installed-binary-smoke) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-23 - Linux - uninstall keeps the shell PATH change while another program shares the install directory<br>[`lifecycle-linux-uninstall-keeps-shared-path`](#lifecycle-linux-uninstall-keeps-shared-path) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-24 - Windows - uninstall takes the install directory back off the user PATH and keeps the rest of it<br>[`lifecycle-windows-uninstall-restores-user-path`](#lifecycle-windows-uninstall-restores-user-path) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-25 - Linux - uninstall that keeps the binaries keeps the shell PATH change and the fish completions<br>[`lifecycle-linux-uninstall-keep-binaries-keeps-path`](#lifecycle-linux-uninstall-keep-binaries-keeps-path) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-26 - Linux - uninstall that cannot undo the PATH change removes nothing, so it can be retried<br>[`lifecycle-linux-uninstall-path-failure-keeps-binaries`](#lifecycle-linux-uninstall-path-failure-keeps-binaries) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-27 - Linux - uninstall undoes the PATH change in a profile it finds only through the installer's record<br>[`lifecycle-linux-uninstall-follows-the-installer-record`](#lifecycle-linux-uninstall-follows-the-installer-record) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-28 - Linux - a piped install prints the get-started block without the art, and a hint that names the installed binary, with no ANSI escapes<br>[`lifecycle-linux-install-output-banner-and-hint`](#lifecycle-linux-install-output-banner-and-hint) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-29 - Linux - NO_COLOR keeps the installer output free of ANSI escapes<br>[`lifecycle-linux-install-output-no-color-env`](#lifecycle-linux-install-output-no-color-env) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-30 - Linux - an installer failure is marked with the !! prefix and carries no ANSI escapes when piped<br>[`lifecycle-linux-install-failure-marker`](#lifecycle-linux-install-failure-marker) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-31 - Windows - a piped install prints the get-started block with a hint that names the installed binary, and no ANSI escapes<br>[`lifecycle-windows-install-output-banner`](#lifecycle-windows-install-output-banner) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-32 - Linux - a bash login shell on a machine with fish also gets fish's PATH and completions, and uninstall undoes both<br>[`lifecycle-linux-fish-configured-from-bash`](#lifecycle-linux-fish-configured-from-bash) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-33 - Linux - uninstall leaves fish completions the installer did not write, and says so<br>[`lifecycle-linux-fish-completions-not-ours-kept`](#lifecycle-linux-fish-completions-not-ours-kept) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-34 - Linux - fish completions that cannot be removed are a warning, and the rest of the uninstall still happens<br>[`lifecycle-linux-fish-completions-removal-failure-warns`](#lifecycle-linux-fish-completions-removal-failure-warns) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-35 - Linux - the installer leaves a rocm.fish it did not write, says so, and uninstall leaves it too<br>[`lifecycle-linux-fish-existing-completions-left-alone`](#lifecycle-linux-fish-existing-completions-left-alone) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-36 - Linux - installing a specific version with the signature requirement turned off still checks the pinned release key and rejects an untrusted signer<br>[`lifecycle-linux-default-rejects-untrusted-signer`](#lifecycle-linux-default-rejects-untrusted-signer) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-37 - Linux - a release install that asks for nothing still rejects a bundle with no signature<br>[`lifecycle-linux-default-rejects-missing-signature`](#lifecycle-linux-default-rejects-missing-signature) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-38 - Linux - a download draws one progress bar that stays inside the terminal<br>[`lifecycle-linux-progress-single-line`](#lifecycle-linux-progress-single-line) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-39 - Linux - a terminal too narrow for a bar downloads quietly and says why<br>[`lifecycle-linux-progress-narrow-terminal`](#lifecycle-linux-progress-narrow-terminal) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-40 - Linux - the wget fallback keeps its progress bar inside the terminal<br>[`lifecycle-linux-progress-wget-fallback`](#lifecycle-linux-progress-wget-fallback) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-41 - Linux - piping the installer into a shell still sizes the bar from the terminal<br>[`lifecycle-linux-progress-piped-into-shell`](#lifecycle-linux-progress-piped-into-shell) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-42 - Linux - a terminal reporting no size still gets a progress bar<br>[`lifecycle-linux-progress-unsized-terminal`](#lifecycle-linux-progress-unsized-terminal) | n/a | n/a | n/a | n/a | n/a |
+| lifecycle-43 - Linux - a zero-padded COLUMNS does not abort the install<br>[`lifecycle-linux-progress-zero-padded-columns`](#lifecycle-linux-progress-zero-padded-columns) | n/a | n/a | n/a | n/a | n/a |
 
 #### Runtime configuration
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| runtime-01 - Installing the SDK makes it the active runtime<br>[`runtime-install-sdk-active`](#runtime-install-sdk-active) | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | n/a | ✅ |
-| runtime-02 - The managed runtime path is not nested inside another runtime<br>[`runtime-path-not-nested`](#runtime-path-not-nested) | ✗ | ✗ | ✗ | ✗ | ✗ | n/a | n/a | ✗ |
-| runtime-03 - Reinstalling the SDK leaves the installed engine able to use the GPU<br>[`runtime-sdk-reinstall-keeps-engine-consistent`](#runtime-sdk-reinstall-keeps-engine-consistent) | ✅ | ✅ | n/a | n/a | n/a | n/a | n/a | n/a |
-| runtime-04 - Opting out of the torch alignment keeps the torch the user installed<br>[`runtime-torch-alignment-opt-out`](#runtime-torch-alignment-opt-out) | ❌FAIL | ❌FAIL | n/a | n/a | n/a | n/a | n/a | n/a |
-| runtime-05 - The update check reports the active runtime's freshness<br>[`runtime-update-reports-freshness`](#runtime-update-reports-freshness) | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | n/a | ✅ |
-| runtime-06 - Previewing an install through a linked runtimes folder names the real folder<br>[`runtime-install-records-the-real-folder`](#runtime-install-records-the-real-folder) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-07 - Adopting a pre-existing ROCm install is rejected with guidance<br>[`runtime-adopt-preexisting-rejected`](#runtime-adopt-preexisting-rejected) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| runtime-08 - Previewing a nightly SDK install reports canonical provenance<br>[`runtime-resolve-canonical-nightly`](#runtime-resolve-canonical-nightly) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-09 - Previewing a release SDK install resolves the canonical aggregate for this GPU<br>[`runtime-resolve-canonical-release`](#runtime-resolve-canonical-release) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-10 - Stating rollback's single-level limit in --help<br>[`runtime-rollback-help-states-single-level-limit`](#runtime-rollback-help-states-single-level-limit) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-11 - Reinstalling the SDK over an existing runtime without consent is refused<br>[`runtime-install-sdk-overwrite-requires-yes`](#runtime-install-sdk-overwrite-requires-yes) | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | n/a | ✅ |
-| runtime-12 - Reinstalling the SDK over an existing runtime with --yes proceeds<br>[`runtime-install-sdk-overwrite-with-yes`](#runtime-install-sdk-overwrite-with-yes) | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | n/a | ✅ |
-| runtime-13 - Installing a different GPU family while a runtime is active is refused without consent<br>[`runtime-install-sdk-other-family-requires-yes`](#runtime-install-sdk-other-family-requires-yes) | ✅ | ✅ | ✅ | ✅ | n/a | n/a | n/a | ✅ |
-| runtime-14 - Stating that the non-interactive consent flag does not approve sudo in --help<br>[`runtime-install-sdk-help-separates-consents`](#runtime-install-sdk-help-separates-consents) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-15 - Disclosing the consent added to a natural-language install approved with --yes<br>[`runtime-freeform-yes-discloses-injected-consent`](#runtime-freeform-yes-discloses-injected-consent) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-16 - Reinstalling Lemonade reports whether its ROCm backend was aligned<br>[`runtime-lemonade-backend-alignment-reported`](#runtime-lemonade-backend-alignment-reported) | n/a | n/a | n/a | n/a | ❌FAIL | n/a | n/a | n/a |
-| runtime-17 - Opting out of the Lemonade backend alignment keeps the packaged pin<br>[`runtime-lemonade-backend-alignment-opt-out`](#runtime-lemonade-backend-alignment-opt-out) | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | n/a | ✅ |
-| runtime-18 - A runtime-only SDK install serves vLLM inference<br>[`runtime-install-sdk-serves-without-toolchain`](#runtime-install-sdk-serves-without-toolchain) | ✅ | ✅ | n/a | n/a | n/a | n/a | n/a | n/a |
-| runtime-19 - Asking for a GPU target ROCm does not build is refused outright<br>[`runtime-install-sdk-refuses-unsupported-gpu-target`](#runtime-install-sdk-refuses-unsupported-gpu-target) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| runtime-01 - Installing the SDK makes it the active runtime<br>[`runtime-install-sdk-active`](#runtime-install-sdk-active) | ✅ | ✅ | ✅ | n/a | n/a |
+| runtime-02 - The managed runtime path is not nested inside another runtime<br>[`runtime-path-not-nested`](#runtime-path-not-nested) | ✅ | ✅ | ✅ | n/a | n/a |
+| runtime-03 - Reinstalling the SDK leaves the installed engine able to use the GPU<br>[`runtime-sdk-reinstall-keeps-engine-consistent`](#runtime-sdk-reinstall-keeps-engine-consistent) | ✅ | n/a | n/a | n/a | n/a |
+| runtime-04 - Opting out of the torch alignment keeps the torch the user installed<br>[`runtime-torch-alignment-opt-out`](#runtime-torch-alignment-opt-out) | ✅ | n/a | n/a | n/a | n/a |
+| runtime-05 - The update check reports the active runtime's freshness<br>[`runtime-update-reports-freshness`](#runtime-update-reports-freshness) | ✅ | ✅ | ✅ | n/a | n/a |
+| runtime-06 - Previewing an install through a linked runtimes folder names the real folder<br>[`runtime-install-records-the-real-folder`](#runtime-install-records-the-real-folder) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-07 - Adopting a pre-existing ROCm install is rejected with guidance<br>[`runtime-adopt-preexisting-rejected`](#runtime-adopt-preexisting-rejected) | ✅ | ✅ | n/a | ✅ | ✅ |
+| runtime-08 - Previewing a nightly SDK install reports the newest layout's provenance<br>[`runtime-resolve-canonical-nightly`](#runtime-resolve-canonical-nightly) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-09 - Previewing a release SDK install resolves the newest layout's aggregate for this GPU<br>[`runtime-resolve-canonical-release`](#runtime-resolve-canonical-release) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-10 - Stating rollback's single-level limit in --help<br>[`runtime-rollback-help-states-single-level-limit`](#runtime-rollback-help-states-single-level-limit) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-11 - Reinstalling the SDK over an existing runtime without consent is refused<br>[`runtime-install-sdk-overwrite-requires-yes`](#runtime-install-sdk-overwrite-requires-yes) | ✅ | ✅ | ✅ | n/a | n/a |
+| runtime-12 - Reinstalling the SDK over an existing runtime with --yes proceeds<br>[`runtime-install-sdk-overwrite-with-yes`](#runtime-install-sdk-overwrite-with-yes) | ✅ | ✅ | ✅ | n/a | n/a |
+| runtime-13 - Installing a different GPU family while a runtime is active is refused without consent<br>[`runtime-install-sdk-other-family-requires-yes`](#runtime-install-sdk-other-family-requires-yes) | ✅ | ✅ | n/a | n/a | n/a |
+| runtime-14 - Stating that the non-interactive consent flag does not approve sudo in --help<br>[`runtime-install-sdk-help-separates-consents`](#runtime-install-sdk-help-separates-consents) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-15 - Disclosing the consent added to a natural-language install approved with --yes<br>[`runtime-freeform-yes-discloses-injected-consent`](#runtime-freeform-yes-discloses-injected-consent) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-16 - Reinstalling Lemonade pairs its ROCm backend with the active SDK<br>[`runtime-lemonade-backend-alignment-reported`](#runtime-lemonade-backend-alignment-reported) | n/a | n/a | ⚠️XPASS | n/a | n/a |
+| runtime-17 - Opting out of the Lemonade backend alignment keeps the packaged pin<br>[`runtime-lemonade-backend-alignment-opt-out`](#runtime-lemonade-backend-alignment-opt-out) | ✅ | ✅ | ✅ | n/a | n/a |
+| runtime-18 - A runtime-only SDK install serves vLLM inference<br>[`runtime-install-sdk-serves-without-toolchain`](#runtime-install-sdk-serves-without-toolchain) | ✅ | n/a | n/a | n/a | n/a |
+| runtime-19 - Asking for a GPU target ROCm does not build is refused outright<br>[`runtime-install-sdk-refuses-unsupported-gpu-target`](#runtime-install-sdk-refuses-unsupported-gpu-target) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-20 - Previewing an install on a host with newer ROCm explains why the older SDK is selected<br>[`runtime-install-preview-notes-newer-host-rocm`](#runtime-install-preview-notes-newer-host-rocm) | ✅ | ✅ | n/a | ✅ | ✅ |
+| runtime-21 - Previewing an install on a host whose ROCm version cannot be read makes no newer-host claim<br>[`runtime-install-preview-ignores-unreadable-host-rocm`](#runtime-install-preview-ignores-unreadable-host-rocm) | ✅ | ✅ | n/a | ✅ | ✅ |
+| runtime-22 - A natural-language install into a folder named with a quote keeps the folder one argument<br>[`runtime-freeform-prefix-with-quote-is-one-argument`](#runtime-freeform-prefix-with-quote-is-one-argument) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-23 - Previewing an SDK install on a host with no usable Python prepares no Python<br>[`runtime-install-preview-prepares-no-python`](#runtime-install-preview-prepares-no-python) | ✅ | ✅ | n/a | ✅ | ✅ |
+| runtime-24 - Previewing an SDK install is refused when the install would refuse the managed Python version<br>[`runtime-install-preview-refuses-unusable-managed-python`](#runtime-install-preview-refuses-unusable-managed-python) | ✅ | ✅ | n/a | ✅ | ✅ |
+| runtime-25 - Previewing an SDK install is refused when managed Python is disabled and the host's Python is unusable<br>[`runtime-install-preview-refuses-disabled-managed-python`](#runtime-install-preview-refuses-disabled-managed-python) | ✅ | ✅ | n/a | ✅ | ✅ |
+| runtime-26 - Adopting a Python that sits outside any environment's bin folder asks for --root<br>[`runtime-adopt-outside-a-venv-asks-for-root`](#runtime-adopt-outside-a-venv-asks-for-root) | ✅ | ✅ | n/a | ✅ | ✅ |
+| runtime-27 - Previewing a ROCm 10 SDK install with a uv already present resolves the package versions with it<br>[`runtime-install-preview-of-rocm-10-uses-the-uv-that-is-present`](#runtime-install-preview-of-rocm-10-uses-the-uv-that-is-present) | ✅ | ✅ | n/a | ✅ | ✅ |
+| runtime-28 - Previewing a ROCm 10 SDK install on a host with no uv fetches none and says what it did not resolve<br>[`runtime-install-preview-of-rocm-10-fetches-no-uv`](#runtime-install-preview-of-rocm-10-fetches-no-uv) | ✅ | ✅ | n/a | ✅ | ✅ |
+| runtime-29 - Previewing a ROCm 10 SDK install with --python-version plans that Python and not the default<br>[`runtime-install-preview-of-rocm-10-honours-python-version`](#runtime-install-preview-of-rocm-10-honours-python-version) | ✅ | ✅ | n/a | ✅ | ✅ |
+| runtime-30 - Previewing an SDK install with a --python-version the layout is not published for is refused<br>[`runtime-install-refuses-python-version-it-cannot-honour`](#runtime-install-refuses-python-version-it-cannot-honour) | ✅ | ✅ | n/a | ✅ | ✅ |
+| runtime-31 - Previewing a nightly SDK install pinned to an earlier build reports the earlier stream's provenance<br>[`runtime-resolve-earlier-nightly`](#runtime-resolve-earlier-nightly) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-32 - Previewing a release SDK install pinned to an earlier ROCm 7 release reports the earlier stream's provenance<br>[`runtime-resolve-earlier-release`](#runtime-resolve-earlier-release) | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 #### Runtime lifecycle state machine
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| runtime-lifecycle-01 - Activating a runtime records where it changed from<br>[`runtime-lifecycle-activate-records-previous`](#runtime-lifecycle-activate-records-previous) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-lifecycle-02 - Rolling back returns to the previously active runtime<br>[`runtime-lifecycle-rollback-returns-to-previous`](#runtime-lifecycle-rollback-returns-to-previous) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-lifecycle-03 - Uninstalling an externally-sourced runtime keeps its folder<br>[`runtime-lifecycle-uninstall-keeps-external-folder`](#runtime-lifecycle-uninstall-keeps-external-folder) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-lifecycle-04 - Uninstalling without --yes is refused outside a terminal<br>[`runtime-lifecycle-uninstall-requires-yes-noninteractive`](#runtime-lifecycle-uninstall-requires-yes-noninteractive) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-lifecycle-05 - Dry-running an uninstall makes no changes<br>[`runtime-lifecycle-uninstall-dry-run`](#runtime-lifecycle-uninstall-dry-run) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-lifecycle-06 - Importing a runtime, then rejecting a duplicate unless replacing<br>[`runtime-lifecycle-import-rejects-duplicate-unless-replacing`](#runtime-lifecycle-import-rejects-duplicate-unless-replacing) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-lifecycle-07 - Listing runtimes explains the active and rollback markers<br>[`runtime-lifecycle-list-shows-marker-legend`](#runtime-lifecycle-list-shows-marker-legend) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-lifecycle-08 - Re-selecting the runtime already in use keeps the rollback target<br>[`runtime-lifecycle-reactivating-keeps-rollback-target`](#runtime-lifecycle-reactivating-keeps-rollback-target) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-lifecycle-09 - A selector matching two runtimes only by letter case is refused with both named<br>[`runtime-lifecycle-case-twin-selector-refused`](#runtime-lifecycle-case-twin-selector-refused) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| runtime-lifecycle-10 - Activating names the local servers left on the previous runtime<br>[`runtime-lifecycle-activate-names-services-left-behind`](#runtime-lifecycle-activate-names-services-left-behind) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-lifecycle-11 - Activating with --restart-services is refused without --yes<br>[`runtime-lifecycle-activate-restart-services-requires-yes`](#runtime-lifecycle-activate-restart-services-requires-yes) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-lifecycle-12 - Activating with --restart-services --yes stops and respawns the running server<br>[`runtime-lifecycle-activate-restart-services-succeeds`](#runtime-lifecycle-activate-restart-services-succeeds) | ✅ | ✅ | n/a | n/a | n/a | n/a | n/a | n/a |
-| runtime-lifecycle-13 - An unreadable service record refuses the activation and changes nothing<br>[`runtime-lifecycle-activate-refused-when-services-unreadable`](#runtime-lifecycle-activate-refused-when-services-unreadable) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-lifecycle-14 - Rolling back with --restart-services is refused without --yes<br>[`runtime-lifecycle-rollback-restart-services-requires-yes`](#runtime-lifecycle-rollback-restart-services-requires-yes) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-lifecycle-15 - A failed marker write rolls the activation back<br>[`runtime-lifecycle-failed-marker-write-rolls-back`](#runtime-lifecycle-failed-marker-write-rolls-back) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-lifecycle-16 - A server recording no runtime is counted apart<br>[`runtime-lifecycle-counts-unrecorded-runtime-services`](#runtime-lifecycle-counts-unrecorded-runtime-services) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-lifecycle-17 - --yes without --restart-services is refused on activate and rollback<br>[`runtime-lifecycle-yes-without-restart-services-refused`](#runtime-lifecycle-yes-without-restart-services-refused) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| runtime-lifecycle-18 - A refused server restart is reported and the server stays on its recorded runtime<br>[`runtime-lifecycle-failed-service-restart-is-reported`](#runtime-lifecycle-failed-service-restart-is-reported) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| runtime-lifecycle-01 - Activating a runtime records where it changed from<br>[`runtime-lifecycle-activate-records-previous`](#runtime-lifecycle-activate-records-previous) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-02 - Rolling back returns to the previously active runtime<br>[`runtime-lifecycle-rollback-returns-to-previous`](#runtime-lifecycle-rollback-returns-to-previous) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-03 - Uninstalling an externally-sourced runtime keeps its folder<br>[`runtime-lifecycle-uninstall-keeps-external-folder`](#runtime-lifecycle-uninstall-keeps-external-folder) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-04 - Uninstalling without --yes is refused outside a terminal<br>[`runtime-lifecycle-uninstall-requires-yes-noninteractive`](#runtime-lifecycle-uninstall-requires-yes-noninteractive) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-05 - Dry-running an uninstall makes no changes<br>[`runtime-lifecycle-uninstall-dry-run`](#runtime-lifecycle-uninstall-dry-run) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-06 - Importing a runtime, then rejecting a duplicate unless replacing<br>[`runtime-lifecycle-import-rejects-duplicate-unless-replacing`](#runtime-lifecycle-import-rejects-duplicate-unless-replacing) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-07 - Listing runtimes explains the active and rollback markers<br>[`runtime-lifecycle-list-shows-marker-legend`](#runtime-lifecycle-list-shows-marker-legend) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-08 - Re-selecting the runtime already in use keeps the rollback target<br>[`runtime-lifecycle-reactivating-keeps-rollback-target`](#runtime-lifecycle-reactivating-keeps-rollback-target) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-09 - A selector matching two runtimes only by letter case is refused with both named<br>[`runtime-lifecycle-case-twin-selector-refused`](#runtime-lifecycle-case-twin-selector-refused) | ✅ | ✅ | n/a | ✅ | ✅ |
+| runtime-lifecycle-10 - Activating names the local servers left on the previous runtime<br>[`runtime-lifecycle-activate-names-services-left-behind`](#runtime-lifecycle-activate-names-services-left-behind) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-11 - Activating with --restart-services is refused without --yes<br>[`runtime-lifecycle-activate-restart-services-requires-yes`](#runtime-lifecycle-activate-restart-services-requires-yes) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-12 - Activating with --restart-services --yes stops and respawns the running server<br>[`runtime-lifecycle-activate-restart-services-succeeds`](#runtime-lifecycle-activate-restart-services-succeeds) | ✅ | n/a | n/a | n/a | n/a |
+| runtime-lifecycle-13 - An unreadable service record refuses the activation and changes nothing<br>[`runtime-lifecycle-activate-refused-when-services-unreadable`](#runtime-lifecycle-activate-refused-when-services-unreadable) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-14 - Rolling back with --restart-services is refused without --yes<br>[`runtime-lifecycle-rollback-restart-services-requires-yes`](#runtime-lifecycle-rollback-restart-services-requires-yes) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-15 - A failed marker write rolls the activation back<br>[`runtime-lifecycle-failed-marker-write-rolls-back`](#runtime-lifecycle-failed-marker-write-rolls-back) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-16 - A server recording no runtime is counted apart<br>[`runtime-lifecycle-counts-unrecorded-runtime-services`](#runtime-lifecycle-counts-unrecorded-runtime-services) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-17 - --yes without --restart-services is refused on activate and rollback<br>[`runtime-lifecycle-yes-without-restart-services-refused`](#runtime-lifecycle-yes-without-restart-services-refused) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-18 - A refused server restart is reported and the server stays on its recorded runtime<br>[`runtime-lifecycle-failed-service-restart-is-reported`](#runtime-lifecycle-failed-service-restart-is-reported) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-19 - Runtimes installed before and after the ROCm 10 layout are used side by side<br>[`runtime-lifecycle-side-by-side-across-packaging-change`](#runtime-lifecycle-side-by-side-across-packaging-change) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-20 - Uninstalling one side-by-side runtime leaves the others usable<br>[`runtime-lifecycle-side-by-side-uninstall-keeps-the-others`](#runtime-lifecycle-side-by-side-uninstall-keeps-the-others) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-21 - A name shared by side-by-side runtimes is refused with each runtime named<br>[`runtime-lifecycle-side-by-side-shared-name-refused`](#runtime-lifecycle-side-by-side-shared-name-refused) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-22 - Listing runtimes says which stream, source and GPU each runtime was installed from<br>[`runtime-lifecycle-list-names-runtime-provenance`](#runtime-lifecycle-list-names-runtime-provenance) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-23 - A script reads the runtime list as JSON<br>[`runtime-lifecycle-list-json-marks-active-and-rollback`](#runtime-lifecycle-list-json-marks-active-and-rollback) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-24 - Listing runtimes as JSON with none registered<br>[`runtime-lifecycle-list-json-empty-registry`](#runtime-lifecycle-list-json-empty-registry) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-25 - The JSON runtime list reports a runtime whose folder is gone as unusable<br>[`runtime-lifecycle-list-json-reports-unusable-runtime`](#runtime-lifecycle-list-json-reports-unusable-runtime) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-26 - The JSON runtime list says when the active runtime's registry entry is gone<br>[`runtime-lifecycle-list-json-reports-missing-active-manifest`](#runtime-lifecycle-list-json-reports-missing-active-manifest) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-27 - A default runtime set in other letter case is listed as active with no problem<br>[`runtime-lifecycle-list-default-id-in-other-letter-case`](#runtime-lifecycle-list-default-id-in-other-letter-case) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-28 - An active runtime named in other letter case is listed as the one examine reports<br>[`runtime-lifecycle-list-active-key-in-other-letter-case`](#runtime-lifecycle-list-active-key-in-other-letter-case) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-29 - A missing active runtime is reported while the default runtime the commands use is listed active<br>[`runtime-lifecycle-list-dead-active-key-falls-back-to-default`](#runtime-lifecycle-list-dead-active-key-falls-back-to-default) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-30 - A runtime list that cannot be read fails as JSON with nothing on stdout<br>[`runtime-lifecycle-list-json-failure-prints-nothing-on-stdout`](#runtime-lifecycle-list-json-failure-prints-nothing-on-stdout) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| runtime-lifecycle-31 - A script reads from the JSON runtime list which stream, source and GPU each runtime was installed from<br>[`runtime-lifecycle-list-json-names-runtime-provenance`](#runtime-lifecycle-list-json-names-runtime-provenance) | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 #### Stopping a managed service
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| service-stop-01 - `rocm services stop <id> --yes` stops a running managed service<br>[`service-stop-yes-stops-a-running-service`](#service-stop-yes-stops-a-running-service) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| service-stop-02 - Stopping a running managed server confirms the stop and cleans up after it<br>[`service-stop-confirms-a-stop-and-cleans-up`](#service-stop-confirms-a-stop-and-cleans-up) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| service-stop-01 - `rocm services stop <id> --yes` stops a running managed service<br>[`service-stop-yes-stops-a-running-service`](#service-stop-yes-stops-a-running-service) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| service-stop-02 - Stopping a running managed server confirms the stop and cleans up after it<br>[`service-stop-confirms-a-stop-and-cleans-up`](#service-stop-confirms-a-stop-and-cleans-up) | ✅ | ✅ | n/a | ✅ | ✅ |
+| service-stop-03 - A stop that cannot confirm the exit fails, keeps the server's record, and names no retry<br>[`service-stop-unconfirmed-fails-and-keeps-the-record`](#service-stop-unconfirmed-fails-and-keeps-the-record) | ✅ | ✅ | n/a | ✅ | ✅ |
+| service-stop-04 - A stop that cannot verify its process fails, keeps the server's record, and names a check, not a retry<br>[`service-stop-unverified-fails-without-a-retry`](#service-stop-unverified-fails-without-a-retry) | ✅ | ✅ | n/a | ✅ | ✅ |
+| service-stop-05 - An unconfirmed stop of a server without an endpoint key reports keeping only its record<br>[`service-stop-unconfirmed-keyless-keeps-only-the-record`](#service-stop-unconfirmed-keyless-keeps-only-the-record) | ✅ | ✅ | n/a | ✅ | ✅ |
+| service-stop-06 - `rocm services stop` of a running managed server confirms the stop and leaves no process in its record<br>[`service-stop-cli-confirms-a-stop-and-clears-the-record`](#service-stop-cli-confirms-a-stop-and-clears-the-record) | ✅ | ✅ | n/a | ✅ | ✅ |
+| service-stop-07 - Stopping a managed server on Windows takes down its recorded process together with the process it started<br>[`service-stop-takes-down-the-whole-process-tree-on-windows`](#service-stop-takes-down-the-whole-process-tree-on-windows) | n/a | n/a | ✅ | n/a | n/a |
+| service-stop-08 - Stopping a managed server whose recorded PID now belongs to another process leaves that process running<br>[`service-stop-leaves-a-process-that-reused-the-recorded-pid-alone`](#service-stop-leaves-a-process-that-reused-the-recorded-pid-alone) | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+#### Storage cleanup
+
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| storage-01 - Removing downloaded files without confirming outside a terminal is refused and removes nothing<br>[`storage-remove-downloads-refused-without-yes-outside-terminal`](#storage-remove-downloads-refused-without-yes-outside-terminal) | ✅ | ✅ | n/a | ✅ | ✅ |
 
 #### System dependency installs preserve ROCm
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| deps-guard-01 - Installing a dependency never silently removes ROCm<br>[`deps-guard-refuses-rocm-removal`](#deps-guard-refuses-rocm-removal) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| deps-guard-01 - Installing a dependency never silently removes ROCm<br>[`deps-guard-refuses-rocm-removal`](#deps-guard-refuses-rocm-removal) | ✅ | ✅ | n/a | ✅ | ✅ |
 
 #### The ROCm Doctor skill's instructions match the CLI they drive
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| skill-01 - Every remediation the skill documents is one the CLI still offers<br>[`skill-catalog-ids-match-cli`](#skill-catalog-ids-match-cli) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| skill-02 - The skill agrees with the CLI about which remediations the CLI will run itself<br>[`skill-auto-fix-set-matches-cli`](#skill-auto-fix-set-matches-cli) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| skill-03 - The skill agrees with the CLI about which machines each remediation applies to<br>[`skill-os-scope-matches-cli`](#skill-os-scope-matches-cli) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| skill-04 - A diagnosis carries everything the skill tells an agent to read<br>[`skill-diagnosis-matches-what-the-skill-documents`](#skill-diagnosis-matches-what-the-skill-documents) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| skill-05 - Inspecting the machine returns a verdict the skill documents<br>[`skill-examine-verdicts-are-documented`](#skill-examine-verdicts-are-documented) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| skill-06 - The upstream tracker the CLI hands back is one the skill documents<br>[`skill-escalation-target-matches-cli`](#skill-escalation-target-matches-cli) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| skill-01 - Every remediation the skill documents is one the CLI still offers<br>[`skill-catalog-ids-match-cli`](#skill-catalog-ids-match-cli) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| skill-02 - The skill agrees with the CLI about which remediations the CLI will run itself<br>[`skill-auto-fix-set-matches-cli`](#skill-auto-fix-set-matches-cli) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| skill-03 - The skill agrees with the CLI about which machines each remediation applies to<br>[`skill-os-scope-matches-cli`](#skill-os-scope-matches-cli) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| skill-04 - A diagnosis carries everything the skill tells an agent to read<br>[`skill-diagnosis-matches-what-the-skill-documents`](#skill-diagnosis-matches-what-the-skill-documents) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| skill-05 - Inspecting the machine returns a verdict the skill documents<br>[`skill-examine-verdicts-are-documented`](#skill-examine-verdicts-are-documented) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| skill-06 - The upstream tracker the CLI hands back is one the skill documents<br>[`skill-escalation-target-matches-cli`](#skill-escalation-target-matches-cli) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| skill-07 - The skill requires the same catalog contract that the CLI publishes<br>[`skill-required-contract-is-the-one-the-cli-publishes`](#skill-required-contract-is-the-one-the-cli-publishes) | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 #### TheRock "next" ROCm 10 install layout
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| therock-next-01 - An unpinned release install stays on the canonical multi-arch source<br>[`therock-next-01-unpinned-release-stays-canonical`](#therock-next-01-unpinned-release-stays-canonical) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| therock-next-02 - A pinned ROCm 10 wheel install resolves the next index with raw device extras<br>[`therock-next-02-wheel-pins-raw-device-extras`](#therock-next-02-wheel-pins-raw-device-extras) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| therock-next-03 - A pinned ROCm 10 wheel install refuses a group family label<br>[`therock-next-03-wheel-group-family-refused`](#therock-next-03-wheel-group-family-refused) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| therock-next-04 - A pinned ROCm 10 tarball install skips the tests sibling<br>[`therock-next-04-tarball-skips-tests-sibling`](#therock-next-04-tarball-skips-tests-sibling) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| therock-next-05 - A pinned ROCm 10 tarball install refuses a group family label<br>[`therock-next-05-tarball-group-family-refused`](#therock-next-05-tarball-group-family-refused) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| therock-next-06 - A ROCm 10 source override is ignored without explicit trust<br>[`therock-next-06-base-override-requires-opt-in`](#therock-next-06-base-override-requires-opt-in) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| therock-next-07 - Installing the SDK from the live ROCm 10 preview source auto-detects the exact arch<br>[`therock-next-07-live-install-auto-detects-arch`](#therock-next-07-live-install-auto-detects-arch) | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | n/a | ✅ |
-| therock-next-08 - Updating a ROCm 10 wheel runtime resolves past its grouped family<br>[`therock-next-08-update-apply-recovers-exact-arch-from-grouped-family`](#therock-next-08-update-apply-recovers-exact-arch-from-grouped-family) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| therock-next-09 - Installing vLLM against a live ROCm 10 preview runtime reports the discovery pins<br>[`therock-next-09-live-install-reports-vllm-rocm10x-discovery-pins`](#therock-next-09-live-install-reports-vllm-rocm10x-discovery-pins) | ✅ | ✅ | n/a | n/a | n/a | n/a | n/a | n/a |
-| therock-next-10 - A pinned ROCm 10 wheel install adds the toolchain when asked<br>[`therock-next-09-wheel-devel-adds-the-toolchain`](#therock-next-09-wheel-devel-adds-the-toolchain) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| therock-next-11 - A ROCm 10 wheel install pinned below the newest build installs only that build<br>[`therock-next-11-older-pin-keeps-one-rocm-build`](#therock-next-11-older-pin-keeps-one-rocm-build) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| therock-next-12 - A ROCm 10 wheel install refuses when the pinned build publishes no torchaudio<br>[`therock-next-12-missing-torchaudio-build-refused`](#therock-next-12-missing-torchaudio-build-refused) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| therock-next-13 - A ROCm 10 wheel install takes the hardware-verified torchaudio over a newer rebuild<br>[`therock-next-13-verified-torchaudio-over-newer-rebuild`](#therock-next-13-verified-torchaudio-over-newer-rebuild) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| therock-next-14 - A real ROCm 10 wheel install notes an unverified torchaudio in its install log<br>[`therock-next-14-real-install-notes-unverified-torchaudio`](#therock-next-14-real-install-notes-unverified-torchaudio) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| therock-next-01 - An unpinned release install reads the newest layout's source<br>[`therock-next-01-unpinned-release-reads-the-newest-layout`](#therock-next-01-unpinned-release-reads-the-newest-layout) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-02 - A pinned ROCm 10 wheel install resolves the next index with raw device extras<br>[`therock-next-02-wheel-pins-raw-device-extras`](#therock-next-02-wheel-pins-raw-device-extras) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-03 - A pinned ROCm 10 wheel install refuses a group family label<br>[`therock-next-03-wheel-group-family-refused`](#therock-next-03-wheel-group-family-refused) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-04 - A pinned ROCm 10 tarball install skips the tests sibling<br>[`therock-next-04-tarball-skips-tests-sibling`](#therock-next-04-tarball-skips-tests-sibling) | ✅ | ✅ | n/a | ✅ | ✅ |
+| therock-next-05 - A pinned ROCm 10 tarball install refuses a group family label<br>[`therock-next-05-tarball-group-family-refused`](#therock-next-05-tarball-group-family-refused) | ✅ | ✅ | n/a | ✅ | ✅ |
+| therock-next-06 - A ROCm 10 source override is ignored without explicit trust<br>[`therock-next-06-base-override-requires-opt-in`](#therock-next-06-base-override-requires-opt-in) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-07 - Installing the SDK from the live ROCm 10 preview source auto-detects the exact arch<br>[`therock-next-07-live-install-auto-detects-arch`](#therock-next-07-live-install-auto-detects-arch) | ✅ | ✅ | ✅ | n/a | n/a |
+| therock-next-08 - Updating a ROCm 10 wheel runtime resolves past its grouped family<br>[`therock-next-08-update-apply-recovers-exact-arch-from-grouped-family`](#therock-next-08-update-apply-recovers-exact-arch-from-grouped-family) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-09 - Installing vLLM against a live ROCm 10 preview runtime reports the discovery pins<br>[`therock-next-09-live-install-reports-vllm-rocm10x-discovery-pins`](#therock-next-09-live-install-reports-vllm-rocm10x-discovery-pins) | ✅ | n/a | n/a | n/a | n/a |
+| therock-next-10 - A pinned ROCm 10 wheel install adds the toolchain when asked<br>[`therock-next-09-wheel-devel-adds-the-toolchain`](#therock-next-09-wheel-devel-adds-the-toolchain) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-11 - A ROCm 10 wheel install pinned below the newest build installs only that build<br>[`therock-next-11-older-pin-keeps-one-rocm-build`](#therock-next-11-older-pin-keeps-one-rocm-build) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-12 - A ROCm 10 wheel install refuses when the pinned build publishes no torchaudio<br>[`therock-next-12-missing-torchaudio-build-refused`](#therock-next-12-missing-torchaudio-build-refused) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-13 - A ROCm 10 wheel install takes the hardware-verified torchaudio over a newer rebuild<br>[`therock-next-13-verified-torchaudio-over-newer-rebuild`](#therock-next-13-verified-torchaudio-over-newer-rebuild) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-14 - A real ROCm 10 wheel install notes an unverified torchaudio in its install log<br>[`therock-next-14-real-install-notes-unverified-torchaudio`](#therock-next-14-real-install-notes-unverified-torchaudio) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-15 - The dry-run command line keeps an install folder named with a quote as one argument<br>[`therock-next-15-dry-run-command-keeps-a-quoted-folder-whole`](#therock-next-15-dry-run-command-keeps-a-quoted-folder-whole) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-16 - A release install pinned to an earlier ROCm 7 release reads the canonical stream<br>[`therock-next-16-earlier-release-pin-reads-the-canonical-stream`](#therock-next-16-earlier-release-pin-reads-the-canonical-stream) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-17 - An unpinned release install refuses a group family, and the earlier-release pin it names installs<br>[`therock-next-17-unpinned-group-family-refused-and-the-named-pin-works`](#therock-next-17-unpinned-group-family-refused-and-the-named-pin-works) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-18 - An unpinned release tarball install reads the newest layout's catalog<br>[`therock-next-18-unpinned-tarball-reads-the-newest-catalog`](#therock-next-18-unpinned-tarball-reads-the-newest-catalog) | ✅ | ✅ | n/a | ✅ | ✅ |
+| therock-next-19 - A release tarball install pinned to an earlier ROCm 7 release points to a wheel install<br>[`therock-next-19-earlier-release-tarball-pin-points-to-wheel`](#therock-next-19-earlier-release-tarball-pin-points-to-wheel) | ✅ | ✅ | n/a | ✅ | ✅ |
+| therock-next-20 - An unpinned nightly install reads the newest layout's index at its newest installable build<br>[`therock-next-20-unpinned-nightly-reads-the-newest-layout-and-skips-an-unbuilt-build`](#therock-next-20-unpinned-nightly-reads-the-newest-layout-and-skips-an-unbuilt-build) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-21 - A nightly install pinned to the earlier stream's last build date reads the canonical stream<br>[`therock-next-21-earlier-nightly-pin-reads-the-canonical-stream`](#therock-next-21-earlier-nightly-pin-reads-the-canonical-stream) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-22 - A nightly install pinned to a build date from the newest layout reads that layout<br>[`therock-next-22-newer-nightly-pin-reads-the-newest-layout`](#therock-next-22-newer-nightly-pin-reads-the-newest-layout) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| therock-next-23 - A nightly tarball install pinned to the earlier stream's last build date points to a wheel install<br>[`therock-next-23-earlier-nightly-tarball-pin-points-to-wheel`](#therock-next-23-earlier-nightly-tarball-pin-points-to-wheel) | ✅ | ✅ | n/a | ✅ | ✅ |
 
 #### Uninstall
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| uninstall-01 - A linked cache folder written with a trailing slash is unlinked, not emptied<br>[`uninstall-trailing-slash-link-unlinks-only`](#uninstall-trailing-slash-link-unlinks-only) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| uninstall-02 - A cache folder that is a broken link is listed and really removed<br>[`uninstall-dangling-link-is-removed`](#uninstall-dangling-link-is-removed) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
-| uninstall-03 - A cache folder that cannot be checked stops the uninstall before anything is removed<br>[`uninstall-unreadable-root-stops-before-removing`](#uninstall-unreadable-root-stops-before-removing) | ✅ | ✅ | ✅ | ✅ | n/a | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| uninstall-01 - A linked cache folder written with a trailing slash is unlinked, not emptied<br>[`uninstall-trailing-slash-link-unlinks-only`](#uninstall-trailing-slash-link-unlinks-only) | ✅ | ✅ | n/a | ✅ | ✅ |
+| uninstall-02 - A cache folder that is a broken link is listed and really removed<br>[`uninstall-dangling-link-is-removed`](#uninstall-dangling-link-is-removed) | ✅ | ✅ | n/a | ✅ | ✅ |
+| uninstall-03 - A cache folder that cannot be checked stops the uninstall before anything is removed<br>[`uninstall-unreadable-root-stops-before-removing`](#uninstall-unreadable-root-stops-before-removing) | ✅ | ✅ | n/a | ✅ | ✅ |
+| uninstall-04 - Uninstalling without confirming outside a terminal is refused and removes nothing<br>[`uninstall-refused-without-yes-outside-terminal`](#uninstall-refused-without-yes-outside-terminal) | ✅ | ✅ | n/a | ✅ | ✅ |
+| uninstall-05 - With only the config and data folders set, the cache folder is the data folder's own<br>[`uninstall-moved-data-folder-keeps-its-own-cache`](#uninstall-moved-data-folder-keeps-its-own-cache) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| uninstall-06 - A dry run on a machine ROCm CLI never touched reports nothing to remove and creates nothing<br>[`uninstall-dry-run-on-an-untouched-machine-creates-nothing`](#uninstall-dry-run-on-an-untouched-machine-creates-nothing) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| uninstall-07 - At a terminal, a dry run removes nothing and running it again without --dry-run removes what it listed<br>[`uninstall-dry-run-at-a-terminal-says-to-run-it-again-to-remove`](#uninstall-dry-run-at-a-terminal-says-to-run-it-again-to-remove) | ✅ | ✅ | n/a | ✅ | ✅ |
+| uninstall-08 - Outside a terminal, a dry run lists what it would remove and offers no step to remove it<br>[`uninstall-dry-run-outside-a-terminal-offers-no-next-step`](#uninstall-dry-run-outside-a-terminal-offers-no-next-step) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| uninstall-09 - At a terminal, a dry run with nothing to remove offers no step to remove it<br>[`uninstall-dry-run-with-nothing-to-remove-offers-no-next-step`](#uninstall-dry-run-with-nothing-to-remove-offers-no-next-step) | ✅ | ✅ | n/a | ✅ | ✅ |
+| uninstall-10 - A mistyped --force is refused without pointing at the flag that removes development binaries<br>[`uninstall-mistyped-force-is-not-answered-with-a-destructive-flag`](#uninstall-mistyped-force-is-not-answered-with-a-destructive-flag) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| uninstall-11 - The uninstall help shows a dry run before the real run<br>[`uninstall-help-shows-a-dry-run-before-the-real-run`](#uninstall-help-shows-a-dry-run-before-the-real-run) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| uninstall-12 - The assistant's uninstall preview lists what it would remove, says removal needs approval, and removes nothing<br>[`uninstall-assistant-preview-says-removal-needs-approval`](#uninstall-assistant-preview-says-removal-needs-approval) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| uninstall-13 - An answer that is neither yes nor no is declined, and the user is told so<br>[`uninstall-unrecognized-answer-is-declined-and-said-so`](#uninstall-unrecognized-answer-is-declined-and-said-so) | ✅ | ✅ | n/a | ✅ | ✅ |
+| uninstall-14 - Ending the input at the confirmation prompt cancels on a fresh line<br>[`uninstall-end-of-input-cancels-on-a-fresh-line`](#uninstall-end-of-input-cancels-on-a-fresh-line) | ✅ | ✅ | n/a | ✅ | ✅ |
+| uninstall-15 - Answering no is declined without any complaint<br>[`uninstall-plain-no-is-declined-without-complaint`](#uninstall-plain-no-is-declined-without-complaint) | ✅ | ✅ | n/a | ✅ | ✅ |
 
 #### Update report
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| update-01 - The update report distinguishes configured from not-configured feeds<br>[`update-report-distinguishes-feed-status`](#update-report-distinguishes-feed-status) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| update-02 - The machine-readable update check reports an empty runtimes array<br>[`update-json-reports-empty-runtimes`](#update-json-reports-empty-runtimes) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| update-03 - The machine-readable update check accepts a --timeout-secs flag<br>[`update-json-accepts-timeout-flag`](#update-json-accepts-timeout-flag) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| update-04 - Previewing an update with --dry-run does not require --apply<br>[`update-dry-run-reaches-preview-path-without-apply`](#update-dry-run-reaches-preview-path-without-apply) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| update-05 - --runtime or --activate without --apply or --dry-run is refused<br>[`update-runtime-or-activate-without-apply-or-dry-run-is-refused`](#update-runtime-or-activate-without-apply-or-dry-run-is-refused) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| update-06 - --dry-run and --json cannot be combined<br>[`update-dry-run-conflicts-with-json`](#update-dry-run-conflicts-with-json) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| update-07 - The update report compares catalog versions numerically, not as text<br>[`update-report-compares-versions-numerically-not-as-text`](#update-report-compares-versions-numerically-not-as-text) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| update-08 - The update report offers nothing when the catalog has no newer version<br>[`update-report-offers-nothing-when-the-catalog-is-not-newer`](#update-report-offers-nothing-when-the-catalog-is-not-newer) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| update-01 - The update report distinguishes configured from not-configured feeds<br>[`update-report-distinguishes-feed-status`](#update-report-distinguishes-feed-status) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| update-02 - The machine-readable update check reports an empty runtimes array<br>[`update-json-reports-empty-runtimes`](#update-json-reports-empty-runtimes) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| update-03 - The machine-readable update check accepts a --timeout-secs flag<br>[`update-json-accepts-timeout-flag`](#update-json-accepts-timeout-flag) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| update-04 - Previewing an update with --dry-run does not require --apply<br>[`update-dry-run-reaches-preview-path-without-apply`](#update-dry-run-reaches-preview-path-without-apply) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| update-05 - --runtime or --activate without --apply or --dry-run is refused<br>[`update-runtime-or-activate-without-apply-or-dry-run-is-refused`](#update-runtime-or-activate-without-apply-or-dry-run-is-refused) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| update-06 - --dry-run and --json cannot be combined<br>[`update-dry-run-conflicts-with-json`](#update-dry-run-conflicts-with-json) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| update-07 - The update report compares catalog versions numerically, not as text<br>[`update-report-compares-versions-numerically-not-as-text`](#update-report-compares-versions-numerically-not-as-text) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| update-08 - The update report offers nothing when the catalog has no newer version<br>[`update-report-offers-nothing-when-the-catalog-is-not-newer`](#update-report-offers-nothing-when-the-catalog-is-not-newer) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| update-09 - Checking for updates on a host with no usable Python prepares no Python<br>[`update-check-prepares-no-python`](#update-check-prepares-no-python) | ✅ | ✅ | n/a | ✅ | ✅ |
+| update-10 - Previewing an update on a host with no usable Python prepares no Python<br>[`update-dry-run-prepares-no-python`](#update-dry-run-prepares-no-python) | ✅ | ✅ | n/a | ✅ | ✅ |
+| update-11 - Previewing an update of an earlier-stream runtime recorded with a family label keeps it on that stream<br>[`update-apply-keeps-a-grouped-family-runtime-on-its-recorded-stream`](#update-apply-keeps-a-grouped-family-runtime-on-its-recorded-stream) | ✅ | ✅ | n/a | ✅ | ✅ |
 
 #### Working with GPU machines over a private network
 
-| Scenario | MI350P Linux (release)<br><sub>vllm</sub> | MI300X Linux (release)<br><sub>vllm</sub> | R9700 Linux (release)<br><sub>lemonade</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> | W7900 Linux (release)<br><sub>lemonade</sub> |
-|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| remote-01 - The user sees which machines could host a model<br>[`remote-targets-lists-machines`](#remote-targets-lists-machines) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| remote-02 - The list can be narrowed to machines marked as GPU nodes<br>[`remote-targets-tag-filter`](#remote-targets-tag-filter) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| remote-03 - A machine that is offline is still listed, marked offline<br>[`remote-targets-offline-shown`](#remote-targets-offline-shown) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| remote-04 - Discovery explains itself when the private network is not connected<br>[`remote-targets-not-connected`](#remote-targets-not-connected) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| remote-05 - Serving refuses a machine that is not on the private network<br>[`remote-serve-unknown-machine`](#remote-serve-unknown-machine) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| remote-06 - Serving refuses an offline machine instead of waiting for it<br>[`remote-serve-offline-machine`](#remote-serve-offline-machine) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| remote-07 - The user is told when they have no remote sessions<br>[`remote-status-no-sessions`](#remote-status-no-sessions) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| remote-08 - Stopping a session that does not exist is refused<br>[`remote-stop-unknown-session`](#remote-stop-unknown-session) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| remote-09 - Checking a machine's health never installs anything on it<br>[`remote-doctor-refuses-to-install`](#remote-doctor-refuses-to-install) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| remote-10 - Serving a model on another machine gives back a usable endpoint<br>[`remote-serve-publishes-endpoint`](#remote-serve-publishes-endpoint) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| remote-11 - Status reports the model and the endpoint separately<br>[`remote-status-reports-both-halves`](#remote-status-reports-both-halves) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| remote-12 - An endpoint withdrawn behind the user's back is repairable<br>[`remote-attach-restores-endpoint`](#remote-attach-restores-endpoint) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| remote-13 - Stopping a session leaves nothing running and nothing exposed<br>[`remote-stop-clears-both`](#remote-stop-clears-both) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| remote-14 - Checking a remote machine reports that machine's health<br>[`remote-doctor-reports-remote-health`](#remote-doctor-reports-remote-health) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| remote-15 - Serving again on an already-serving machine is refused with a working stop command<br>[`remote-serve-refuses-reusing-already-serving-session`](#remote-serve-refuses-reusing-already-serving-session) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| remote-01 - The user sees which machines could host a model<br>[`remote-targets-lists-machines`](#remote-targets-lists-machines) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| remote-02 - The list can be narrowed to machines marked as GPU nodes<br>[`remote-targets-tag-filter`](#remote-targets-tag-filter) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| remote-03 - A machine that is offline is still listed, marked offline<br>[`remote-targets-offline-shown`](#remote-targets-offline-shown) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| remote-04 - Discovery explains itself when the private network is not connected<br>[`remote-targets-not-connected`](#remote-targets-not-connected) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| remote-05 - Serving refuses a machine that is not on the private network<br>[`remote-serve-unknown-machine`](#remote-serve-unknown-machine) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| remote-06 - Serving refuses an offline machine instead of waiting for it<br>[`remote-serve-offline-machine`](#remote-serve-offline-machine) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| remote-07 - The user is told when they have no remote sessions<br>[`remote-status-no-sessions`](#remote-status-no-sessions) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| remote-08 - Stopping a session that does not exist is refused<br>[`remote-stop-unknown-session`](#remote-stop-unknown-session) | ✅ | ✅ | ✅ | ✅ | ✅ |
+| remote-09 - Checking a machine's health never installs anything on it<br>[`remote-doctor-refuses-to-install`](#remote-doctor-refuses-to-install) | n/a | n/a | n/a | n/a | n/a |
+| remote-10 - Serving a model on another machine gives back a usable endpoint<br>[`remote-serve-publishes-endpoint`](#remote-serve-publishes-endpoint) | n/a | n/a | n/a | n/a | n/a |
+| remote-11 - Status reports the model and the endpoint separately<br>[`remote-status-reports-both-halves`](#remote-status-reports-both-halves) | n/a | n/a | n/a | n/a | n/a |
+| remote-12 - An endpoint withdrawn behind the user's back is repairable<br>[`remote-attach-restores-endpoint`](#remote-attach-restores-endpoint) | n/a | n/a | n/a | n/a | n/a |
+| remote-13 - Stopping a session leaves nothing running and nothing exposed<br>[`remote-stop-clears-both`](#remote-stop-clears-both) | n/a | n/a | n/a | n/a | n/a |
+| remote-14 - Checking a remote machine reports that machine's health<br>[`remote-doctor-reports-remote-health`](#remote-doctor-reports-remote-health) | n/a | n/a | n/a | n/a | n/a |
+| remote-15 - Serving again on an already-serving machine is refused with a working stop command<br>[`remote-serve-refuses-reusing-already-serving-session`](#remote-serve-refuses-reusing-already-serving-session) | n/a | n/a | n/a | n/a | n/a |
+
+#### vLLM's tensorizer dependency must import before an install is reported usable
+
+| Scenario | MI300X Linux (release)<br><sub>vllm</sub> | Strix Halo Ubuntu (release)<br><sub>lemonade</sub> | Strix Halo Windows (release)<br><sub>lemonade</sub> | Strix Halo WSL2 (nightly)<br><sub>lemonade</sub> | Strix Halo WSL2 (release)<br><sub>lemonade</sub> |
+|---|:--:|:--:|:--:|:--:|:--:|
+| vllm-tensorizer-01 - An unimportable tensorizer pin is upgraded and reported as a deliberate divergence<br>[`vllm-tensorizer-upgraded-when-pin-cannot-import`](#vllm-tensorizer-upgraded-when-pin-cannot-import) | ✅ | ✅ | n/a | ✅ | ✅ |
+| vllm-tensorizer-02 - Installing again keeps the upgraded tensorizer and does not reinstall vLLM<br>[`vllm-tensorizer-second-install-leaves-upgrade-alone`](#vllm-tensorizer-second-install-leaves-upgrade-alone) | ✅ | ✅ | n/a | ✅ | ✅ |
+| vllm-tensorizer-03 - An upgrade that does not help only warns on a runtime this run did not install into<br>[`vllm-tensorizer-warns-when-upgrade-does-not-help`](#vllm-tensorizer-warns-when-upgrade-does-not-help) | ✅ | ✅ | n/a | ✅ | ✅ |
+| vllm-tensorizer-04 - A coloured traceback does not hide a broken tensorizer<br>[`vllm-tensorizer-coloured-traceback-still-upgraded`](#vllm-tensorizer-coloured-traceback-still-upgraded) | ✅ | ✅ | n/a | ✅ | ✅ |
+| vllm-tensorizer-05 - A tensorizer that cannot be upgraded only warns on an existing runtime<br>[`vllm-tensorizer-failed-upgrade-warns-on-existing-runtime`](#vllm-tensorizer-failed-upgrade-warns-on-existing-runtime) | ✅ | ✅ | n/a | ✅ | ✅ |
+| vllm-tensorizer-06 - A tensorizer that cannot be upgraded fails an install that reinstalls vLLM<br>[`vllm-tensorizer-failed-upgrade-refuses-reinstall`](#vllm-tensorizer-failed-upgrade-refuses-reinstall) | ✅ | ✅ | n/a | ✅ | ✅ |
+| vllm-tensorizer-07 - The probe runs with the PYTHONPATH the server launches with<br>[`vllm-tensorizer-probe-keeps-the-server-pythonpath`](#vllm-tensorizer-probe-keeps-the-server-pythonpath) | ✅ | ✅ | n/a | ✅ | ✅ |
+| vllm-tensorizer-08 - A missing library below tensorizer does not trigger an upgrade<br>[`vllm-tensorizer-library-failure-is-left-alone`](#vllm-tensorizer-library-failure-is-left-alone) | ✅ | ✅ | n/a | ✅ | ✅ |
+| vllm-tensorizer-09 - A missing-library error raised by tensorizer's own code does not trigger an upgrade<br>[`vllm-tensorizer-library-error-in-tensorizer-is-left-alone`](#vllm-tensorizer-library-error-in-tensorizer-is-left-alone) | ✅ | ✅ | n/a | ✅ | ✅ |
+| vllm-tensorizer-10 - A non-library exception raised below tensorizer does not trigger an upgrade<br>[`vllm-tensorizer-non-library-error-below-tensorizer-is-left-alone`](#vllm-tensorizer-non-library-error-below-tensorizer-is-left-alone) | ✅ | ✅ | n/a | ✅ | ✅ |
+| vllm-tensorizer-11 - A reinstall whose tensorizer still cannot be imported says vLLM was installed<br>[`vllm-tensorizer-still-broken-after-reinstall-is-refused`](#vllm-tensorizer-still-broken-after-reinstall-is-refused) | ✅ | ✅ | n/a | ✅ | ✅ |
+| vllm-tensorizer-12 - Repairing a genuine violation beside the upgraded tensorizer keeps the upgrade<br>[`vllm-tensorizer-repair-clears-violation-and-keeps-upgrade`](#vllm-tensorizer-repair-clears-violation-and-keeps-upgrade) | ✅ | ✅ | n/a | ✅ | ✅ |
+| vllm-tensorizer-13 - The advised reinstall clears a violation beside the upgraded tensorizer and keeps the upgrade<br>[`vllm-tensorizer-advised-reinstall-clears-violation`](#vllm-tensorizer-advised-reinstall-clears-violation) | ✅ | ✅ | n/a | ✅ | ✅ |
+| vllm-tensorizer-14 - A tensorizer that cannot be upgraded fails the first install of vLLM<br>[`vllm-tensorizer-failed-upgrade-refuses-first-install`](#vllm-tensorizer-failed-upgrade-refuses-first-install) | ✅ | ✅ | n/a | ✅ | ✅ |
 
 
-### Needs attention
+### Needs attention: scenarios
 
-- **unexpected failure** on `MI350P Linux (release)`: `dash-doctor-report-is-reviewed-before-sending` [engine: vllm]
-- **unexpected failure** on `MI350P Linux (release)`: `runtime-torch-alignment-opt-out` [engine: vllm]
-- **unexpected failure** on `MI300X Linux (release)`: `dash-doctor-report-is-reviewed-before-sending` [engine: vllm]
-- **unexpected failure** on `MI300X Linux (release)`: `runtime-torch-alignment-opt-out` [engine: vllm]
-- **unexpected failure** on `R9700 Linux (release)`: `dash-doctor-report-is-reviewed-before-sending` [engine: lemonade]
-- **unexpected failure** on `Strix Halo Ubuntu (release)`: `dash-doctor-report-is-reviewed-before-sending` [engine: lemonade]
-- **unexpected failure** on `Strix Halo Windows (release)`: `bench-load-real-serve` [engine: lemonade]
-- **unexpected failure** on `Strix Halo Windows (release)`: `chat-end-to-end-local-model` [engine: lemonade]
-- **unexpected failure** on `Strix Halo Windows (release)`: `chat-tool-definitions-accepted` [engine: lemonade]
-- **unexpected failure** on `Strix Halo Windows (release)`: `runtime-lemonade-backend-alignment-reported` [engine: lemonade]
-- **unexpected failure** on `Strix Halo Windows (release)`: `serve-hf-checkpoint-inference` [engine: lemonade]
-- **unexpected failure** on `Strix Halo Windows (release)`: `serve-large-model-inference` [engine: lemonade]
-- **unexpected failure** on `Strix Halo Windows (release)`: `serve-lemonade-inference` [engine: lemonade]
-- **unexpected failure** on `W7900 Linux (release)`: `dash-doctor-report-is-reviewed-before-sending` [engine: lemonade]
+- **unexpected failure** on `MI300X Linux (release)`: `comfyui-install-preserves-the-rocm-runtime` [engine: vllm]
+- **unexpected failure** on `MI300X Linux (release)`: `serve-hf-checkpoint-inference` [engine: lemonade]
+- **unexpected failure** on `MI300X Linux (release)`: `serve-lemonade-complex-registered-inference` [engine: lemonade]
+- **unexpected failure** on `MI300X Linux (release)`: `serve-lemonade-simple-registered-direct-route` [engine: lemonade]
+- **unexpected failure** on `MI300X Linux (release)`: `serve-restart-refused-when-port-claimed` [engine: vllm]
+- **unexpected failure** on `Strix Halo Ubuntu (release)`: `serve-aim-lifecycle-parity` [engine: aim]
+- **unexpected failure** on `Strix Halo Ubuntu (release)`: `serve-lemonade-complex-registered-inference` [engine: lemonade]
+- **unexpected failure** on `Strix Halo Ubuntu (release)`: `serve-lemonade-simple-registered-direct-route` [engine: lemonade]
+- **XPASS** on `Strix Halo Windows (release)`: `runtime-lemonade-backend-alignment-reported` (ROCMAI-899) [engine: lemonade] — Observed with Lemonade 11.5.1, which fetched TheRock only from repo.amd.com/rocm/tarball/, where 7.14.x is not published (HTTP 403), so its backend could not be aligned to a 7.14.x SDK and the install reverted to the pinned 7.13 backend. Not yet re-checked with the 2026.44.1 pin, which fetches TheRock elsewhere; delete this row if the Windows nightly lane reports it as a stale XPASS.
 
 ### Command coverage
 
-**CLI surface coverage: 39/49 commands (79%)** exercised by at least one platform.
+**CLI surface coverage: 42/49 commands (85%)** exercised by at least one platform.
 
 _Which `rocm` commands are exercised, with which engine, per platform. ✅ ran and worked here · ❌ ran but did not work here · `n/a` not run on this platform — this row is a specific model/engine invocation and this platform serves a different one, or the command is not applicable to its GPU/OS/engine._
 
-| Command | Engine | MI300X Linux (release) | MI350P Linux (release) | R9700 Linux (release) | Strix Halo Ubuntu (release) | Strix Halo WSL2 (nightly) | Strix Halo WSL2 (release) | Strix Halo Windows (release) | W7900 Linux (release) |
-|---|---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| `rocm ` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm --version` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm --yes install the latest TheRock nightly for this GPU into /home/ubuntu/actions-runner/tmp/rocm-e2e-mbczfF/freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into /home/ubuntu/actions-runner/tmp/rocm-e2e-yTNtuf/freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-0zQGhs/freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-6BOrlU/freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-OauvvE/freeform-therock` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-QY7lok/freeform-therock` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-WKDaq0/freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-ZjIwOU/freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-mV9GpQ/freeform-therock` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-naK533/freeform-therock` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-zpz4MV/freeform-therock` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-12xlCw\freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm --yes install the latest TheRock nightly for this GPU into C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-nVvftC\freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm -V` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm automations` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm automations disable therock-update` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm automations enable e2e-no-such-watcher --mode observe` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm automations enable therock-update --mode observe` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm automations enable therock-update --mode propose` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:11435/v1 --model Qwen/Qwen3.5-0.8B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:11435/v1 --model Qwen3-0.6B-GGUF --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:32787/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-qDMNZp/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:32819/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-CYxSDk/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:32867/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:32899/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:33015/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:33145/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:34173/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-66S5tx/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:34209/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /home/ubuntu/actions-runner/tmp/rocm-e2e-KVViwi/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:35129/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:35171/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-2609J6/bench-results.csv` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:35259/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:35349/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-dnCl8R/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:35561/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:36351/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:36401 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:36409/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:37293/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-cGgyCg/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:37333/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:37481/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /home/ubuntu/actions-runner/tmp/rocm-e2e-6SfAuB/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:37525/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:37703 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:38113/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-8hEwK1/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:38457 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:38511/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-lhG5te/bench-results.csv` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:38715/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-e7b5XE/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:38721/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:39019/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:39375/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-32krFy/bench-results.csv` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:39385/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-oSaAPx/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:39489/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-k4no1V/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:39507/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-GCOyIX/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:39559 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:39825/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:39893/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-23uqJn/bench-results.csv` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:40087/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /home/ubuntu/actions-runner/tmp/rocm-e2e-QQDdU7/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:41125 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:41777 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:41933 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:42021/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-cyCuPa/bench-results.csv` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:42543 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:42865/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-hePbRT/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:43281/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:43633/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:43959/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:44131/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:44765/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /home/ubuntu/actions-runner/tmp/rocm-e2e-gAJ6fP/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:45063/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:45275/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-FyCvpM/bench-results.csv` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:45495 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:46205 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:46213 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:46343/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-YtbS9c/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:46455/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:46509/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:46695/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm bench load --endpoint http://127.0.0.1:58523/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:58526 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:58529/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:58532/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-DcnOnP\bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:58535/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-WmlKSa\bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:61117/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:61120 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:61123/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:61126/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-e2HZRx\bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bench load --endpoint http://127.0.0.1:61129/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-MugPjG\bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm bootstrap setup` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm chat` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm chat --chat-mock` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm chat --provider local --model TestModel/E2E-1B` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm chat --provider local --model TestModel/E2E-1B --prompt Hello` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm comfyui install` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm comfyui install --runtime-id e2e-comfyui-runtime` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm comfyui install --runtime-id e2e-comfyui-runtime --reinstall` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm comfyui install --runtime-id e2e-comfyui-runtime --reinstall --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm comfyui start --no-open-browser --port 1` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm comfyui status` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm comfyui stop` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm config clear-default-engine` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm config clear-default-runtime` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm config disable-provider openai` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm config enable-provider local` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm config enable-provider openai` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm config set-default-engine vllm` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm config set-default-runtime therock-release:gfx942` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm config set-engine vllm` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm config set-engine vllm --runtime-id therock-release:gfx942` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm config set-permissions ask` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm config set-provider-key openai` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm config set-telemetry off` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm dash` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm dash --demo` | n/a | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | `n/a` | ❌ |
-| `rocm dash --replay /home/ubuntu/actions-runner/tmp/rocm-cli-e2e-no-such-recording-eai-8366-1099404.ndjson` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm dash --replay /home/ubuntu/actions-runner/tmp/rocm-cli-e2e-no-such-recording-eai-8366-1113397.ndjson` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-1826.ndjson` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-2714.ndjson` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-27317.ndjson` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-27397.ndjson` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-3102.ndjson` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-3513745.ndjson` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-3570499.ndjson` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-3585910.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-3624496.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm diagnose --distro rocm-cli-e2e-no-such-distro` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm diagnose --json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm diagnose --model e2e-fixtures/not-a-curated-model --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm diagnose --model e2e-fixtures/ram-degraded --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm diagnose --model glm5` | n/a | ✅ | ✅ | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm diagnose --model glm5 --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm diagnose --model qwen-smoke --distro` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm diagnose --model qwen-smoke --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm diagnose --report` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm diagnose --report --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm diagnose --report --send` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm diagnose --send` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm diagnose --symptom Downloading shards:  10%Evllm serve starting upEDownloading shards:  90%Ellama.cpp: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 7.21 GiB.E --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm diagnose --symptom HSA_STATUS_ERROR_INVALID_ISA` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm diagnose --symptom HSA_STATUS_ERROR_INVALID_ISA --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm diagnose --symptom the office printer keeps jamming on page three --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm diagnose --symptom vllm engine fails to start: OSError: libtorch_cuda.so: cannot open shared object file --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm diagnose --symptom vllm: torch.OutOfMemoryError: HIP out of memory. Tried to allocate 7.21 GiB. --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm diagnose --symptom xyzzy totally unrelated gibberish --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm diagnose --top 20` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm engines install lemonade --reinstall` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` | `n/a` | ❌ | ✅ |
-| `rocm engines install vllm --reinstall --yes` | n/a | ✅ | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm engines install vllm --runtime-id therock-release-gfx94X-dcgpu-e2e-guard --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm engines list` | n/a | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm engines shell vllm --env-id e2e-shell --shell /bin/bash` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm examine` | n/a | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| `rocm examine --framework skip --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm examine --json` | n/a | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| `rocm fix` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm fix #1` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm fix --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm fix fix-1-arch --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm fix fix-1-arch --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm fix fix-13-hip-sdk-missing` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm fix fix-16-vllm-oom` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm fix fix-17-torch-dlpack` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm fix fix-17-torch-dlpack --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm fix fix-18-comgr-conflict` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm fix fix-4-render-group --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm fix fix-4-render-group --yes` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm fix fix-5-amdgpu-load` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm fix fix-6-path --yes` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm fix fix-9-igpu-dgpu` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` | `n/a` | ✅ | ✅ |
-| `rocm fix fix-9-igpu-dgpu --device-index 1` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm fix fix-does-not-exist` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm fix fix-wsl-6-host-driver-too-old` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | ✅ | `n/a` | `n/a` |
-| `rocm fix info-20-gpu-no-rocm-support --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm help` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm install driver` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | ✅ | ✅ | `n/a` |
-| `rocm install driver --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm install driver --yes` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm install sdk` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` | `n/a` | ✅ | ✅ |
-| `rocm install sdk --channel nightly --family gfx120X-all --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm install sdk --channel release --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm install sdk --channel release --format tarball --family gfx1200 --version 10.0.0 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm install sdk --channel release --format tarball --family gfx120X-all --version 10.0.0 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm install sdk --channel release --format tarball --family gfx120X-all --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm install sdk --channel release --format wheel --family gfx1200 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm install sdk --channel release --format wheel --family gfx1200 --version 10.0.0` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm install sdk --channel release --format wheel --family gfx1200 --version 10.0.0 --devel --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm install sdk --channel release --format wheel --family gfx1200 --version 10.0.0 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm install sdk --channel release --format wheel --family gfx1200 --version 10.1.0 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm install sdk --channel release --format wheel --family gfx120X-all --version 10.0.0 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm install sdk --channel release --format wheel --version 10.1.0` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` | `n/a` | ✅ | ✅ |
-| `rocm install sdk --family gfx110X-all --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm install sdk --family gfx90c --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm install sdk --format tarball --family gfx110X-all` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm install sdk --format tarball --family gfx120X-all` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm install sdk --help` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm install sdk --yes` | n/a | ❌ | ❌ | ✅ | ✅ | `n/a` | `n/a` | ✅ | ✅ |
-| `rocm logs --search E2ENEEDLE` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm logs --search e2e-no-such-term` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm logs --service some-service --search E2ENEEDLE` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm model` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm remote serve gpu-box some-model` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm remote serve not-a-machine some-model` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm remote status` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm remote stop no-such-session` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm remote targets` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm remote targets --tag gpu` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm runtimes activate RELEASE-TARBALL-GFX942` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm runtimes activate Release-Tarball-Gfx942` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm runtimes activate release-tarball-gfx1100` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm runtimes activate release-tarball-gfx1100 --restart-services --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm runtimes activate release-tarball-gfx942` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm runtimes activate release-tarball-gfx942 --restart-services` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm runtimes activate release-tarball-gfx942 --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm runtimes activate release-wheel-multi-arch-7-14-1-0b5cf9d493993efb` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ❌ |
-| `rocm runtimes activate release-wheel-multi-arch-7-14-1-7219e4967df5fe32` | n/a | ❌ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes activate release-wheel-multi-arch-7-14-1-7219e4967df5fe32 --restart-services --yes` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes activate release-wheel-multi-arch-7-14-1-b6d97739ec8402ce` | n/a | `n/a` | `n/a` | ❌ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes activate release-wheel-multi-arch-7-14-1-c5b320fc0dfcf233` | n/a | `n/a` | ❌ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes activate release-wheel-multi-arch-7-14-1-c5b320fc0dfcf233 --restart-services --yes` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes activate release-wheel-multi-arch-7-14-1-f1ec7c6b4e815e9f` | n/a | `n/a` | `n/a` | `n/a` | ❌ | `n/a` | `n/a` | ❌ | `n/a` |
-| `rocm runtimes adopt --python /usr/bin/python3 --root /opt/rocm` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm runtimes import /home/ubuntu/actions-runner/tmp/rocm-e2e-HFyGCq/import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /home/ubuntu/actions-runner/tmp/rocm-e2e-HFyGCq/import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /home/ubuntu/actions-runner/tmp/rocm-e2e-sAMG4q/import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /home/ubuntu/actions-runner/tmp/rocm-e2e-sAMG4q/import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-BqnAsz/import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm runtimes import /tmp/rocm-e2e-BqnAsz/import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm runtimes import /tmp/rocm-e2e-EOTC1l/import-manifest.json` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-EOTC1l/import-manifest.json --replace` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-Gft3pZ/import-manifest.json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-Gft3pZ/import-manifest.json --replace` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-TdfP9X/import-manifest.json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-TdfP9X/import-manifest.json --replace` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-b7Stnd/import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm runtimes import /tmp/rocm-e2e-b7Stnd/import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm runtimes import /tmp/rocm-e2e-dPfQbS/import-manifest.json` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-dPfQbS/import-manifest.json --replace` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-kMgmrP/import-manifest.json` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-kMgmrP/import-manifest.json --replace` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-r3O5mm/import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-r3O5mm/import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-uaoSRP/import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import /tmp/rocm-e2e-uaoSRP/import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
-| `rocm runtimes import C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-fxgYRP\import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm runtimes import C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-fxgYRP\import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm runtimes import C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-g3N0yG\import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm runtimes import C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-g3N0yG\import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
-| `rocm runtimes list` | n/a | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
-| `rocm runtimes rollback` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm runtimes rollback --help` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm runtimes rollback --restart-services` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm runtimes rollback --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm runtimes uninstall release-tarball-gfx942` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm runtimes uninstall release-tarball-gfx942 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm runtimes uninstall release-tarball-gfx942 --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm serve Qwen/Qwen2.5-0.5B-Instruct --engine vllm --gpu 0 --managed` | vllm | ✅ | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm serve Qwen/Qwen2.5-0.5B-Instruct --managed` | vllm (default) | ✅ | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm serve Qwen/Qwen3.5-0.8B --engine vllm` | vllm | ✅ | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm serve Qwen/Qwen3.5-0.8B --engine vllm --gpu 1` | vllm | ✅ | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm serve Qwen/Qwen3.5-0.8B --engine vllm --gpu 99` | vllm | ✅ | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm serve Qwen/Qwen3.5-0.8B --engine vllm --managed` | vllm | ❌ | ❌ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm serve Qwen/Qwen3.6-27B --engine vllm --managed` | vllm | ✅ | ✅ | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` | `n/a` |
-| `rocm serve Qwen3-0.6B-GGUF --engine lemonade` | lemonade | `n/a` | `n/a` | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm serve Qwen3-0.6B-GGUF --engine lemonade --gpu 1` | lemonade | `n/a` | `n/a` | ✅ | ✅ | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm serve Qwen3-0.6B-GGUF --engine lemonade --gpu 99` | lemonade | `n/a` | `n/a` | ✅ | ✅ | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm serve Qwen3-0.6B-GGUF --engine lemonade --managed` | lemonade | ❌ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ |
-| `rocm serve Qwen3-0.6B-GGUF --engine lemonade --managed --require-api-key` | lemonade | ✅ | ✅ | ✅ | ✅ | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm serve qwen2.5 --engine lemonade` | lemonade | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| `rocm serve qwen2.5 --engine vllm` | vllm | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| `rocm serve sampling-check-model --temperature -1` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm serve some-model --host 0.0.0.0` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm serve some-model --runtime-id therock-release:gfx942 --env-id some-env` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm serve unsloth/Qwen3-0.6B-GGUF:Q4_0 --engine lemonade --managed` | lemonade | ✅ | ✅ | ✅ | ✅ | `n/a` | `n/a` | ❌ | ✅ |
-| `rocm serve unsloth/Qwen3.6-35B-A3B-GGUF:UD-Q4_K_XL --engine lemonade --managed` | lemonade | `n/a` | `n/a` | ✅ | ✅ | `n/a` | `n/a` | ❌ | ✅ |
-| `rocm services list` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm services list --all` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm services list --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm services prune --any-age --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm services prune --older-than-hours 0 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm services prune --older-than-hours 0 --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm services prune --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm services remove vllm-e2e-cleanup --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm services stop e2e-mock --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm services stop lemonade-e2e-reuse --yes` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` | `n/a` | `n/a` | ✅ |
-| `rocm services stop vllm-e2e-stop --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm storage report` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm uninstall --yes --keep-binaries --keep-config --keep-data` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm uninstall --yes --keep-binaries --keep-data` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | `n/a` | ✅ |
-| `rocm update` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm update --apply --dry-run --runtime release-wheel-next-v1-gfx120x-all-9-0-0` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm update --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm update --dry-run --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm update --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm update --json --timeout-secs 5` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm update --runtime some-runtime` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm version` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `rocm what is the comfyui status` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Command | Engine | MI300X Linux (release) | Strix Halo Ubuntu (release) | Strix Halo WSL2 (nightly) | Strix Halo WSL2 (release) | Strix Halo Windows (release) |
+|---|---|:--:|:--:|:--:|:--:|:--:|
+| `rocm ` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm --version` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm --yes install the latest TheRock nightly for this GPU into /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-a8JTnj/freeform-therock` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-kCmnkk/it's-here` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-pC5o6y/it's-here` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-wYmqMm/freeform-therock` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-46V9yg/freeform-therock` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-B6GFj5/freeform-therock` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-BGtXlh/it's-here` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-V1D6xa/it's-here` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-XMFOhL/it's-here` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-lBUQQ5/freeform-therock` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-r7ceRN/freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into /tmp/rocm-e2e-xILCru/it's-here` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm --yes install the latest TheRock nightly for this GPU into C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-NZJd1x\it's-here` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm --yes install the latest TheRock nightly for this GPU into C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-TntIrf\freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm --yes install the latest TheRock nightly for this GPU into C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-WfqZaQ\it's-here` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm --yes install the latest TheRock nightly for this GPU into C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-Xcq67d\freeform-therock` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm --yes serve a model` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm -V` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm automations` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm automations disable therock-update` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm automations enable e2e-no-such-watcher --mode observe` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm automations enable gpu-thermal-protect --mode propose` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm automations enable therock-update --mode observe` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm automations enable therock-update --mode propose` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:11435/v1 --model Qwen/Qwen3.5-0.8B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:11435/v1 --model Qwen3-0.6B-GGUF --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:33385 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:33477 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:34165/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:34355/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-3VNln5/bench-results.csv` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:35047/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-QCAF7k/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:36673 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:37473/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-CrrZVa/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:37857/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:38269/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-ow2VoI/bench-results.csv` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:39769/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:40037/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-2x2jQY/bench-results.csv` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:40185 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:40451/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-osoZT2/bench-results.csv` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:41231/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:41521/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:41759/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:42009/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-alM0e8/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:42569/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:42599/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:43139/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-8Yxb8w/bench-results.csv` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:43617/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-tfkxdA/bench-results.csv` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:44109/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:44449/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:44577/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:44697/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:45247 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:45749/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-8SZJSp/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:45773 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:46083/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-cQvvLB/bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:46549/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out /tmp/rocm-e2e-zpvTSL/bench-results.csv` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm bench load --endpoint http://127.0.0.1:55129/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:55132 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:55135/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:55138/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-9ouiMZ\bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:55141/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-Fh8MDZ\bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:62789/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:62792 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:62795/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:62798/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-E1qM5B\bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm bench load --endpoint http://127.0.0.1:62801/v1 --model TestModel/E2E-1B --concurrency 1 --isl 8 --osl 4 --requests 2 --out C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-5V5cJE\bench-results.csv` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm bootstrap setup` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm chat` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm chat --chat-mock` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm chat --provider local --model TestModel/E2E-1B` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm chat --provider local --model TestModel/E2E-1B --prompt Hello` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm chat --tools --provider local --prompt I would like some help figuring out what to do with my GPU` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm comfyui install` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm comfyui install --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm comfyui install --runtime-id e2e-comfyui-runtime` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm comfyui install --runtime-id e2e-comfyui-runtime --reinstall` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm comfyui install --runtime-id e2e-comfyui-runtime --reinstall --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm comfyui install --runtime-id e2e-setup-created-runtime` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm comfyui logs` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm comfyui start --no-open-browser --port 1` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm comfyui status` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm comfyui stop` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm config clear-default-engine` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm config clear-default-runtime` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm config disable-provider openai` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm config enable-provider local` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm config enable-provider openai` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm config set-default-engine vllm` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm config set-default-runtime THEROCK-RELEASE:GFX942` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm config set-default-runtime therock-release:gfx942` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm config set-engine vllm` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm config set-engine vllm --runtime-id therock-release:gfx942` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm config set-permissions ask` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm config set-planner-provider local` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm config set-provider-key openai` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm config set-telemetry off` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm daemon --status` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm dash` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm dash --demo` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm dash --replay /mnt/scratch/actions-runner-01/_work/_temp/rocm-cli-e2e-no-such-recording-eai-8366-1055697.ndjson` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /mnt/scratch/actions-runner-01/_work/_temp/rocm-cli-e2e-no-such-recording-eai-8366-2894276.ndjson` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-0fKWkD/warning-recording.ndjson` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-2GXyo1/service-states-recording.ndjson` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-9kT0Nf/idle-16-core-recording.ndjson` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-EucxVD/idle-host-recording.ndjson` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-HbaQ6u/idle-host-recording.ndjson` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-O6u8kU/warning-recording.ndjson` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-PmQtwO/idle-16-core-recording.ndjson` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-hR45Wg/service-states-recording.ndjson` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-145059.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-146847.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-27588.ndjson` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-cli-e2e-no-such-recording-eai-8366-27607.ndjson` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-8ppJrb/idle-host-recording.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-9KqNAX/idle-16-core-recording.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-Iszrh1/warning-recording.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-JhIrXI/idle-host-recording.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-MBDpEN/idle-16-core-recording.ndjson` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-R8mxlG/warning-recording.ndjson` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-Sd1avM/service-states-recording.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-VIGIEs/idle-host-recording.ndjson` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-YNZQar/idle-host-recording.ndjson` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-b7MJYi/warning-recording.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-h3864A/warning-recording.ndjson` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-iOsCHf/service-states-recording.ndjson` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-jpE3B6/service-states-recording.ndjson` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-om93Tw/service-states-recording.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-qWyICv/idle-16-core-recording.ndjson` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm dash --replay /tmp/rocm-e2e-rFGvqz/idle-16-core-recording.ndjson` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm diagnose` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm diagnose --context-size 8192` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --distro rocm-cli-e2e-no-such-distro` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --kv-cache-type q8_0` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --model /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-LIGTP7/no-such-model.gguf --json` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --model /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-S4EEyD/tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0 --json` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --model /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-i8Eggs/no-such-model.gguf --json` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --model /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-nn48Tg/tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0 --json` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --model /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-q2pgny/tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --model /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-vkuz9A/tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --model /tmp/rocm-e2e-0s4sh8/tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm diagnose --model /tmp/rocm-e2e-4kWi6c/tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0 --json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --model /tmp/rocm-e2e-7M7Oys/no-such-model.gguf --json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --model /tmp/rocm-e2e-HvGthC/tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0 --json` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm diagnose --model /tmp/rocm-e2e-ImHorW/tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --model /tmp/rocm-e2e-JEBF18/tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0 --json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --model /tmp/rocm-e2e-MJDfGW/no-such-model.gguf --json` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm diagnose --model /tmp/rocm-e2e-OcBWcX/tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0 --json` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm diagnose --model /tmp/rocm-e2e-PYNp4R/tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm diagnose --model /tmp/rocm-e2e-QxDmpK/no-such-model.gguf --json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --model /tmp/rocm-e2e-gsnxB0/no-such-model.gguf --json` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm diagnose --model /tmp/rocm-e2e-s8qjSB/tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --model C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-4Kbkdc\tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0 --json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm diagnose --model C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-Qt8Vyq\tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm diagnose --model C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-VpLl1c\no-such-model.gguf --json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm diagnose --model C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-ZJgYRY\tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm diagnose --model C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-r8mzLO\no-such-model.gguf --json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm diagnose --model C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-xO2xKH\tiny-e2e-model.gguf --context-size 2048 --kv-cache-type q8_0 --json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm diagnose --model e2e-fixtures/not-a-curated-model --context-size 8192 --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --model e2e-fixtures/not-a-curated-model --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --model e2e-fixtures/ram-degraded --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --model e2e-owner/e2e-repo:Q4_K_M --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --model e2e-owner/e2e-repo:Q8_0` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --model e2e-owner/e2e-repo:mmproj-e2e-model-f16.gguf` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --model glm5` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --model glm5 --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --model qwen-smoke --context-size 8192 --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --model qwen-smoke --distro` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --model qwen-smoke --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --report` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --report --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --report --model e2e-owner/e2e-repo:Q4_K_M --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --report --send` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm diagnose --send` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --symptom Downloading shards:  10%Evllm serve starting upEDownloading shards:  90%Ellama.cpp: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 7.21 GiB.E --json` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm diagnose --symptom HSA_STATUS_ERROR_INVALID_ISA` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --symptom HSA_STATUS_ERROR_INVALID_ISA --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --symptom libamdhip64.so.6: cannot open shared object file --top 20` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --symptom page fault --top 20` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm diagnose --symptom rocminfo: command not found --top 20` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm diagnose --symptom stale repo conflict --top 20` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm diagnose --symptom the office printer keeps jamming on page three --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --symptom vllm engine fails to start: OSError: libtorch_cuda.so: cannot open shared object file --json` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm diagnose --symptom vllm: torch.OutOfMemoryError: HIP out of memory. Tried to allocate 7.21 GiB. --json` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm diagnose --symptom xyzzy totally unrelated gibberish --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --symptom-file -` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm diagnose --symptom-file - --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --symptom-file /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-QICIuy/paste/capture.bin --json` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --symptom-file /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-QICIuy/paste/no-such-error.txt --json` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --symptom-file /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-w6k2Q1/paste/capture.bin --json` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --symptom-file /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-w6k2Q1/paste/no-such-error.txt --json` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --symptom-file /tmp/rocm-e2e-3B4YX5/paste/capture.bin --json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --symptom-file /tmp/rocm-e2e-3B4YX5/paste/no-such-error.txt --json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --symptom-file /tmp/rocm-e2e-R7jWVT/paste/capture.bin --json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --symptom-file /tmp/rocm-e2e-R7jWVT/paste/no-such-error.txt --json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm diagnose --symptom-file /tmp/rocm-e2e-yvAWpM/paste/capture.bin --json` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm diagnose --symptom-file /tmp/rocm-e2e-yvAWpM/paste/no-such-error.txt --json` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm diagnose --symptom-file /tmp/rocm-e2e-zyQs4J/paste/capture.bin --json` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm diagnose --symptom-file /tmp/rocm-e2e-zyQs4J/paste/no-such-error.txt --json` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm diagnose --symptom-file C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-5uqSBq\paste\capture.bin --json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm diagnose --symptom-file C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-5uqSBq\paste\no-such-error.txt --json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm diagnose --symptom-file C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-zDlmRG\paste\capture.bin --json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm diagnose --symptom-file C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-zDlmRG\paste\no-such-error.txt --json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm diagnose --symptom=-v "HSA_STATUS_ERROR_INVALID_ISA" isn't it? $(echo ran > shell-ran-the-paste) & echo ran > shell-ran-the-paste` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm diagnose --symptom=-v "HSA_STATUS_ERROR_INVALID_ISA" isn't it? $(echo ran > shell-ran-the-paste) & echo ran > shell-ran-the-paste --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --top 20` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm diagnose --top 50` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --top 50 --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --top 50 --symptom HSA_STATUS_ERROR_INVALID_ISA` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm diagnose --top 50 --symptom HSA_STATUS_ERROR_INVALID_ISA --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm engines install lemonade` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm engines install lemonade --reinstall` | n/a | ✅ | ✅ | `n/a` | `n/a` | ✅ |
+| `rocm engines install lemonade --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm engines install vllm --reinstall --yes` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm engines install vllm --runtime-id release-wheel-gfx1151-e2e-tensorizer --yes` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm engines install vllm --runtime-id release-wheel-gfx1151-e2e-tensorizer --yes --reinstall` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm engines install vllm --runtime-id therock-release-gfx94X-dcgpu-e2e-guard --yes` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm engines install vllm --yes` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm engines list` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm engines shell vllm --env-id e2e-shell --shell /bin/bash` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm examine` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm examine --framework skip` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm examine --framework skip --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm examine --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm fix` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm fix #1` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm fix --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm fix --no-such-option` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm fix fix-1-arch --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm fix fix-1-arch --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm fix fix-13-hip-sdk-missing` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm fix fix-15-msvc-redist --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm fix fix-16-vllm-oom` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm fix fix-17-torch-dlpack` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm fix fix-17-torch-dlpack --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm fix fix-18-comgr-conflict` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm fix fix-2-unset-override --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm fix fix-2-unset-override --yes` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm fix fix-4-render-group --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm fix fix-4-render-group --yes` | n/a | ✅ | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm fix fix-5-amdgpu-load` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm fix fix-6-path --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm fix fix-6-path --yes` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm fix fix-8-wheel-rocm --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm fix fix-9-igpu-dgpu` | n/a | ✅ | ✅ | `n/a` | `n/a` | ✅ |
+| `rocm fix fix-9-igpu-dgpu --device-index 1` | n/a | ✅ | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm fix fix-9-igpu-dgpu --device-index 1 --dry-run` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm fix fix-does-not-exist` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm fix fix-wsl-6-host-driver-too-old` | n/a | `n/a` | `n/a` | ✅ | ✅ | `n/a` |
+| `rocm fix info-20-gpu-no-rocm-support --yes` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm help` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install driver` | n/a | `n/a` | `n/a` | ✅ | ✅ | ✅ |
+| `rocm install driver --dkms --dry-run` | n/a | ✅ | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm install driver --dkms --yes` | n/a | ✅ | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm install driver --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm install driver --help` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm install driver --yes` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm install sdk` | n/a | ✅ | ✅ | `n/a` | `n/a` | ✅ |
+| `rocm install sdk --channel nightly --family gfx1200 --build-date 2026-08-19 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --channel nightly --family gfx1200 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --channel nightly --format tarball --family gfx1200 --build-date 2026-08-22 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm install sdk --channel nightly --format wheel --family gfx1200 --build-date 2026-08-22 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --channel nightly --format wheel --family gfx1200 --build-date 2026-11-10 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --channel nightly --format wheel --family gfx1200 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --channel release --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --channel release --format tarball --family gfx1200 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm install sdk --channel release --format tarball --family gfx1200 --version 10.0.0 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm install sdk --channel release --format tarball --family gfx1200 --version 7.10.0 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm install sdk --channel release --format tarball --family gfx1200 --yes` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm install sdk --channel release --format tarball --family gfx120X-all --version 10.0.0 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --prefix /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-dORHAf/it's-here --dry-run` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --prefix /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-iKVSDa/it's-here --dry-run` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --prefix /tmp/rocm-e2e-6iPhn5/it's-here --dry-run` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --prefix /tmp/rocm-e2e-bxj3kL/it's-here --dry-run` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --prefix /tmp/rocm-e2e-dY2xxB/it's-here --dry-run` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --prefix /tmp/rocm-e2e-vIWNby/it's-here --dry-run` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --prefix C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-CrPi5J\it's-here --dry-run` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --prefix C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-yUGxGT\it's-here --dry-run` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --version 10.0.0` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --version 10.0.0 --devel --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --version 10.0.0 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --version 10.0.0 --python-version 3.12 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --version 10.1.0 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --version 10.2.0 --dry-run` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --version 7.10.0 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --channel release --format wheel --family gfx1200 --version 7.10.0 --python-version 3.13 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm install sdk --channel release --format wheel --family gfx120X-all --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --channel release --format wheel --family gfx120X-all --version 10.0.0 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --channel release --format wheel --family gfx120X-all --version 7.10.0 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --channel release --format wheel --version 10.1.0` | n/a | `n/a` | ✅ | `n/a` | `n/a` | ✅ |
+| `rocm install sdk --channel release --format wheel --version 10.2.0` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm install sdk --channel release --version 7.14.1 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --family gfx1100 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --family gfx90c --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --format tarball --family gfx1100` | n/a | ✅ | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm install sdk --help` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm install sdk --yes` | n/a | ❌ | ✅ | `n/a` | `n/a` | ✅ |
+| `rocm logs` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm logs --follow` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm logs --search E2ENEEDLE` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm logs --search e2e-no-such-term` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm logs --service nope` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm logs --service some-service --search E2ENEEDLE` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm logs --service vllm-e2e-follow --follow` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm mcp-call natural_language_plan --arguments-json {"request":"serve a model"}` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm mcp-call path_exists --arguments-json {"_meta":{"progressToken":1},"arguments":{"path":"/home/runner/_work/rocm-cli/rocm-cli/tests/e2e-cucumber"},"name":"path_exists"}` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm mcp-call path_exists --arguments-json {"_meta":{"progressToken":1},"arguments":{"path":"/mnt/scratch/actions-runner-01/_work/rocm-cli/rocm-cli/tests/e2e-cucumber"},"name":"path_exists"}` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm mcp-call path_exists --arguments-json {"_meta":{"progressToken":1},"arguments":{"path":"/root/work/rocm-cli/tests/e2e-cucumber"},"name":"path_exists"}` | n/a | `n/a` | `n/a` | ✅ | ✅ | `n/a` |
+| `rocm mcp-call path_exists --arguments-json {"_meta":{"progressToken":1},"arguments":{"path":"C:\\actions-runner-01\\_work\\rocm-cli\\rocm-cli\\tests\\e2e-cucumber"},"name":"path_exists"}` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm mcp-call path_exists --arguments-json {"arguments":{"path":"/home/runner/_work/rocm-cli/rocm-cli/tests/e2e-cucumber/e2e-no-such-path"},"path":"/home/runner/_work/rocm-cli/rocm-cli/tests/e2e-cucumber"}` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm mcp-call path_exists --arguments-json {"arguments":{"path":"/mnt/scratch/actions-runner-01/_work/rocm-cli/rocm-cli/tests/e2e-cucumber/e2e-no-such-path"},"path":"/mnt/scratch/actions-runner-01/_work/rocm-cli/rocm-cli/tests/e2e-cucumber"}` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm mcp-call path_exists --arguments-json {"arguments":{"path":"/root/work/rocm-cli/tests/e2e-cucumber/e2e-no-such-path"},"path":"/root/work/rocm-cli/tests/e2e-cucumber"}` | n/a | `n/a` | `n/a` | ✅ | ✅ | `n/a` |
+| `rocm mcp-call path_exists --arguments-json {"arguments":{"path":"C:\\actions-runner-01\\_work\\rocm-cli\\rocm-cli\\tests\\e2e-cucumber\\e2e-no-such-path"},"path":"C:\\actions-runner-01\\_work\\rocm-cli\\rocm-cli\\tests\\e2e-cucumber"}` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm mcp-call proposal_action --arguments-json {"action":"approve","proposal_id":"e2e-pending-new"} --allow-mutation` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm mcp-call proposal_action --arguments-json {"action":"show","proposal_id":"e2e-pending-old"} --allow-mutation` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm mcp-call rocm_command --arguments-json {"args":["model","--verbose"]}` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm mcp-call rocm_command --arguments-json {"args":["model"]}` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm mcp-call rocm_command --arguments-json {"args":["uninstall","--dry-run"]}` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm mcp-call service_logs --arguments-json {"lines":50,"service_id":"vllm-e2e-cleanup"}` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm mcp-call service_logs --arguments-json {"service_id":"vllm-e2e-cleanup"}` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm model` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm model --verbose` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm remote serve gpu-box some-model` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm remote serve not-a-machine some-model` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm remote status` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm remote stop no-such-session` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm remote targets` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm remote targets --tag gpu` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes activate RELEASE-TARBALL-GFX942` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm runtimes activate Release-Tarball-Gfx942` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm runtimes activate nightly-wheel-multi-arch-10-1-0a20260822-5a3bec7e15ed7791` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ❌ |
+| `rocm runtimes activate nightly-wheel-multi-arch-10-1-0a20260822-95e3a823499c530b` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes activate nightly-wheel-multi-arch-10-3-0a20261117-130c7497d4c1064c` | n/a | `n/a` | ❌ | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes activate release-tarball-gfx1100` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes activate release-tarball-gfx1100 --restart-services --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes activate release-tarball-gfx942` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes activate release-tarball-gfx942 --restart-services` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes activate release-tarball-gfx942 --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes activate release-wheel-multi-arch-10-0-0-3d0e256f664a960d` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes activate release-wheel-multi-arch-10-1-0-1a2ad81af89ceeed` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ❌ |
+| `rocm runtimes activate release-wheel-multi-arch-10-1-0-d726b854d436c39c` | n/a | `n/a` | ✅ | `n/a` | `n/a` | ✅ |
+| `rocm runtimes activate release-wheel-multi-arch-10-1-0-f9d0df3152a31ca0` | n/a | ❌ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes activate release-wheel-multi-arch-10-1-0-f9d0df3152a31ca0 --restart-services --yes` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes activate release-wheel-multi-arch-10-2-0-6aab68281d8cd99b` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes activate release-wheel-multi-arch-7-14-0-992a08553d8be8f0` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes activate release-wheel-multi-arch-7-14-1-f1ec7c6b4e815e9f` | n/a | `n/a` | ❌ | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes activate therock-release:gfx94X-dcgpu` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes adopt --python /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-bLLDV1/not-a-venv/tools/python` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes adopt --python /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-kGhiyZ/not-a-venv/tools/python` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes adopt --python /tmp/rocm-e2e-0hcKdX/not-a-venv/tools/python` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes adopt --python /tmp/rocm-e2e-Y5hVGm/not-a-venv/tools/python` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm runtimes adopt --python /tmp/rocm-e2e-slh0eZ/not-a-venv/tools/python` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm runtimes adopt --python /tmp/rocm-e2e-wSrzpA/not-a-venv/tools/python` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes adopt --python /usr/bin/python3 --root /opt/rocm` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm runtimes import /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-8Q3CCP/import-manifest.json` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-8Q3CCP/import-manifest.json --replace` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-aHTN7R/import-manifest.json` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /mnt/scratch/actions-runner-01/_work/_temp/rocm-e2e-aHTN7R/import-manifest.json --replace` | n/a | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-14DmfW/import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-14DmfW/import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | ✅ | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-2a5TJz/import-manifest.json` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-2a5TJz/import-manifest.json --replace` | n/a | `n/a` | `n/a` | ✅ | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-RxRiYa/import-manifest.json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-RxRiYa/import-manifest.json --replace` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-Z6GcFI/import-manifest.json` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import /tmp/rocm-e2e-Z6GcFI/import-manifest.json --replace` | n/a | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm runtimes import C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-3T1gRG\import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm runtimes import C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-3T1gRG\import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm runtimes import C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-KAPwB5\import-manifest.json` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm runtimes import C:\Users\ADMINI~1\AppData\Local\Temp\rocm-e2e-KAPwB5\import-manifest.json --replace` | n/a | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm runtimes list` | n/a | ❌ | ❌ | ✅ | ✅ | ❌ |
+| `rocm runtimes list --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes rollback` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes rollback --help` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes rollback --restart-services` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes rollback --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes uninstall nightly-wheel-multi-arch-10-1-0a20260822-95e3a823499c530b --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes uninstall release-tarball-gfx1151 --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes uninstall release-tarball-gfx942` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes uninstall release-tarball-gfx942 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes uninstall release-tarball-gfx942 --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm runtimes uninstall release-wheel-multi-arch-10-0-0-3d0e256f664a960d --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm serve Qwen/Qwen2.5-0.5B-Instruct --engine vllm --gpu 0 --managed` | vllm | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen/Qwen2.5-0.5B-Instruct --managed` | vllm (default) | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen/Qwen2.5-3B-Instruct --engine lemonade --managed` | lemonade | ✅ | ✅ | `n/a` | `n/a` | ✅ |
+| `rocm serve Qwen/Qwen3.5-0.8B --engine vllm` | vllm | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen/Qwen3.5-0.8B --engine vllm --gpu 1` | vllm | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen/Qwen3.5-0.8B --engine vllm --gpu 99` | vllm | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen/Qwen3.5-0.8B --engine vllm --managed` | vllm | ❌ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen/Qwen3.5-0.8B --engine vllm --managed --require-api-key` | vllm | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen/Qwen3.5-9B --engine aim` | aim | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm serve Qwen/Qwen3.6-27B --engine vllm --managed` | vllm | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen3-0.6B-GGUF --engine lemonade` | lemonade | `n/a` | ✅ | ✅ | ✅ | `n/a` |
+| `rocm serve Qwen3-0.6B-GGUF --engine lemonade --gpu 1` | lemonade | `n/a` | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen3-0.6B-GGUF --engine lemonade --gpu 99` | lemonade | `n/a` | ✅ | `n/a` | `n/a` | ✅ |
+| `rocm serve Qwen3-0.6B-GGUF --engine lemonade --managed` | lemonade | ✅ | ❌ | ✅ | ✅ | ✅ |
+| `rocm serve Qwen3-0.6B-GGUF --engine lemonade --managed --host 127.0.0.1 --port 35063` | lemonade | `n/a` | ❌ | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen3-0.6B-GGUF --engine lemonade --managed --host 127.0.0.1 --port 35151` | lemonade | ❌ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen3-0.6B-GGUF --engine lemonade --managed --host 127.0.0.1 --port 35557` | lemonade | `n/a` | ❌ | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen3-0.6B-GGUF --engine lemonade --managed --host 127.0.0.1 --port 38717` | lemonade | ❌ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen3-0.6B-GGUF --engine lemonade --managed --port 11500` | lemonade | ✅ | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen3-0.6B-GGUF --engine lemonade --managed --require-api-key` | lemonade | ✅ | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen3.5-0.8B-GGUF --engine lemonade --managed --host 127.0.0.1 --port 35285` | lemonade | ❌ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen3.5-0.8B-GGUF --engine lemonade --managed --host 127.0.0.1 --port 36705` | lemonade | ❌ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen3.5-0.8B-GGUF --engine lemonade --managed --host 127.0.0.1 --port 40509` | lemonade | `n/a` | ❌ | `n/a` | `n/a` | `n/a` |
+| `rocm serve Qwen3.5-0.8B-GGUF --engine lemonade --managed --host 127.0.0.1 --port 45683` | lemonade | `n/a` | ❌ | `n/a` | `n/a` | `n/a` |
+| `rocm serve a model` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm serve amdenterpriseai/aim-radeon-qwen-qwen3-5-9b:0.12.0-preview --engine aim --engine-env AIM_PROFILE_ID=vllm-w7900-bf16-tp1-latency --managed` | aim | `n/a` | ❌ | `n/a` | `n/a` | `n/a` |
+| `rocm serve deepseek-ai/DeepSeek-R1 --engine aim` | aim | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm serve e2e/reuse-model --engine vllm --env-id e2e-reuse` | vllm | `n/a` | `n/a` | ✅ | ✅ | `n/a` |
+| `rocm serve e2e/reuse-model --engine vllm --env-id e2e-reuse --require-api-key` | vllm | `n/a` | `n/a` | ✅ | ✅ | `n/a` |
+| `rocm serve e2e/reuse-model --engine vllm --env-id e2e-reuse --tool-call-parser hermes` | vllm | `n/a` | `n/a` | ✅ | ✅ | `n/a` |
+| `rocm serve e2e/reuse-model --engine vllm --gpu 99` | vllm | ✅ | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm serve meta-llama/Llama-3.1-8B-Instruct --engine aim` | aim | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm serve meta-llama/Llama-3.1-8B-Instruct --engine-env HF_TOKEN --engine aim` | aim | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm serve nonexistent-model-xyz --engine vllm` | vllm | `n/a` | `n/a` | `n/a` | `n/a` | ✅ |
+| `rocm serve qwen --wait --verbose` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm serve qwen-small --managed` | lemonade (default) | `n/a` | ✅ | `n/a` | `n/a` | ✅ |
+| `rocm serve qwen-small --managed` | vllm (default) | ✅ | `n/a` | `n/a` | `n/a` | `n/a` |
+| `rocm serve qwen2.5 --engine lemonade` | lemonade | ❌ | ❌ | ❌ | ❌ | ❌ |
+| `rocm serve qwen2.5 --engine vllm` | vllm | ❌ | ❌ | ❌ | ❌ | ❌ |
+| `rocm serve sampling-check-model --temperature -1` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm serve some-model --host 0.0.0.0` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm serve some-model --host localhost` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm serve some-model --port 0` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm serve some-model --runtime-id therock-release:gfx942 --env-id some-env` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm serve unsloth/Qwen3-0.6B-GGUF:Q4_0 --engine lemonade --gpu auto --no-smoke-test` | lemonade | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm serve unsloth/Qwen3-0.6B-GGUF:Q4_0 --engine lemonade --managed` | lemonade | ❌ | ✅ | `n/a` | `n/a` | ✅ |
+| `rocm serve unsloth/Qwen3.6-35B-A3B-GGUF:UD-Q4_K_XL --engine lemonade --managed` | lemonade | `n/a` | ✅ | `n/a` | `n/a` | ❌ |
+| `rocm services list` | n/a | ❌ | ✅ | ✅ | ✅ | ✅ |
+| `rocm services list --all` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm services list --json` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm services logs nope` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm services logs vllm-e2e-cleanup` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm services logs vllm-e2e-follow -f` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm services prune --any-age --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm services prune --older-than-hours 0 --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm services prune --older-than-hours 0 --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm services prune --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm services remove nope --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm services remove vllm-e2e-cleanup --force --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm services remove vllm-e2e-cleanup --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm services restart e2e-stopped --yes` | n/a | `n/a` | ✅ | ✅ | ✅ | `n/a` |
+| `rocm services restart nope --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm services stop e2e-mock --yes` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm services stop lemonade-e2e-reuse --yes` | n/a | ✅ | ✅ | `n/a` | `n/a` | `n/a` |
+| `rocm services stop nope --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm services stop vllm-e2e-cleanup --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm services stop vllm-e2e-stop --yes` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm storage remove-downloads` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm storage report` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm uninstall --help` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm uninstall --keep-binaries --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm uninstall --keep-binaries --keep-config --keep-data --keep-cache --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm uninstall --keep-binaries --keep-data --keep-cache` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm uninstall --keep-binaries --keep-data --keep-cache --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm uninstall --keep-binaries --keep-data --keep-cache --forc` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm uninstall --keep-binaries --keep-data --keep-cache --force` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm uninstall --keep-binaries --yes --keep-config --keep-data` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm uninstall --keep-binaries --yes --keep-data` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm uninstall --yes --keep-binaries` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm update` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm update --apply --dry-run --runtime release-wheel-gfx1200-7-9-0` | n/a | ✅ | ✅ | ✅ | ✅ | `n/a` |
+| `rocm update --apply --dry-run --runtime release-wheel-next-v1-gfx120x-all-9-0-0` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm update --dry-run` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm update --dry-run --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm update --json` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm update --json --timeout-secs 5` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm update --runtime some-runtime` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm version` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `rocm what is the comfyui status` | n/a | ✅ | ✅ | ✅ | ✅ | ✅ |
 
-<details><summary>Uncovered commands (10)</summary>
+<details><summary>Uncovered commands (7)</summary>
 
 - `rocm remote doctor`
 - `rocm remote attach`
 - `rocm setup status`
 - `rocm setup reset`
-- `rocm comfyui logs`
 - `rocm comfyui models-path`
-- `rocm services logs`
-- `rocm services restart`
 - `rocm automations list`
 - `rocm config show`
 
 </details>
 
 ### Scenario reference
+
+#### A local server record held by a process rocm cannot query
+
+##### service-unqueryable-remove-force-clears-an-unverified-record
+
+_service-unqueryable-01 - A record whose process cannot be queried is stopped as unverified, refused by remove, and cleared by remove --force_
+
+- Given a local server record whose recorded process cannot be queried
+- When the user stops that local server while its process cannot be queried
+- Then the CLI reports the stop as not confirmed because the process could not be queried
+- And every file belonging to that record is still there
+- When the user removes that local server record while its process cannot be queried
+- Then the CLI refuses the removal and names the forced removal
+- And every file belonging to that record is still there
+- When the user prunes every record whatever its age while its process cannot be queried
+- Then the CLI leaves the record alone and names the forced removal
+- And every file belonging to that record is still there
+- When the user force-removes that local server record while its process cannot be queried
+- Then the CLI removes the record and says its process could not be queried
+- And every file belonging to that record is gone
+
+##### service-unqueryable-force-never-passes-a-running-process
+
+_service-unqueryable-02 - --force is refused for a record whose process is confirmed running_
+
+- Given a local server record whose recorded process is running and whose stop was requested
+- When the user force-removes that local server record
+- Then the CLI refuses the forced removal because the record does not qualify
+- And every file belonging to that record is still there
 
 #### Artifact prefetch cleanup
 
@@ -879,6 +1384,83 @@ _automations-05 - A pending artifact-download proposal shows its approved cap in
 - Given a pending artifact-download proposal approved for a size just under 1 MiB
 - When the user lists automations
 - Then the CLI reports the approved size in binary units
+
+##### automations-tolerates-torn-audit-tail
+
+_automations-06 - Listing automations tolerates a torn audit-log tail_
+
+- Given a fresh CLI configuration
+- And the audit event log ends in a torn, unterminated line
+- When the user lists automations
+- Then the CLI still lists the record before the torn tail
+
+##### automations-audit-log-rotates-at-cap
+
+_automations-07 - A full audit log is set aside and its recent history stays visible_
+
+- Given an audit log that has reached its size cap
+- When the user selects a permissions mode
+- Then the full audit log is kept aside as its first rotated generation
+- And the permissions change starts a fresh audit log
+- When the user lists automations
+- Then the recent background activity still includes entries from before the rotation
+
+##### automations-review-compaction-keeps-pending
+
+_automations-08 - Approving a proposal trims old review history but keeps older pending proposals_
+
+- Given a pending proposal queued before a long history of reviewed proposals
+- When the user approves the newest pending proposal
+- Then the CLI confirms the approval
+- And only the most recently reviewed proposals are kept
+- When the user looks up the older pending proposal
+- Then the CLI shows it still pending
+
+##### automations-rotation-chain-shifts-and-drops-oldest
+
+_automations-09 - A further rotation shifts the whole chain and drops the oldest generation_
+
+- Given an audit log already holding a full chain of four rotated generations
+- When the user selects a permissions mode
+- Then each rotated generation holds what the previous one held
+- And the oldest previous generation is gone
+
+##### automations-torn-audit-tail-repaired-when-log-cannot-be-replaced
+
+_automations-10 - A command still records its audit event when the torn audit log cannot be replaced_
+
+- Given the audit event log ends in a torn, unterminated line
+- And the audit log's directory takes no new files
+- When the user selects a permissions mode
+- Then the CLI confirms the permissions mode
+- And the CLI prints no warning about the audit log
+- And the audit log keeps its earlier record, drops the torn line and records the permissions change
+
+##### automations-helper-stops-when-no-watcher-is-enabled
+
+_automations-11 - The background helper stops on its own once no watcher is enabled_
+
+- Given no automation watcher is enabled
+- When the user enables an automation watcher in observe mode
+- Then the CLI reports starting the background helper and it is running
+- When the user disables the watcher
+- Then the CLI confirms the watcher is disabled
+- And the background helper stops on its own
+
+##### automations-thermal-stop-not-requeued-behind-newer-proposals
+
+_automations-12 - A repeated thermal alert queues no second stop request while the first waits behind newer proposals_
+
+- Given a fresh CLI configuration
+- And the GPU thermal-protection watcher is enabled in propose mode
+- And a ready managed model server
+- And the automation daemon is running with its local webhook
+- When a GPU thermal alert for the server reaches the daemon
+- Then one stop request for the server is waiting for review
+- When more proposals for other servers are queued after it than the history keeps
+- And a GPU thermal alert for the server reaches the daemon again
+- Then the daemon records that a stop request is already waiting for the server
+- And only one stop request for the server is waiting for review
 
 #### Benchmarking a served endpoint
 
@@ -1034,7 +1616,101 @@ _chat-09 - The chat CLI reads a one-shot prompt from stdin_
 - Then the CLI prints the assistant's reply
 - And the model receives the piped prompt with its whitespace intact
 
-#### ComfyUI install reports progress and makes failures actionable
+##### chat-freeform-yes-plans-once
+
+_chat-10 - A vague request approved with --yes consults the planning assistant once_
+
+- Given a local planning assistant that suggests a different plan each time it is asked
+- When the user approves a vague natural-language request with --yes
+- Then the planning assistant was asked exactly once
+- And the plan shown is the one the planning assistant gave
+- And the request is refused rather than run without review
+
+##### chat-assistant-plan-tool-plans-once
+
+_chat-11 - Asking the chat assistant to plan a vague request consults the planning assistant once_
+
+- Given a local chat assistant that hands a vague request to the planning assistant, which suggests a different plan each time it is asked
+- When the user asks the chat assistant in one-shot chat for help with a vague request
+- Then the planning assistant was asked exactly once
+- And the chat reports that the request was planned
+
+##### chat-plan-tool-text-matches-action
+
+_chat-12 - A client asking for a vague request to be planned gets the same plan as text and as action_
+
+- Given a local planning assistant that suggests a different plan each time it is asked
+- When a tool-using client asks the CLI to plan a vague request
+- Then the planning assistant was asked exactly once
+- And the plan text returned is the one the planning assistant gave
+- And the action returned is the one the planning assistant gave
+
+##### chat-planning-assistant-cpu-serve-refused
+
+_chat-13 - A plan that serves on the CPU is refused, not shown_
+
+- Given a local planning assistant that suggests serving a model with "--device cpu --managed"
+- When the user asks the CLI to plan a vague request
+- Then the planning assistant was asked exactly once
+- And the CLI plans the request itself and says the planning assistant's plan "cannot request CPU execution; ROCm GPU execution is required"
+
+##### chat-planning-assistant-public-bind-serve-refused
+
+_chat-14 - A plan that binds the server publicly is refused, not shown_
+
+- Given a local planning assistant that suggests serving a model with "--allow-public-bind --managed"
+- When the user asks the CLI to plan a vague request
+- Then the planning assistant was asked exactly once
+- And the CLI plans the request itself and says the planning assistant's plan "cannot request public network binding"
+
+##### chat-planning-assistant-non-local-host-serve-refused
+
+_chat-15 - A plan that binds a non-local host is refused, not shown_
+
+- Given a local planning assistant that suggests serving a model with "--host 0.0.0.0 --managed"
+- When the user asks the CLI to plan a vague request
+- Then the planning assistant was asked exactly once
+- And the CLI plans the request itself and says the planning assistant's plan "cannot request non-local host `0.0.0.0`"
+
+##### chat-planning-assistant-unmanaged-serve-refused
+
+_chat-16 - A plan that serves in the foreground is refused, not shown_
+
+- Given a local planning assistant that suggests serving a model with "--foreground"
+- When the user asks the CLI to plan a vague request
+- Then the planning assistant was asked exactly once
+- And the CLI plans the request itself and says the planning assistant's plan "must request managed serving with --managed"
+
+##### chat-ambiguous-tool-call-refused-before-approval
+
+_chat-17 - A tool call carrying two sets of arguments is refused before any approval prompt_
+
+- Given a running managed model answers a request to start a server with a tool call carrying two sets of arguments
+- When the user opens interactive chat
+- Then the local endpoint is shown for confirmation
+- When the user accepts the local endpoint
+- And the user asks the managed model to start a model server
+- Then the model is told the tool call was refused
+- And no tool approval prompt is displayed
+- When the user quits interactive chat
+- Then interactive chat exits successfully
+
+##### chat-mcp-call-runs-a-whole-tool-call-request
+
+_chat-18 - A whole tool-call request handed to the CLI runs the tool it names_
+
+- When a tool-using client hands the CLI a whole tool-call request to check a path that exists
+- Then the tool reports that path as an existing directory
+
+##### chat-mcp-call-refuses-two-sets-of-arguments
+
+_chat-19 - A direct tool request carrying two sets of arguments is refused and runs nothing_
+
+- When a tool-using client asks the CLI to check a path with a second set of arguments nested inside the first
+- Then the CLI refuses the request for its nested arguments
+- And no tool result is printed
+
+#### ComfyUI install reports progress, makes failures actionable and preserves the runtime
 
 ##### comfyui-uv-install-failure-names-log
 
@@ -1206,6 +1882,67 @@ _comfyui-13 - A ComfyUI reinstall whose download is not a ComfyUI release leaves
 - Then the reinstall fails saying the download is not a ComfyUI release, and does not keep it
 - And the existing ComfyUI code and the user's files are untouched
 
+##### comfyui-install-preserves-the-rocm-runtime
+
+_comfyui-14 - Installing ComfyUI does not replace the ROCm runtime with a CUDA one_
+
+- Given a machine with a managed ROCm runtime
+- And the runtime has torch and no CUDA packages
+
+##### comfyui-install-finds-the-runtime-setup-created
+
+_comfyui-15 - A ComfyUI install preview finds the runtime setup created without writing the registry_
+
+- Given a ready ROCm runtime that setup created and the registry has forgotten
+- When the user previews a ComfyUI install without choosing a runtime
+- Then the preview selects that runtime
+- And the runtime registry still has no entry for it
+
+##### comfyui-install-restores-the-runtime-setup-created
+
+_comfyui-16 - A ComfyUI install restores the registry entry of the runtime setup created_
+
+- Given a ready ROCm runtime that setup created and the registry has forgotten
+- And a ComfyUI checkout that needs nothing beyond the runtime's torch stack
+- When the user installs ComfyUI without choosing a runtime
+- Then the install uses the runtime setup created
+- And the runtime registry has an entry for it again
+
+##### comfyui-install-preview-command-works-as-printed
+
+_comfyui-17 - The install command a ComfyUI install preview prints works from the state the preview left_
+
+- Given a ready ROCm runtime that setup created and the registry has forgotten
+- And a ComfyUI checkout that needs nothing beyond the runtime's torch stack
+- When the user previews a ComfyUI install without choosing a runtime
+- Then the runtime registry still has no entry for it
+- When the user runs the install command the preview printed
+- Then the install uses the runtime setup created
+- And the runtime registry has an entry for it again
+
+##### comfyui-install-reports-a-registry-it-cannot-write
+
+_comfyui-18 - The install command a ComfyUI install preview prints reports a registry that cannot take the runtime back_
+
+- Given a ready ROCm runtime that setup created and the registry has forgotten
+- And a ComfyUI checkout that needs nothing beyond the runtime's torch stack
+- And the runtime registry cannot be written
+- When the user previews a ComfyUI install without choosing a runtime
+- Then the preview selects that runtime
+- When the user runs the install command the preview printed
+- Then the install is refused because the runtime's registry entry could not be restored
+- And the runtime registry is as it was
+
+##### comfyui-install-uses-the-ready-runtime-beside-an-unusable-setup-runtime
+
+_comfyui-19 - A setup runtime that is no longer usable does not stop a ComfyUI install that has one ready runtime_
+
+- Given a ready ROCm runtime in the registry
+- And a setup folder whose runtime is no longer usable
+- When the user previews a ComfyUI install without choosing a runtime
+- Then the preview selects the registered runtime
+- And the runtime registry holds only the registered runtime
+
 #### Configuration mutations
 
 ##### config-default-engine-set-and-cleared
@@ -1280,6 +2017,45 @@ _config-08 - Saving a provider key without secure storage fails without leaking 
 - When the user saves a provider API key
 - Then the CLI reports it could not save the key securely
 - And the key value never appears in the output
+
+##### config-unreadable-settings-not-guessed
+
+_config-09 - A settings file the CLI cannot read stops it instead of hiding the user's runtimes_
+
+- Given the CLI's settings file was cut short just after it recorded a custom ROCm folder holding an installed runtime
+- When the user checks the CLI version without naming a data folder
+- Then the CLI refuses, naming the settings file, the recorded folder and how to recover
+- And the settings file is left exactly as it was
+- When the user opens the CLI with the data folder the refusal suggested
+- Then the CLI keeps its data in the recorded folder, on default settings
+- And the settings file is left exactly as it was
+- When the user changes a setting with the data folder the refusal suggested
+- Then the CLI refuses to change the setting, naming the settings file to rename
+- And the settings file is left exactly as it was
+- When the user renames the settings file as the refusal said and opens the CLI without naming a data folder
+- Then the CLI keeps its data in its default folder
+- When the user lists runtimes with the data folder the refusal suggested
+- Then the runtime installed in the recorded folder is listed
+
+##### config-save-keeps-a-private-settings-file-private
+
+_config-10 - Changing a setting keeps a private settings file private_
+
+- Given a settings file that only its owner can read
+- When the user turns telemetry off
+- Then the CLI confirms the telemetry mode and states the policy
+- And the settings file is still readable only by its owner
+- And the settings file records telemetry as off
+
+##### config-save-keeps-a-linked-settings-file-linked
+
+_config-11 - Changing a setting through a linked settings file keeps the link_
+
+- Given a settings file that is a link to a file kept elsewhere
+- When the user turns telemetry off
+- Then the CLI confirms the telemetry mode and states the policy
+- And the settings file is still a link to that file
+- And the linked-to file records telemetry as off
 
 #### Diagnosing failures and listing fixes
 
@@ -1579,11 +2355,13 @@ _diagnose-33 - The fix for a shadowed compilation library changes nothing and re
 
 ##### diagnose-fix-catalog-is-machine-readable
 
-_diagnose-34 - A tool can read the catalog without parsing prose_
+_diagnose-34 - A tool can read the catalog without parsing prose, and the shared exit code 2 can be told apart_
 
 - When a tool asks the CLI for its catalog in machine-readable form
 - Then the catalog names every entry and what the CLI does with each
 - And it gives the meaning of every exit code the CLI can return
+- And asking for a fix it does not offer exits with the code the catalog describes for that
+- And a malformed command line exits with that same code, as the catalog warns, and is told apart by its message
 
 ##### diagnose-fix-catalog-json-rejects-a-fix-id
 
@@ -1646,14 +2424,271 @@ _diagnose-41 - On Windows the diagnosis agrees with the inspection about the old
 - When the user diagnoses this machine in machine-readable form, with no symptom
 - Then the diagnosis offers the old display driver advice only when the inspection reports an old driver
 
+##### diagnose-stale-repos-advice-names-the-driver-reinstall
+
+_diagnose-42 - Stale repo advice on Ubuntu 24.04 names the planted repo files and a driver reinstall that exists_
+
+- Given an Ubuntu 24.04 machine with two stale ROCm repo files
+- When the user diagnoses that machine with a stale repo symptom
+- Then the stale repo cause names both planted repo files and the driver reinstall command
+- And the advised driver reinstall command accepts the flags it is advised with
+
+##### diagnose-msvc-verify-line-text-is-powershell-safe
+
+_diagnose-43 - The lines printed for the MSVC runtime fix avoid the constructs known to break in Windows PowerShell, and the verify line is a PowerShell command_
+
+- Given a user who has chosen the fix for the missing MSVC runtime
+- When the user previews that fix without applying it
+- Then the printed commands and verify line avoid the constructs known to break in Windows PowerShell
+- And the printed verify command is a PowerShell command that selects FileVersion
+
+##### diagnose-override-fix-lines-are-powershell-safe
+
+_diagnose-44 - The lines printed for the GPU override fix avoid the constructs known to break in Windows PowerShell_
+
+- Given a user who has chosen the fix for the GPU override
+- When the user previews that fix without applying it
+- Then the printed commands and verify line avoid the constructs known to break in Windows PowerShell
+- And the printed Linux verify line reads the override without needing Python
+- And the printed notes say a stock Linux install has python3 and not python
+
+##### diagnose-path-fix-lines-are-powershell-safe
+
+_diagnose-45 - The lines printed for the PATH fix avoid the constructs known to break in Windows PowerShell_
+
+- Given a user who has chosen the fix for ROCm missing from PATH
+- When the user previews that fix without applying it
+- Then the printed commands and verify line avoid the constructs known to break in Windows PowerShell
+- And the printed Linux verify line shows the GPU without needing a compiler
+- And the printed notes say a runtime-only Linux install has no hipcc
+
+##### diagnose-override-verify-line-names-python3
+
+_diagnose-46 - The verify line printed for the GPU override cause reads the override and uses python3_
+
+- Given a Linux machine whose shell has a GPU override set
+- When the user diagnoses that machine with a page fault symptom
+- Then the override cause prints a verify line that reads the override and checks torch with python3
+
+##### diagnose-path-verify-line-is-rocminfo-alone
+
+_diagnose-47 - The verify line printed for the PATH cause is rocminfo alone, with no hipcc_
+
+- Given a simulated Linux machine with ROCm missing from PATH
+- When the user diagnoses that machine with a rocminfo not found symptom
+- Then the PATH cause prints a verify line that shows the GPU with rocminfo alone
+
+##### diagnose-windows-hip-sdk-advice-follows-the-inspection
+
+_diagnose-48 - On Windows the diagnosis lists the HIP SDK cause only when the inspection finds something that needs it_
+
+- Given a machine with an AMD GPU
+- When the user diagnoses this machine in machine-readable form, with no symptom
+- Then the diagnosis lists the HIP SDK cause only when the inspection finds something that needs it
+
+##### diagnose-model-gguf-is-estimated-from-its-header-not-judged
+
+_diagnose-49 - A GGUF outside the catalog is sized from its header and reported as an estimate, not a verdict_
+
+- Given a user asking about a small GGUF file on this machine
+- When the user asks the CLI whether that file would run at 2048 tokens with a q8_0 KV cache, in machine-readable form
+- Then the answer is an estimate under its own outcome, and the verdict stays undetermined
+- And the estimate sizes the file's weights and its KV cache at that context
+- And a machine that measured its GPU is told whether the estimate fits, and one that could not is told why
+
+##### diagnose-model-gguf-estimate-is-labelled-in-the-text-report
+
+_diagnose-50 - The text report labels a GGUF estimate as an estimate and never calls the file ready or blocked_
+
+- Given a user asking about a small GGUF file on this machine
+- When the user asks the CLI whether that file would run at 2048 tokens with a q8_0 KV cache, in human-readable form
+- Then the report is labelled an estimate, or undetermined with the figures, and is never ready or blocked
+
+##### diagnose-report-never-reaches-the-hub-for-a-model
+
+_diagnose-51 - A prepared problem report never asks the hub about a model_
+
+- Given a Hugging Face endpoint that records every request made to it
+- When the user asks the CLI to prepare a problem report that names a model on that endpoint
+- Then no request reached the endpoint
+- And the CLI says the model was ignored rather than assessed
+- When the user asks the CLI the same model question without preparing a report
+- Then the endpoint was asked about the model
+- And the CLI does not say the model was ignored
+
+##### diagnose-a-projector-named-exactly-is-answered-as-a-projector
+
+_diagnose-52 - Naming a model's multimodal projector says what it is and names the model_
+
+- Given a Hugging Face repository that holds a model and its multimodal projector
+- When the user asks the CLI whether the projector file would run, naming it exactly
+- Then the CLI says the file is a multimodal projector and names the model file instead
+- And the endpoint was asked only for the repository's file list
+
+##### diagnose-context-options-need-a-model
+
+_diagnose-53 - The context options are refused without a model to apply them to_
+
+- When the user asks the CLI for a context size or a KV cache type without naming a model
+- Then the CLI refuses each as a usage error that names --model
+
+##### diagnose-context-options-do-not-apply-to-a-curated-model
+
+_diagnose-54 - A curated model is told the context options do not apply to it_
+
+- When the user asks the CLI whether the smallest curated model would run at 8192 tokens, in machine-readable form
+- Then the answer says the context options do not apply to a curated recipe, and carries no estimate
+
+##### diagnose-a-missing-gguf-path-is-a-path-to-check
+
+_diagnose-55 - A GGUF path that does not exist is answered as a path to check, not a model to report_
+
+- When the user asks the CLI whether a GGUF file that does not exist would run, in machine-readable form
+- Then the answer says the file could not be opened and offers no upstream route
+- And the plan is to ask again about that path
+
+##### diagnose-a-bare-repository-with-a-context-size-asks-for-a-quantization
+
+_diagnose-56 - A bare repository with a context size is told to name a quantization, and nothing is fetched_
+
+- Given a Hugging Face endpoint that records every request made to it
+- When the user asks the CLI about a repository with no quantization at 8192 tokens, in machine-readable form
+- Then the answer says the reference names a repository and asks for a quantization
+- And no request reached the endpoint
+
+##### diagnose-a-quantization-that-matches-nothing-lists-every-gguf
+
+_diagnose-57 - A quantization that matches nothing lists the repository's files, projectors marked_
+
+- Given a Hugging Face repository that holds a model and its multimodal projector
+- When the user asks the CLI about a quantization the repository does not hold
+- Then the CLI says nothing matches and lists the model and the projector, marked as a projector
+
+##### diagnose-report-names-the-cli-version
+
+_diagnose-58 - A problem report names the CLI version that rocm version prints_
+
+- Given a simulated Linux machine whose only GPU is a released one
+- When the user asks the CLI what that machine's report would carry in machine-readable form
+- Then the report names the CLI version that `rocm version` leads with
+
+##### diagnose-a-piped-paste-is-diagnosed-as-pasted
+
+_diagnose-59 - A pasted error piped to the diagnosis is diagnosed the same as if it had been passed safely_
+
+- Given a pasted error containing quotes, a command substitution and a leading minus sign
+- When the user pipes it to the diagnosis instead of passing it as an argument
+- Then the diagnosis matches the same failure modes as the same text passed safely as an argument
+
+##### diagnose-a-paste-at-the-terminal-is-explained-and-diagnosed
+
+_diagnose-60 - Pasting the error at the terminal is explained, and the paste is diagnosed when the user ends it_
+
+- Given a pasted error containing quotes, a command substitution and a leading minus sign
+- When the user asks to paste the error at the terminal, pastes it and ends it as told
+- Then the CLI told the user how to end the paste
+- And the terminal shows the whole report the same text passed safely as an argument gets
+
+##### diagnose-an-unreadable-error-file-is-a-usage-error
+
+_diagnose-61 - An error file that cannot be read, or is not text, is refused as a usage error_
+
+- Given an error file that does not exist and one that is not text
+- When the user asks the CLI to diagnose the error in each file
+- Then each is refused as a usage error that names the file and says why
+- And nothing is diagnosed
+
+##### diagnose-json-says-which-causes-the-paste-contributed-to
+
+_diagnose-62 - A tool can tell which causes the pasted error contributed to_
+
+- Given a machine with a known misconfiguration in its environment
+- And a pasted error that describes a different failure
+- When the user asks for a diagnosis with that paste, in machine-readable form
+- Then the paste is reported as not contributing to the misconfiguration on the machine
+- And the paste is reported as contributing to the cause it describes
+
+##### diagnose-text-marks-causes-the-paste-did-not-contribute-to
+
+_diagnose-63 - The human-readable diagnosis marks a cause the pasted error did not contribute to_
+
+- Given a machine with a known misconfiguration in its environment
+- And a pasted error that describes a different failure
+- When the user asks for a diagnosis with that paste
+- Then the misconfiguration on the machine is marked as found from the host alone
+- And the cause the pasted error describes carries no such mark
+
+##### diagnose-without-a-paste-credits-no-cause-to-one
+
+_diagnose-64 - Without a pasted error no cause is credited to one, and none is marked_
+
+- Given a machine with a known misconfiguration in its environment
+- When the user asks for a diagnosis without pasting an error, in machine-readable form
+- Then every listed cause is reported as not contributed to by a paste
+- When the user asks for a diagnosis without pasting an error
+- Then no listed cause is marked as found from the host alone
+
+##### diagnose-render-group-verify-line-shows-who-owns-the-gpu-device
+
+_diagnose-65 - The verify line printed for the render-group fix shows who owns the GPU compute device_
+
+- Given a user who has chosen the fix for a missing render group
+- When the user previews that fix without applying it
+- Then the printed verify line checks the user belongs to the group that owns the GPU compute device, and shows that group
+
+##### diagnose-wheel-mismatch-fix-names-the-release-it-compares
+
+_diagnose-66 - The fix for a mismatched framework wheel names the part of the version it compares_
+
+- Given a user who has chosen the fix for a framework wheel built for another ROCm release
+- When the user previews that fix without applying it
+- Then the printed title names the X.Y release, not the major version
+
+##### diagnose-wheel-mismatch-cause-names-the-release-it-compares
+
+_diagnose-67 - Diagnosing a failed load of the ROCm runtime library names the release the framework and the system must share_
+
+- When the user diagnoses this machine with a ROCm runtime library load failure
+- Then the wheel mismatch cause and its plan name the X.Y release, not the major version
+
+##### diagnose-fix-command-timeout-says-change-may-be-partial
+
+_diagnose-68 - A fix whose helper command never finishes says the change may be partial and how to check it_
+
+- Given a user who has approved a fix whose helper command never finishes
+- When the user asks the CLI to apply the approved fix
+- Then the CLI reports on stderr, with exit code 4, that the helper was stopped after a minute, how to check the change and which fix to re-run
+- And the CLI claims neither that the change was made nor that nothing changed
+- And the helper was asked to add the user to the render and video groups
+
+##### diagnose-fix-override-aborts-on-unreadable-user-scope
+
+_diagnose-69 - Clearing the GPU override stops when the saved value cannot be read, instead of calling it gone_
+
+- Given a Windows host where PowerShell cannot be found
+- And a user who has chosen the fix for the GPU override
+- When the user asks the CLI to apply the approved fix
+- Then the CLI stops with exit code 4, saying it could not read the saved override and that nothing was changed
+- And the CLI does not report the override as already gone
+
+##### diagnose-fix-igpu-aborts-on-unreadable-user-scope
+
+_diagnose-70 - A dry run of the discrete-GPU pin that cannot read the saved device setting stops with exit code 4 and previews no change_
+
+- Given a Windows host where PowerShell cannot be found
+- And a user who has chosen the fix that hides the integrated GPU
+- When the user previews that fix for the second GPU
+- Then the CLI stops with exit code 4, saying it could not read the saved device setting and that nothing was changed
+- And the fix's catalog entry is printed, but not the device setting it would save
+
 #### Download-progress spinner under a real terminal
 
 ##### download-progress-linux-tarball-install-shows-live-progress
 
 _download-progress-01 - The tarball download spinner renders progress and clears on completion_
 
-- Given a paced canonical release tarball fixture
-- When the user installs the tarball SDK for family gfx120X-all under a real terminal
+- Given a paced next-layout release tarball fixture
+- When the user installs the tarball SDK for arch gfx1200 under a real terminal
 - Then the terminal shows an intermediate download progress frame
 - And the terminal shows the archive being extracted
 - And the tarball install exits cleanly
@@ -1702,6 +2737,29 @@ _driver-install-05 - On Windows approving the driver install still changes nothi
 - When the user approves the driver install on this Windows host
 - Then the CLI says that no driver is installed or changed
 - And no driver command is shown or run, and no installer state is written
+
+##### driver-install-bare-metal-host-plan
+
+_driver-install-06 - Previewing the driver install on a real bare-metal host plans release-appropriate driver setup_
+
+- When the user previews driver installation on this host
+- Then the driver plan matches this host's actual Ubuntu release
+
+##### driver-install-invalid-version-override-refused
+
+_driver-install-07 - An invalid ROCM_CLI_AMDGPU_DRIVER_VERSION override refuses the plan_
+
+- When the user previews driver installation with an invalid version override
+- Then the driver plan refuses the invalid version override and plans no commands
+
+##### driver-install-retired-version-variable-refused
+
+_driver-install-08 - A retired version pin variable refuses the plan until the advised variable replaces it_
+
+- When the user previews driver installation with a retired version pin variable
+- Then the driver plan refuses the retired variable and plans no commands
+- And setting the advised variable instead clears the refusal
+- And approving the install with the retired variable still set fails and installs nothing
 
 #### Engine shell
 
@@ -1880,6 +2938,7 @@ _examine-20 - The inspection names a distribution whose release file uses single
 - Given a machine whose release file quotes every value in single quotes
 - When the user inspects that machine in machine-readable form
 - Then the inspection reports the distribution "rhel" version "9.4" named "Red Hat Enterprise Linux 9.4 (Plow)"
+- And the inspection reports the distribution family "fedora"
 - And the inspection reports no trouble reading the release file
 
 ##### examine-reads-last-os-release-assignment
@@ -1957,6 +3016,356 @@ _examine-29 - On Windows the inspection reports the display driver and judges it
 - When the user inspects the system both for reading and for scripting
 - Then the inspection reports the display driver's version and date as the machine-readable form does
 - And the inspection calls the driver old only when its date is before 27 July 2023
+
+##### examine-reports-a-current-install-method-name
+
+_examine-30 - System inspection reports a current install-method name, not the retired amdgpu-install naming_
+
+- Given a machine with a ROCm install that was not set up by the CLI
+- When the user inspects the system in machine-readable form
+- Then the inspection reports a current install-method name
+
+##### examine-telemetry-declines-an-unopenable-kfd-device
+
+_examine-31 - An unopenable KFD device stops amd-smi being launched at all_
+
+- Given the KFD device cannot be opened
+- When the daemon gathers a bridge snapshot
+- Then the snapshot says amd-smi was never launched and names the device
+
+##### examine-rocdxg-ready-from-ld-library-path
+
+_examine-32 - The inspection reports ROCDXG ready when the loader reaches it through LD_LIBRARY_PATH_
+
+- Given a WSL machine whose ROCDXG library is on LD_LIBRARY_PATH but not in the linker cache
+- When the user inspects that machine in machine-readable form
+- Then the inspection reports the ROCDXG driver status "wsl_rocdxg_ready"
+- And the inspection reports the ROCDXG library as on LD_LIBRARY_PATH and not in the linker cache
+- And the inspection's driver detail does not send the user to register the library with ldconfig
+
+##### examine-rocdxg-missing-without-loader-path
+
+_examine-33 - The inspection reports ROCDXG missing when neither the linker cache nor LD_LIBRARY_PATH reaches it_
+
+- Given a WSL machine whose ROCDXG library is in neither the linker cache nor LD_LIBRARY_PATH
+- When the user inspects that machine in machine-readable form
+- Then the inspection reports the ROCDXG driver status "wsl_rocdxg_missing"
+- And the inspection reports the ROCDXG library as in neither the linker cache nor LD_LIBRARY_PATH
+- And the inspection's driver detail says the library is missing from the linker cache
+
+##### examine-rocdxg-ready-beside-runtime
+
+_examine-34 - The inspection reports ROCDXG ready when the library sits beside the runtime that opens it_
+
+- Given a WSL machine whose ROCDXG library sits beside the ROCm runtime but is in neither the linker cache nor LD_LIBRARY_PATH
+- When the user inspects that machine in machine-readable form
+- Then the inspection reports the ROCDXG driver status "wsl_rocdxg_ready"
+- And the inspection reports the ROCDXG library as beside the runtime and in neither the linker cache nor LD_LIBRARY_PATH
+- And the inspection's driver detail does not send the user to register the library with ldconfig
+
+##### examine-rocminfo-on-path-is-found-by-both-reports
+
+_examine-35 - Both reports find a rocminfo that sits in a PATH directory_
+
+- Given a WSL machine whose rocminfo is in a PATH directory
+- When the user inspects that machine in machine-readable form
+- Then both reports say rocminfo is installed
+
+##### examine-rocminfo-in-working-directory-is-not-installed
+
+_examine-36 - Neither report reads an empty PATH entry as the working directory_
+
+- Given a WSL machine whose only rocminfo is in the directory the command runs from, with an empty entry on PATH
+- When the user inspects that machine in machine-readable form
+- Then both reports say rocminfo is not installed
+
+##### examine-rocminfo-on-a-path-that-is-not-unicode-is-found
+
+_examine-37 - Both reports search a PATH that is not valid Unicode_
+
+- Given a WSL machine whose rocminfo sits in a PATH directory with a name that is not valid Unicode
+- When the user inspects that machine in machine-readable form
+- Then both reports say rocminfo is installed
+
+##### examine-rocminfo-in-working-directory-named-on-path-is-found
+
+_examine-38 - Both reports find a rocminfo in the working directory when PATH names it_
+
+- Given a WSL machine whose only rocminfo is in the directory the command runs from, with that directory named on PATH
+- When the user inspects that machine in machine-readable form
+- Then both reports say rocminfo is installed
+
+##### examine-reports-kfd-built-into-the-kernel
+
+_examine-39 - The inspection reports kfd on a machine whose module list has no amdkfd_
+
+- Given a machine whose kernel exposes kfd but lists no amdkfd module
+- When the user inspects that machine in machine-readable form
+- Then the inspection reports kfd as loaded
+
+##### examine-reports-kfd-absent-without-kfd-interfaces
+
+_examine-40 - The inspection reports kfd as not loaded on a machine without it_
+
+- Given a machine whose kernel has no kfd and lists no amdkfd module
+- When the user inspects that machine in machine-readable form
+- Then the inspection reports kfd as not loaded
+
+##### examine-reports-amdgpu-built-into-the-kernel
+
+_examine-41 - A built-in amdgpu is reported as loaded and diagnose finds no driver fault_
+
+- Given a machine whose kernel has amdgpu built in and lists no amdgpu module
+- When the user inspects and diagnoses that machine
+- Then the inspection reports amdgpu as loaded
+- And the diagnosis cites no missing amdgpu module, DKMS failure or Secure Boot evidence
+
+##### examine-reports-drivers-from-kfd-without-a-module-list
+
+_examine-42 - The inspection reports kfd and amdgpu from the kernel's kfd node when no module list can be read_
+
+- Given a machine whose kernel exposes kfd but whose module list cannot be read
+- When the user inspects that machine in machine-readable form
+- Then the inspection reports kfd as loaded
+- And the inspection reports amdgpu as loaded
+
+##### examine-reports-one-kernel-release-in-both-forms
+
+_examine-43 - The summary and the examination report the same kernel release_
+
+- Given a machine whose uname reports a kernel release
+- When the user inspects that machine in machine-readable form
+- Then the summary and the examination report that kernel release
+- And that run asked uname for the kernel release once
+
+##### examine-reports-no-kernel-release-from-a-failing-uname
+
+_examine-44 - Neither report keeps a kernel release from a uname that failed_
+
+- Given a machine whose uname prints a kernel release and then fails
+- When the user inspects that machine in machine-readable form
+- Then neither the summary nor the examination reports a kernel release, and neither calls it a failure
+
+##### examine-reports-one-cpu-in-both-forms
+
+_examine-45 - The summary and the examination report the same CPU model and its vendor_
+
+- Given a machine that is not WSL whose cpuinfo names an AMD CPU with repeated spaces in its model
+- When the user inspects that machine in machine-readable form
+- Then the summary and the examination report that CPU model, and the examination reports its vendor as amd
+
+##### examine-reports-a-hardware-line-cpu-in-both-forms
+
+_examine-46 - Both reports name a CPU that cpuinfo gives only as Hardware_
+
+- Given a machine that is not WSL whose cpuinfo has a Hardware line and no model name
+- When the user inspects that machine in machine-readable form
+- Then the summary and the examination report that CPU model, and the examination reports its vendor as unknown
+
+##### examine-reports-no-cpu-model-on-wsl-where-the-summary-has-one
+
+_examine-47 - On WSL the summary reports the CPU and the examination does not_
+
+- Given a WSL machine whose cpuinfo names an AMD CPU
+- When the user inspects that machine in machine-readable form
+- Then the summary reports that CPU model, and the examination reports no CPU model and an unknown vendor
+
+##### examine-lspci-leaving-a-background-process-does-not-hold-up-the-inspection
+
+_examine-48 - A PCI listing tool that leaves a background process behind does not hold up the inspection_
+
+- Given a machine whose lspci prints a GPU and leaves a background process holding its output open
+- When the user inspects that machine in machine-readable form and the time it takes is measured
+- Then the inspection finishes long before the background process does
+- And the inspection lists the GPU that lspci printed
+
+##### examine-lists-a-runtime-librocdxg-its-runtime-does-not-load
+
+_examine-49 - The inspection lists a managed runtime's librocdxg that its own runtime does not load_
+
+- Given a WSL machine with a managed runtime that ships only a versioned librocdxg
+- When the user inspects that machine in machine-readable form
+- Then the inspection reports the ROCDXG driver status "wsl_rocdxg_ready"
+- And the inspection lists that runtime's librocdxg as one its own runtime does not load
+
+##### examine-lists-no-runtime-librocdxg-when-the-runtime-loads-its-own
+
+_examine-50 - The inspection lists nothing when the runtime has librocdxg.so beside its own copy_
+
+- Given a WSL machine with a managed runtime that has librocdxg.so beside its own copy
+- When the user inspects that machine in machine-readable form
+- Then the inspection lists no runtime librocdxg that its own runtime does not load
+
+##### examine-runtime-librocdxg-advice-clears-the-finding
+
+_examine-51 - Running the command the inspection advises clears the runtime librocdxg finding_
+
+- Given a WSL machine with a managed runtime that ships only a versioned librocdxg
+- When the user runs the command the inspection advises for that runtime's librocdxg and inspects again
+- Then the inspection lists no runtime librocdxg that its own runtime does not load
+
+##### examine-lists-no-runtime-librocdxg-off-wsl
+
+_examine-52 - The inspection lists no runtime librocdxg on a machine that is not WSL_
+
+- Given a machine that is not WSL with a managed runtime that ships only a versioned librocdxg
+- When the user inspects that machine in machine-readable form
+- Then the inspection lists no runtime librocdxg that its own runtime does not load
+
+##### examine-lists-a-dangling-runtime-librocdxg-link-and-the-advice-clears-it
+
+_examine-53 - A dangling librocdxg.so link is listed and the advised command replaces it_
+
+- Given a WSL machine with a managed runtime whose librocdxg.so is a link to a missing file
+- When the user inspects that machine in machine-readable form
+- Then the inspection lists that runtime's librocdxg as one its own runtime does not load
+- When the user runs the command the inspection advises for that runtime's librocdxg and inspects again
+- Then the inspection lists no runtime librocdxg that its own runtime does not load
+
+##### examine-reports-where-the-active-runtime-came-from
+
+_examine-54 - Examining the system says where the active runtime came from_
+
+- Given the active runtime is a nightly runtime installed for one exact GPU
+- When the user inspects the system
+- Then the runtime state names the channel, package source, source layout and exact GPU target that runtime was installed from
+
+#### How the daemon and an engine read each other over stdio
+
+##### engine-ipc-reads-an-answer-printed-before-a-failing-exit
+
+_engine-ipc-01 - An engine that answers the stop and then exits non-zero is read as having answered it_
+
+- Given a managed server whose recorded process is running
+- And the engine answers the stop request and then exits with a failing status
+- When the standalone daemon's stop_server tool stops that server
+- Then the engine received one stop request for that server over stdio
+- And the tool reports the engine's answer to the stop, not the status it exited with
+- And the recorded process is no longer running
+- And the server's record reads stopped and names no process
+- And the server's endpoint key file is gone
+
+##### engine-ipc-reports-an-unreadable-answer-with-the-engines-stderr
+
+_engine-ipc-02 - An engine that prints something unreadable and fails reports its stderr, and the stop still completes_
+
+- Given a managed server whose recorded process is running
+- And the engine prints something that is not an answer, complains on stderr and exits with a failing status
+- When the standalone daemon's stop_server tool stops that server
+- Then the engine received one stop request for that server over stdio
+- And the tool reports the stop request failed, with the engine's exit status and stderr
+- And the tool still reports the server stopped
+- And the recorded process is no longer running
+- And the server's record reads stopped and names no process
+- And the server's endpoint key file is gone
+
+##### engine-ipc-refuses-an-answer-in-a-protocol-it-cannot-use
+
+_engine-ipc-03 - An engine's answer in an engine protocol this release cannot use is refused, and the stop still completes_
+
+- Given a managed server whose recorded process is running
+- And the engine answers the stop request in an engine protocol this release cannot use
+- When the standalone daemon's stop_server tool stops that server
+- Then the engine received one stop request for that server over stdio
+- And the tool reports the engine's answer refused, naming the engine's protocol and this release's
+- And the tool still reports the server stopped
+- And the recorded process is no longer running
+- And the server's record reads stopped and names no process
+- And the server's endpoint key file is gone
+
+##### engine-ipc-refuses-an-answer-with-other-output-on-stdout
+
+_engine-ipc-04 - An engine's answer with a log line before it on stdout is refused, and the stop still completes_
+
+- Given a managed server whose recorded process is running
+- And the engine writes a log line on stdout before its answer to the stop request
+- When the standalone daemon's stop_server tool stops that server
+- Then the engine received one stop request for that server over stdio
+- And the tool reports the engine's answer refused for the log line the engine wrote before it
+- And the tool still reports the server stopped
+- And the recorded process is no longer running
+- And the server's record reads stopped and names no process
+- And the server's endpoint key file is gone
+
+##### engine-ipc-reads-an-answer-in-its-own-protocol
+
+_engine-ipc-05 - An engine that answers in this release's engine protocol is read as having answered_
+
+- Given a managed server whose recorded process is running
+- And the engine answers the stop request in this release's engine protocol
+- When the standalone daemon's stop_server tool stops that server
+- Then the engine received one stop request for that server over stdio
+- And the tool reports the engine's answer to the stop
+- And the recorded process is no longer running
+- And the server's record reads stopped and names no process
+- And the server's endpoint key file is gone
+
+##### engine-ipc-reads-an-answer-in-a-newer-compatible-protocol
+
+_engine-ipc-06 - An engine that answers in a newer engine protocol that only adds to this release's is read as having answered_
+
+- Given a managed server whose recorded process is running
+- And the engine answers the stop request in a newer engine protocol that only adds to this release's
+- When the standalone daemon's stop_server tool stops that server
+- Then the engine received one stop request for that server over stdio
+- And the tool reports the engine's answer to the stop
+- And the recorded process is no longer running
+- And the server's record reads stopped and names no process
+- And the server's endpoint key file is gone
+
+##### engine-ipc-reads-an-answer-that-names-no-protocol
+
+_engine-ipc-07 - An engine that names no engine protocol, as one from before the field, is read as having answered_
+
+- Given a managed server whose recorded process is running
+- And the engine answers the stop request in no named engine protocol
+- When the standalone daemon's stop_server tool stops that server
+- Then the engine received one stop request for that server over stdio
+- And the tool reports the engine's answer to the stop
+- And the recorded process is no longer running
+- And the server's record reads stopped and names no process
+- And the server's endpoint key file is gone
+
+##### engine-ipc-engine-refuses-a-request-in-a-protocol-it-cannot-serve
+
+_engine-ipc-08 - An engine asked to stop a server in an engine protocol it cannot serve refuses, and leaves the server running_
+
+- Given an engine server whose process the vllm engine recorded is running
+- When the vllm engine is asked over stdio to stop that server, in an engine protocol it cannot serve
+- Then the engine answers that it cannot serve that engine protocol, naming its own and the request's
+- And the engine server's process is still running
+- And the vllm engine's record of that server still names its process
+
+##### engine-ipc-engine-refuses-an-unknown-method-in-a-protocol-it-cannot-serve
+
+_engine-ipc-09 - An engine sent a method it does not have, in an engine protocol it cannot serve, refuses it for the protocol_
+
+- When the vllm engine is sent over stdio a request for a method it does not have, in an engine protocol it cannot serve
+- Then the engine answers that it cannot serve that engine protocol, naming its own and the request's
+
+##### engine-ipc-engine-refuses-a-version-that-is-not-text
+
+_engine-ipc-10 - An engine asked to stop a server with a protocol version that is not text refuses, and leaves the server running_
+
+- Given an engine server whose process the vllm engine recorded is running
+- When the vllm engine is sent over stdio a stop request for that server whose protocol version is not text
+- Then the engine answers that it cannot read the request's protocol version
+- And the engine server's process is still running
+- And the vllm engine's record of that server still names its process
+
+##### engine-ipc-engine-answers-an-unknown-method
+
+_engine-ipc-11 - An engine sent a method it does not have, in its own engine protocol, says it has no such method_
+
+- When the vllm engine is sent over stdio a request for a method it does not have, in its own engine protocol
+- Then the engine answers that it has no such method
+
+##### engine-ipc-engine-answers-input-that-is-not-a-request
+
+_engine-ipc-12 - An engine sent something that is not a request says so in an answer_
+
+- When the vllm engine is sent over stdio something that is not a request
+- Then the engine answers that what it was sent is not a request
 
 #### Interactive dashboard
 
@@ -2038,7 +3447,13 @@ _dash-07 - A managed model is visible in the dashboard_
 - When the user opens the dashboard
 - And the user opens the Observe view
 - Then the managed model is displayed
-- When the user quits the dashboard
+- When the user opens the managed services overlay
+- Then the Services overlay lists the managed model with its port
+- When the user asks to stop the listed service
+- Then a stop approval prompt names the managed model and its port
+- When the user declines the approval prompt
+- And the user closes the managed services overlay
+- And the user quits the dashboard
 - Then the dashboard exits successfully
 
 ##### dash-gen-tps-held-after-scrape-failure
@@ -2444,9 +3859,21 @@ _dash-36 - Adopting a folder whose own path contains a space quotes it in the ap
 - And the user quits the dashboard
 - Then the dashboard exits successfully
 
+##### dash-reports-no-gpu-telemetry
+
+_dash-37 - The hero shows placeholders, not fake zeros, when no GPU is detected_
+
+- Given a machine with no GPU
+- When the user opens the dashboard
+- Then the dashboard home view is displayed
+- And the hero reports no GPU telemetry available
+- And the hero reports no generation throughput
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+
 ##### dash-doctor-report-is-reviewed-before-sending
 
-_dash-37 - A user reviews a Doctor report in the dashboard before anything is sent_
+_dash-38 - A user reviews a Doctor report in the dashboard before anything is sent_
 
 - When the user opens the dashboard with demo data
 - And the user opens the Observe view
@@ -2457,6 +3884,348 @@ _dash-37 - A user reviews a Doctor report in the dashboard before anything is se
 - Then the dashboard offers to send a report only if the CLI prepared one
 - When the user asks to review the report for sending
 - Then the review says the mail carries the user's own address before showing the report
+- When the user declines the send
+- And the user closes the Diagnose screen
+- And the user quits the dashboard
+- Then the dashboard exits successfully
+
+##### dash-warning-badge-opens-the-warning
+
+_dash-39 - A user reads the warning behind the header badge_
+
+- When the user opens the dashboard replaying a recording that reports a warning
+- Then the header shows that one warning is reported
+- When the user opens the warnings
+- Then the warning text is displayed
+- And the backdrop behind the popup is dimmed
+- When the user presses Escape
+- Then the warning text is no longer displayed
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+
+##### dash-services-status-colored-by-state
+
+_dash-40 - The Services manager colors each service's status by its state_
+
+- When the user opens the dashboard replaying a recording with running, starting, stopped and failed services
+- And the user opens the Observe view
+- And the user opens the services manager
+- Then the services manager is displayed
+- And each service's status is colored by its state
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+
+##### dash-home-lists-starting-service
+
+_dash-41 - Home counts a still-loading model as running and shows its stage_
+
+- Given a managed model is still loading
+- When the user opens the dashboard
+- Then the Home view counts the managed model as running and shows it as loading
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+
+##### dash-instance-detail-recent-throughput
+
+_dash-42 - Instance detail lists recent throughput samples for a serving model_
+
+- Given a managed model exposes scripted serving metrics
+- When the user opens the dashboard
+- And the user opens the Observe view
+- Then positive generation throughput is displayed for the managed model
+- When the user opens instance detail
+- Then instance details are displayed
+- And the instance detail lists recent throughput samples
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+
+##### dash-managed-model-survives-unreadable-registry
+
+_dash-43 - A managed model stays on screen while its registry cannot be read_
+
+- Given a running managed model is available locally
+- When the user opens the dashboard
+- And the user opens the Observe view
+- Then the managed model is displayed
+- When the managed-service registry becomes unreadable
+- Then the header warns that the registry is not being read
+- And the managed model stays displayed
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+
+##### dash-new-model-appears-beside-unreadable-record
+
+_dash-44 - A newly served model appears while another record in the registry cannot be read_
+
+- Given a running managed model is available locally
+- When the user opens the dashboard
+- And the user opens the Observe view
+- Then the managed model is displayed
+- When the managed-service registry becomes unreadable
+- And another managed model is served
+- Then the other managed model is displayed
+- And the managed model stays displayed
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+
+##### dash-serve-wizard-opens-collapsed
+
+_dash-45 - Opening the serve wizard shows only the model, Advanced settings, and Launch_
+
+- When the user opens the dashboard with demo data
+- And the user opens the Observe view
+- And the user opens the serve wizard
+- Then the serve wizard shows only the model, Advanced settings, and Launch
+- When the user presses Escape
+- Then the serve wizard is closed
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+
+##### dash-serve-wizard-escape-cancels-edit-without-closing
+
+_dash-46 - Escape cancels an in-progress host edit without closing the serve wizard_
+
+- When the user opens the dashboard with demo data
+- And the user opens the Observe view
+- And the user opens the serve wizard
+- And the user expands the serve wizard's Advanced settings
+- And the user starts editing the serve wizard's Host field
+- And the user types "nope" into the serve wizard
+- And the user presses Escape
+- Then the serve wizard is still open with the host unchanged
+- When the user presses Escape
+- Then the serve wizard is closed
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+
+##### dash-serve-wizard-automatic-form-stages-bare-serve
+
+_dash-47 - An automatic serve form stages a bare serve command with an automatic port_
+
+- When the user opens the dashboard with demo data
+- And the user opens the Observe view
+- And the user opens the serve wizard
+- And the user types "demo-model" into the serve wizard
+- And the user presses Down 2 times in the serve wizard
+- And the user presses Enter in the serve wizard
+- Then the serve wizard asks to approve "serve demo-model" with an automatic port
+- When the user presses Escape
+- Then the serve wizard approval closes and the wizard stays open
+- When the user presses Escape
+- Then the serve wizard is closed
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+
+##### dash-serve-wizard-refuses-custom-host-with-automatic-port
+
+_dash-48 - A custom host with an automatic port is refused in the form_
+
+- When the user opens the dashboard with demo data
+- And the user opens the Observe view
+- And the user opens the serve wizard
+- And the user types "demo-model" into the serve wizard
+- And the user presses Down 1 times in the serve wizard
+- And the user presses Enter in the serve wizard
+- And the user presses Down 3 times in the serve wizard
+- And the user presses Enter in the serve wizard
+- And the user types "localhost" into the serve wizard
+- And the user presses Enter in the serve wizard
+- And the user presses Down 3 times in the serve wizard
+- And the user presses Enter in the serve wizard
+- Then the serve wizard refuses to launch and says "set Port to Custom"
+- When the user presses Escape
+- Then the serve wizard is closed
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+
+##### dash-serve-wizard-refuses-public-host
+
+_dash-49 - A public host is refused in the form with the CLI pointer_
+
+- When the user opens the dashboard with demo data
+- And the user opens the Observe view
+- And the user opens the serve wizard
+- And the user types "demo-model" into the serve wizard
+- And the user presses Down 1 times in the serve wizard
+- And the user presses Enter in the serve wizard
+- And the user presses Down 3 times in the serve wizard
+- And the user presses Enter in the serve wizard
+- And the user types "0.0.0.0" into the serve wizard
+- And the user presses Enter in the serve wizard
+- And the user presses Down 3 times in the serve wizard
+- And the user presses Enter in the serve wizard
+- Then the serve wizard refuses to launch and says "Dash serves on loopback only"
+- When the user presses Escape
+- Then the serve wizard is closed
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+
+##### dash-idle-cpu-graph-is-continuous
+
+_dash-50 - The CPU graph stays a line when the host is idle_
+
+- When the user opens the dashboard replaying an idle host
+- When the user opens the Observe view
+- Then the CPU graph is drawn as a continuous line
+- And the CPU box reports the host's core count
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+
+##### dash-cpu-boxes-side-by-side
+
+_dash-51 - A modest core count puts the CPU graph beside the per-core strip_
+
+- When the user opens the dashboard replaying an idle 16-core host
+- When the user opens the Observe view
+- Then the CPU graph and the per-core strip sit side by side
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+
+##### dash-lemonade-managed-inference-journey
+
+_dash-52 - A real managed Lemonade GPU model responds to inference and appears in the dashboard_
+
+- Given a managed runtime is active
+- And the dashboard watches only managed services
+- And a GGUF model is being served on lemonade
+- Then the model responds to inference requests
+- When the user opens the dashboard
+- And the user opens the Observe view
+- Then the real managed Lemonade model is displayed
+- When the user opens instance detail
+- Then the managed model's instance detail shows it ready on the port it was served on
+- When the user closes instance detail
+- And the user selects engine status in the Serving view
+- Then Lemonade is shown as a managed runtime installation
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+- And the model responds to inference requests
+
+##### dash-lemonade-external-protocol-discovery
+
+_dash-53 - External Lemonade protocol discovery displays every loaded model without adopting the service_
+
+- Given an external Lemonade server has two models loaded
+- When the user opens the dashboard
+- And the user opens the Observe view
+- Then both loaded models are displayed with throughput shown as unknown
+- When the user opens the managed services overlay
+- Then the Services overlay has no managed servers
+- When the user attempts to stop and restart the external models
+- Then the Services overlay closes without an approval prompt or job
+- And both loaded models are still displayed
+- And the external server received no lifecycle request and no managed record exists
+- When the user selects engine status in the Serving view
+- Then Lemonade is shown as externally running without a managed installation
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+- And the external server received no lifecycle request and no managed record exists
+
+##### dash-lemonade-external-protocol-transitions
+
+_dash-54 - External Lemonade protocol models disappear on unload, return on reload, and disappear again when the server stops responding_
+
+- Given an external Lemonade server has two models loaded
+- When the user opens the dashboard
+- And the user opens the Observe view
+- Then both loaded models are displayed with throughput shown as unknown
+- When the external Lemonade server unloads its second model
+- Then only the first model is displayed, with its throughput
+- When the external Lemonade server unloads every model
+- Then no loaded model is displayed and none are reported as discovered
+- When the external Lemonade server loads both models again
+- Then both loaded models are displayed with throughput shown as unknown
+- And the external server received no lifecycle request and no managed record exists
+- When the external Lemonade server stops responding
+- Then no loaded model is displayed and none are reported as discovered
+- When the user selects engine status in the Serving view
+- Then Lemonade returns to the managed installation status without external availability
+- When the user quits the dashboard
+- Then the dashboard exits successfully
+
+#### Lemonade installs on disk
+
+##### lemonade-installs-refused-without-space
+
+_lemonade-installs-01 - A Lemonade install the drive cannot hold is refused before downloading_
+
+- Given the drive for a new Lemonade install cannot hold even Lemonade itself
+- When the user installs the Lemonade engine
+- Then the Lemonade install is refused before anything is downloaded
+- And the user is told what the Lemonade install needs and where it would go
+
+##### lemonade-installs-serve-refused-without-space
+
+_lemonade-installs-02 - Serving with Lemonade on a drive that cannot hold it is refused before downloading_
+
+- Given the drive for a new Lemonade install cannot hold even Lemonade itself
+- When the user serves a model with Lemonade
+- Then the Lemonade install is refused before anything is downloaded
+- And the user is told what the Lemonade install needs and where it would go
+
+##### lemonade-installs-storage-lists-both-copies
+
+_lemonade-installs-03 - The disk report lists both Lemonade copies and flags the unused one_
+
+- Given Lemonade was installed in the data folder and again inside a ROCm install
+- When the user asks what ROCm CLI is keeping on disk
+- Then the report lists both Lemonade installs with their sizes
+- And the report flags the data folder's Lemonade install as unused
+
+##### lemonade-installs-runtime-uninstall-clears-record
+
+_lemonade-installs-04 - Removing the ROCm install that held Lemonade clears its install record_
+
+- Given Lemonade was installed in the data folder and again inside a ROCm install
+- When the user uninstalls the ROCm install holding Lemonade
+- Then the CLI says Lemonade's install was removed with that ROCm install
+- And Lemonade is no longer recorded as installed
+
+##### lemonade-installs-dangling-record-keeps-the-survivor
+
+_lemonade-installs-05 - A record naming a folder with no install does not make the surviving copy reclaimable_
+
+- Given the ROCm install that held Lemonade is gone and only the data folder's copy is left
+- When the user asks what ROCm CLI is keeping on disk
+- Then the report does not call the surviving Lemonade copy unused or reclaimable
+
+##### lemonade-installs-read-only-runtime-keeps-its-copy
+
+_lemonade-installs-06 - Uninstalling a read-only ROCm install leaves its Lemonade copy, and the report says so_
+
+- Given a read-only ROCm install holds a Lemonade copy
+- When the user asks what ROCm CLI is keeping on disk
+- Then the report does not say that copy is removed with its ROCm install
+- When the user uninstalls the ROCm install holding Lemonade
+- Then that Lemonade copy is still on disk
+
+##### lemonade-installs-refused-on-too-old-host-libraries
+
+_lemonade-installs-07 - A Lemonade install on a host with too old a glibc and no OpenSSL 3 is refused before downloading_
+
+- Given this host's glibc is older than the pinned Lemonade server needs and it has no OpenSSL 3
+- When the user installs the Lemonade engine
+- Then the Lemonade install is refused for the host's libraries before anything is downloaded
+
+##### lemonade-installs-host-library-check-opt-out
+
+_lemonade-installs-08 - Turning the host-library check off lets a Lemonade install go ahead with a warning_
+
+- Given this host's glibc is older than the pinned Lemonade server needs and it has no OpenSSL 3
+- And the user has turned off the Lemonade host-library check
+- And the drive for a new Lemonade install cannot hold even Lemonade itself
+- When the user installs the Lemonade engine
+- Then the user is warned that the host's libraries are too old and the install went ahead
+- And the Lemonade install is refused before anything is downloaded
+
+##### lemonade-installs-refused-on-too-old-host-libraries-when-installed
+
+_lemonade-installs-09 - Re-running a Lemonade install on a host too old for it leaves the installed copy as it is_
+
+- Given this host's glibc is older than the pinned Lemonade server needs and it has no OpenSSL 3
+- And the pinned Lemonade is already installed in the data folder
+- When the user installs the Lemonade engine
+- Then the Lemonade install is refused for the host's libraries and the installed copy is left as it is
 
 #### Local server record cleanup
 
@@ -2465,9 +4234,12 @@ _dash-37 - A user reviews a Doctor report in the dashboard before anything is se
 _service-cleanup-01 - Removing a stopped record deletes every file it owns_
 
 - Given a local server record that is no longer running
+- And an interrupted save left a second copy of that server's API key
 - When the user removes that local server record
 - Then the CLI names the log file before deleting it
 - And every file belonging to that record is gone
+- And the second copy of that server's API key is gone
+- And the CLI counts that copy among the files it removed
 - And the shared launch lock is still there
 - And the record no longer appears in the full list
 
@@ -2485,13 +4257,18 @@ _service-cleanup-02 - Removing a running local server is refused_
 _service-cleanup-03 - Pruning previews first, then sweeps leftover engine state_
 
 - Given a local server record that is no longer running
+- And an interrupted save left a second copy of that server's API key
 - And an engine state file whose local server record was deleted by hand
+- And an interrupted save left a copy of the API key of the record deleted by hand
 - When the user previews a prune of every record that is not running
 - Then the preview lists the record and the leftover file
+- And the preview lists the leftover copy of the API key
 - And every file belonging to that record is still there
 - When the user prunes every record that is not running
 - Then every file belonging to that record is gone
+- And the second copy of that server's API key is gone
 - And the leftover engine state file is gone
+- And the leftover copy of the API key is gone
 
 ##### service-cleanup-any-age-takes-what-the-default-kept
 
@@ -2585,6 +4362,149 @@ _logs-03 - Asking for a service and a search term at once is refused_
 - When the user asks for one service's logs and a search term together
 - Then the CLI refuses and explains only one may be used
 
+##### logs-follow-stopped-service-returns
+
+_logs-04 - Following a stopped server's logs prints them and returns_
+
+- Given a stopped local server whose log shows a download at 43 percent
+- When the user follows that server's logs
+- Then the CLI prints the download line, says it is not following, and exits
+
+##### logs-follow-requires-service
+
+_logs-05 - Following without naming a server is refused_
+
+- When the user asks to follow logs without naming a service
+- Then the CLI refuses because --follow needs --service
+
+##### logs-services-follow-stopped-service-returns
+
+_logs-06 - Following a stopped server's logs through the services command returns_
+
+- Given a stopped local server whose log shows a download at 43 percent
+- When the user follows that server's logs with rocm services logs -f
+- Then the CLI prints the download line, says it is not following, and exits
+
+##### logs-follow-failed-service-exits-nonzero
+
+_logs-07 - Following a failed server's logs prints them and exits with an error_
+
+- Given a failed local server whose log shows a download at 43 percent
+- When the user follows that server's logs
+- Then the CLI prints the download line, says it is not following, and exits with an error
+
+##### logs-invalid-byte-keeps-matching-lines
+
+_logs-08 - A log with a byte that is not valid text still yields its matching lines_
+
+- Given recorded command logs containing several lines about a topic and one byte that is not valid text
+- When the user searches the logs for that topic
+- Then the CLI reports the matching recent lines
+
+##### logs-service-log-longer-than-the-read-bound-is-not-called-empty
+
+_logs-09 - A server log whose only line is longer than the read bound is not reported as having no output_
+
+- Given a local server record whose log holds one line longer than the log view reads
+- When the user reads that server's log
+- Then the CLI says the newest line is too long to show instead of saying there is no output
+
+##### logs-service-log-empty-says-no-output-yet
+
+_logs-10 - An empty server log is reported as having no output yet_
+
+- Given a local server record whose log file is empty
+- When the user reads that server's log
+- Then the CLI says there is no output yet
+
+##### logs-comfyui-log-longer-than-the-read-bound-is-not-called-empty
+
+_logs-11 - A ComfyUI log whose only line is longer than the read bound is not reported as empty_
+
+- Given a ComfyUI log holding one line longer than the log view reads
+- When the user reads the ComfyUI logs
+- Then the CLI says the ComfyUI log's newest line is too long to show instead of saying it is empty
+
+##### logs-comfyui-log-empty-says-empty
+
+_logs-12 - An empty ComfyUI log is reported as empty_
+
+- Given a ComfyUI log file that is empty
+- When the user reads the ComfyUI logs
+- Then the CLI says the ComfyUI log is empty
+
+##### logs-service-logs-tool-longer-than-the-read-bound-is-not-called-empty
+
+_logs-13 - The service_logs tool does not report a log with one over-long line as empty_
+
+- Given a local server record whose log holds one line longer than the log view reads
+- When a tool-using client reads that server's log through the service_logs tool
+- Then the tool says the newest line is too long to show and flags it instead of returning an empty tail unexplained
+
+##### logs-service-logs-tool-empty-says-no-output-yet
+
+_logs-14 - The service_logs tool reports an empty log as having no output yet_
+
+- Given a local server record whose log file is empty
+- When a tool-using client reads that server's log through the service_logs tool
+- Then the tool says the server has no log output yet and does not flag an over-long line
+
+##### logs-command-log-longer-than-the-read-bound-is-not-called-absent
+
+_logs-15 - A command log whose only line is longer than the read bound is not reported as no logs found_
+
+- Given a recorded command log whose only line is longer than the log view reads
+- When the user lists the recorded logs
+- Then the CLI lists that log as having output it could not show instead of saying no logs were found
+
+##### logs-service-logs-tool-reports-lines-returned
+
+_logs-16 - The service_logs tool reports the lines it returned, not the number it was asked for_
+
+- Given a local server record whose log holds three short lines
+- When a tool-using client asks the service_logs tool for 50 lines of that server's log
+- Then the tool reports the three lines it returned and the 50 lines it was asked for
+
+#### Model catalog listing
+
+##### model-catalog-lists-aim-recipe
+
+_model-catalog-01 - Discovering available AIM images via rocm model_
+
+- When the user asks for the model catalog in verbose detail
+- Then the catalog lists an AIM engine recipe
+
+##### model-catalog-flags-aim-unavailable-with-no-docker-daemon
+
+_model-catalog-02 - AIM image is flagged unavailable with no Docker daemon_
+
+- Given no Docker daemon is reachable
+- When the user asks for the model catalog in verbose detail
+- Then the catalog's AIM entry is flagged unavailable for lack of Docker
+
+##### model-catalog-warns-on-stale-aim-entry
+
+_model-catalog-03 - A stale AIM catalog entry is flagged in rocm model --verbose_
+
+- Given a recipe catalog whose AIM entry was last verified long ago
+- When the user asks for the model catalog in verbose detail
+- Then the catalog warns that the AIM entry may no longer be current
+
+##### model-catalog-tool-client-gets-the-recommendations
+
+_model-catalog-04 - A tool-using client asking about models gets the recommendations_
+
+- When a tool-using client asks for the model catalog
+- Then the client is given the recommended models without the per-recipe diagnostics
+- And what the client is given is small enough for a locally served model to read
+
+##### model-catalog-tool-client-can-ask-for-diagnostics
+
+_model-catalog-05 - A tool-using client can still ask for the full diagnostics_
+
+- When a tool-using client asks for the model catalog in verbose detail
+- Then the client is given the per-recipe diagnostics
+
 #### Model serving
 
 ##### serve-short-name-expansion
@@ -2596,10 +4516,10 @@ _serve-01 - Short model names are expanded to their full name_
 
 ##### serve-short-name-consistent-across-engines
 
-_serve-02 - Short name expansion is consistent across engines_
+_serve-02 - Every engine expands a short name rather than serving it_
 
 - When the user serves the same short name with different engines
-- Then all engines expand to the same full model name
+- Then every engine expands it to the full name of the model it will serve
 
 ##### serve-discoverable-by-name
 
@@ -2645,6 +4565,9 @@ _serve-07 - A model served on lemonade responds to inference requests_
 
 - Given a managed runtime is active
 - And a GGUF model is being served on lemonade
+- When the user sends a chat completion request
+- Then the response contains a model reply
+- And the response identifies the correct model
 
 ##### serve-hf-checkpoint-inference
 
@@ -2652,9 +4575,6 @@ _serve-08 - A canonical Hugging Face checkpoint serves and responds to inference
 
 - Given a managed runtime is active
 - And a canonical Hugging Face GGUF checkpoint is being served on lemonade
-- When the user sends a chat completion request
-- Then the response contains a model reply
-- And the response identifies the correct model
 
 ##### serve-default-engine-working-endpoint
 
@@ -2713,6 +4633,7 @@ _serve-16 - Serving pinned to a GPU that does not exist is refused_
 - When the user serves a model pinned to a GPU index that does not exist
 - Then serving is refused before any engine starts
 - And the user is told that GPU index is unavailable
+- And no local server was recorded
 
 ##### serve-runtime-and-env-selectors-conflict
 
@@ -2790,6 +4711,389 @@ _serve-25 - The recommended model list prints ASCII-only text_
 - When the user lists recommended models
 - Then the model list output contains only ASCII characters
 
+##### serve-aim-inference
+
+_serve-26 - A model served on AIM responds to inference requests_
+
+- Given a managed runtime is active
+- And a model is being served on aim
+- When the user sends a chat completion request
+- Then the response contains a model reply
+- And the response identifies the correct model
+
+##### serve-aim-lifecycle-parity
+
+_serve-27 - A stopped AIM service can be restarted and serves inference again_
+
+- Given a managed runtime is active
+- And a model is being served on aim
+- When the user stops the AIM service
+
+##### serve-reuse-exempt-from-no-gpu-refusal
+
+_serve-28 - Reuse succeeds on a GPU-less host_
+
+- Given a live managed vLLM serve is already running
+- When the user opens its interactive serve summary
+- Then the summary reflects the reused already-running service
+
+##### serve-unrelated-live-service-still-fails-fast
+
+_serve-29 - A live service for another model does not soften the no-GPU refusal_
+
+- Given a live managed Lemonade serve for an unrelated model
+- And setup names an unregistered runtime folder
+- When the user serves a different model with Lemonade under the GPU-required default
+- Then serving is refused before any engine starts
+- And the user is told no AMD GPU was detected
+- And no engine was prepared for GPU serving
+- And no runtime registry manifest was written
+
+##### serve-unreusable-live-service-still-fails-fast
+
+_serve-30 - A live service this invocation cannot reuse does not soften the no-GPU refusal_
+
+- Given a live managed vLLM serve is already running
+- When the user serves that same model with --require-api-key under the GPU-required default
+- Then serving is refused before any engine starts
+- And the user is told no AMD GPU was detected
+- And the user is not told to stop the running server
+
+##### serve-live-reuse-candidate-does-not-preempt-gpu-validation
+
+_serve-31 - A reusable live service does not pull engine work ahead of --gpu validation_
+
+- Given a live managed vLLM serve is already running
+- And setup names an unregistered runtime folder
+- When the user serves that same model pinned to a GPU index that does not exist
+- Then serving is refused before any engine starts
+- And the user is told that GPU index is unavailable
+- And no runtime registry manifest was written
+
+##### serve-recipe-mismatched-live-service-still-fails-fast
+
+_serve-32 - A live service with a different recipe does not soften the no-GPU refusal_
+
+- Given a live managed vLLM serve is already running
+- When the user serves that same model with a tool-call parser under the GPU-required default
+- Then serving is refused before any engine starts
+- And the user is told no AMD GPU was detected
+- And the user is not told to relaunch the server with different options
+
+##### serve-vllm-refused-on-native-windows
+
+_serve-33 - Serving with vLLM on native Windows is refused before anything launches_
+
+- Given a registered read-only runtime
+- And the first runtime is active
+- When the user serves a model with the vLLM engine
+- Then serving is refused before any engine starts
+- And the user is told vLLM needs WSL or Linux, or the Lemonade engine to serve
+- And no local server was recorded
+
+##### serve-vllm-install-refused-on-native-windows
+
+_serve-34 - Installing vLLM on native Windows is refused with the platform reason_
+
+- When the user installs the vLLM engine
+- Then the install is refused
+- And the user is told vLLM needs WSL or Linux, or the Lemonade engine to install
+
+##### serve-vllm-install-with-runtime-refused-on-native-windows
+
+_serve-35 - Installing vLLM on native Windows with an active runtime never starts the install_
+
+- Given a registered read-only runtime
+- And the first runtime is active
+- And the runtime has a Python interpreter and uv is a recording stand-in
+- When the user installs the vLLM engine
+- Then the install is refused
+- And no vLLM install was started
+- And the user is told vLLM needs WSL or Linux, or the Lemonade engine to install
+
+##### serve-gated-aim-refused-without-hf-token
+
+_serve-36 - A gated AIM image is refused without a Hugging Face token_
+
+- Given Docker is watched for any call
+- When the user serves a gated AIM model without passing a Hugging Face token
+- Then serving is refused before any engine starts
+- And the CLI explains that the model needs a Hugging Face token
+- And no service was started
+- And Docker was never called
+
+##### serve-gated-aim-token-remedy-clears-refusal
+
+_serve-37 - Passing the exported Hugging Face token clears the gated AIM refusal_
+
+- Given Docker is watched for any call
+- And a host whose only GPU is an AMD Radeon PRO W7900
+- When the user serves a gated AIM model with an exported Hugging Face token while every GPU is masked
+- Then serving is refused before any engine starts
+- And the refusal is that no usable GPU is visible
+- And Docker was never called
+
+##### serve-aim-refused-on-unsupported-gpu
+
+_serve-38 - An AIM image is refused on a GPU it has no profile for_
+
+- Given Docker is watched for any call
+- And a host whose only GPU is an AMD Instinct MI300X
+- When the user serves a Radeon-only AIM image
+- Then serving is refused before any engine starts
+- And the CLI says the image has no profile for this GPU and names the GPUs it supports
+- And Docker was never called
+
+##### serve-aim-refused-when-it-needs-several-gpus
+
+_serve-39 - An AIM image that needs several GPUs is refused_
+
+- Given Docker is watched for any call
+- And a host whose only GPU is an AMD Instinct MI300X
+- When the user serves an AIM image that needs eight GPUs
+- Then serving is refused before any engine starts
+- And the CLI says the image needs eight GPUs and multi-GPU serving is not supported
+- And Docker was never called
+
+##### serve-stop-leaves-no-background-helper
+
+_serve-40 - Serving a model with no automation enabled starts no background helper_
+
+- Given a managed runtime is active
+- When the user serves a GGUF model on lemonade with no automation enabled
+- Then serving started no background helper
+
+##### serve-oom-launch-memory-guidance
+
+_serve-41 - A launch that runs out of GPU memory names the memory knobs_
+
+_Not run on any platform in this run._
+
+##### serve-wsl-refusal-names-the-wsl-driver-status
+
+_serve-42 - Serving on a WSL host whose ROCDXG library the loader cannot find is refused with WSL advice_
+
+- Given a WSL machine whose ROCDXG library is in neither the linker cache nor LD_LIBRARY_PATH
+- When the user serves a model under the GPU-required default on that machine
+- Then serving is refused before any engine starts
+- And the user is told no AMD GPU was detected
+- And the refusal points the user at the WSL driver status instead of /dev/kfd
+- And inspecting that machine reports the driver status as missing, which is what the refusal sends the user to check
+
+##### serve-wait-conflicts-with-attached-modes
+
+_serve-43 - Waiting for readiness cannot be combined with attached mode_
+
+- When the user serves a model with both --wait and --verbose
+- Then the CLI refuses and names the conflicting flags
+
+##### serve-invalid-port-rejected
+
+_serve-44 - Serving with an out-of-range port is refused with a clear reason_
+
+- When the user serves a model with an out-of-range port
+- Then serving is refused before any engine starts
+- And the user is told the port must be between 1 and 65535
+
+##### serve-explicit-port-reserved
+
+_serve-45 - Serving on a port another managed service already holds is refused_
+
+_Not run on any platform in this run._
+
+##### serve-explicit-port-in-use-by-untracked-process
+
+_serve-46 - Serving on a port an untracked process already holds is refused_
+
+_Not run on any platform in this run._
+
+##### serve-auto-port-skips-occupied
+
+_serve-47 - Automatic serving skips an occupied default port_
+
+_Not run on any platform in this run._
+
+##### serve-explicit-port-refused-for-live-equivalent
+
+_serve-48 - An explicit port that differs from a running equivalent service is refused_
+
+- Given a managed runtime is active
+- And an unauthenticated Lemonade service is already running for that model
+- When the user serves that same model again on an explicit port other than the running one
+- Then the CLI refuses and names the port the running service uses
+- And the CLI names the exact command to stop the existing service
+
+##### serve-restart-refused-when-port-claimed
+
+_serve-49 - Restarting a service whose port another service holds is refused_
+
+- Given a managed runtime is active
+- And another managed service already reserves the default serve port
+
+##### serve-anthropic-endpoint-advertised
+
+_serve-50 - A served model advertises an Anthropic-compatible endpoint_
+
+- Given a managed runtime is active
+- And a model is being served on GPU
+- When the user lists running services
+- Then the service details include an Anthropic-compatible messages endpoint
+- And the service details still include the existing OpenAI-compatible endpoint
+
+##### serve-anthropic-messages-inference
+
+_serve-51 - A served model responds to an Anthropic Messages API request_
+
+- Given a managed runtime is active
+- And a model is being served on GPU
+- When the user sends a request to the Anthropic messages endpoint
+- Then the response is a valid Anthropic Messages API response
+- And the Anthropic response identifies the correct model
+
+##### serve-anthropic-endpoint-readiness
+
+_serve-52 - Readiness covers the Anthropic-compatible endpoint_
+
+- Given a managed runtime is active
+- And a model is being served on GPU
+- When the CLI reports the service as ready
+- Then both the OpenAI-compatible and Anthropic-compatible endpoints are reported healthy
+
+##### serve-anthropic-messages-tool-use
+
+_serve-53 - A served model handles tool use via the Anthropic Messages API_
+
+- Given a managed runtime is active
+- And a model is being served on GPU
+- When the user sends a tool-use request to the Anthropic messages endpoint
+- Then the response contains a tool_use content block
+
+##### serve-anthropic-messages-streaming
+
+_serve-54 - A served model streams responses via the Anthropic Messages API_
+
+- Given a managed runtime is active
+- And a model is being served on GPU
+- When the user sends a streaming request to the Anthropic messages endpoint
+- Then the response is delivered as Anthropic-style server-sent events
+- And the streamed content reassembles into a complete reply
+
+##### serve-small-assistant-short-name
+
+_serve-55 - The recommended small assistant serves from its short name alone_
+
+- Given a managed runtime is active
+- And the recommended small assistant is being served by its short name
+- When the user sends a chat completion request
+- Then the response contains a model reply
+- And the response identifies the correct model
+
+##### serve-missing-gguf-variant-refused
+
+_serve-56 - Serving a Hugging Face repo with no quantization variant is refused_
+
+- When the user serves a Hugging Face repo with no quantization variant on Lemonade
+- Then serving is refused before any engine starts
+- And the user is told the model needs an explicit GGUF variant
+- And no quantization is suggested for a repo the CLI has not inspected
+- And no local server was recorded
+
+##### serve-lemonade-complex-registered-inference
+
+_serve-57 - A registered vision GGUF retains the Lemonade router and managed lifecycle_
+
+- Given a managed runtime is active
+- And a registered vision GGUF is being served on lemonade on its own port
+- Then the managed engine state confirms the Lemonade router loaded the registered model
+- When the user sends a chat completion request
+- Then the response contains a model reply
+- And the response identifies the correct model
+
+##### serve-lemonade-simple-registered-direct-route
+
+_serve-58 - A simple registered GGUF name is served directly by the selected GPU backend_
+
+- Given a managed runtime is active
+- And a simple registered GGUF is being served on lemonade on its own port
+- Then the managed engine state records direct serving by the selected GPU backend
+
+##### serve-endpoint-key-readable-by-owner-only
+
+_serve-59 - Only the user who started a key-protected server can read its key_
+
+- Given a managed runtime is active
+- When the user serves a model that requires an API key
+- Then the server's API key is kept where only that user can read it
+
+##### serve-smoke-failure-summary
+
+_serve-60 - A launch whose first chat request fails is not presented as ready_
+
+_Not run on any platform in this run._
+
+##### serve-vllm-key-guards-every-route
+
+_serve-61 - A key-protected vLLM endpoint refuses keyless requests outside the OpenAI API_
+
+- Given a managed runtime is active
+- And a model is being served on GPU behind an API key
+- When a client calls the server's routes without the key
+- Then every route outside the OpenAI API refuses the call as unauthorized
+- And the health check answers without the key
+- When the client repeats those calls with the key
+- Then every one of those calls succeeds
+
+##### serve-vllm-broken-extensions-reported-not-usable
+
+_serve-62 - A vLLM install whose compiled extensions do not import is not reported as ready_
+
+- Given a vLLM install whose compiled extensions do not import
+- When the user lists the engines of that install
+- Then vLLM is reported as installed but not usable
+- And the report names the extension that failed to import
+
+#### Naming a local server that does not exist
+
+##### service-unknown-stop
+
+_service-unknown-01 - Stopping an unknown local server says it does not exist_
+
+- When the user runs "services stop nope --yes" naming a local server that does not exist
+- Then the CLI says there is no local server named "nope" and points at the full list
+- And the full list really has no local server named "nope"
+
+##### service-unknown-restart
+
+_service-unknown-02 - Restarting an unknown local server says it does not exist_
+
+- When the user runs "services restart nope --yes" naming a local server that does not exist
+- Then the CLI says there is no local server named "nope" and points at the full list
+- And the full list really has no local server named "nope"
+
+##### service-unknown-logs
+
+_service-unknown-03 - Showing an unknown local server's logs says it does not exist_
+
+- When the user runs "services logs nope" naming a local server that does not exist
+- Then the CLI says there is no local server named "nope" and points at the full list
+- And the full list really has no local server named "nope"
+
+##### service-unknown-remove
+
+_service-unknown-04 - Removing an unknown local server's record says it does not exist_
+
+- When the user runs "services remove nope --yes" naming a local server that does not exist
+- Then the CLI says there is no local server named "nope" and points at the full list
+- And the full list really has no local server named "nope"
+
+##### service-unknown-logs-service
+
+_service-unknown-05 - `rocm logs --service` for an unknown local server says it does not exist_
+
+- When the user runs "logs --service nope" naming a local server that does not exist
+- Then the CLI says there is no local server named "nope" and points at the full list
+- And the full list really has no local server named "nope"
+
 #### Native HTTP networking
 
 ##### networking-native-http-endpoint-reachable
@@ -2818,6 +5122,14 @@ _networking-03 - Binding to a public interface without opt-in is refused up fron
 - When the user serves a model bound to a public interface without allowing public binding
 - Then serving is refused before any engine starts
 - And the user is told to allow public binding first
+
+##### networking-custom-host-needs-explicit-port
+
+_networking-04 - A non-canonical host without an explicit port is refused up front_
+
+- When the user serves a model bound to a non-canonical host without an explicit port
+- Then serving is refused before any engine starts
+- And the user is told to pass an explicit port for that host
 
 #### Non-interactive bootstrap setup
 
@@ -2976,7 +5288,7 @@ _Not run on any platform in this run._
 
 ##### lifecycle-linux-uninstall-keep-binaries-keeps-path
 
-_lifecycle-25 - Linux - uninstall that keeps the binaries keeps the shell PATH change_
+_lifecycle-25 - Linux - uninstall that keeps the binaries keeps the shell PATH change and the fish completions_
 
 _Not run on any platform in this run._
 
@@ -2989,6 +5301,102 @@ _Not run on any platform in this run._
 ##### lifecycle-linux-uninstall-follows-the-installer-record
 
 _lifecycle-27 - Linux - uninstall undoes the PATH change in a profile it finds only through the installer's record_
+
+_Not run on any platform in this run._
+
+##### lifecycle-linux-install-output-banner-and-hint
+
+_lifecycle-28 - Linux - a piped install prints the get-started block without the art, and a hint that names the installed binary, with no ANSI escapes_
+
+_Not run on any platform in this run._
+
+##### lifecycle-linux-install-output-no-color-env
+
+_lifecycle-29 - Linux - NO_COLOR keeps the installer output free of ANSI escapes_
+
+_Not run on any platform in this run._
+
+##### lifecycle-linux-install-failure-marker
+
+_lifecycle-30 - Linux - an installer failure is marked with the !! prefix and carries no ANSI escapes when piped_
+
+_Not run on any platform in this run._
+
+##### lifecycle-windows-install-output-banner
+
+_lifecycle-31 - Windows - a piped install prints the get-started block with a hint that names the installed binary, and no ANSI escapes_
+
+_Not run on any platform in this run._
+
+##### lifecycle-linux-fish-configured-from-bash
+
+_lifecycle-32 - Linux - a bash login shell on a machine with fish also gets fish's PATH and completions, and uninstall undoes both_
+
+_Not run on any platform in this run._
+
+##### lifecycle-linux-fish-completions-not-ours-kept
+
+_lifecycle-33 - Linux - uninstall leaves fish completions the installer did not write, and says so_
+
+_Not run on any platform in this run._
+
+##### lifecycle-linux-fish-completions-removal-failure-warns
+
+_lifecycle-34 - Linux - fish completions that cannot be removed are a warning, and the rest of the uninstall still happens_
+
+_Not run on any platform in this run._
+
+##### lifecycle-linux-fish-existing-completions-left-alone
+
+_lifecycle-35 - Linux - the installer leaves a rocm.fish it did not write, says so, and uninstall leaves it too_
+
+_Not run on any platform in this run._
+
+##### lifecycle-linux-default-rejects-untrusted-signer
+
+_lifecycle-36 - Linux - installing a specific version with the signature requirement turned off still checks the pinned release key and rejects an untrusted signer_
+
+_Not run on any platform in this run._
+
+##### lifecycle-linux-default-rejects-missing-signature
+
+_lifecycle-37 - Linux - a release install that asks for nothing still rejects a bundle with no signature_
+
+_Not run on any platform in this run._
+
+##### lifecycle-linux-progress-single-line
+
+_lifecycle-38 - Linux - a download draws one progress bar that stays inside the terminal_
+
+_Not run on any platform in this run._
+
+##### lifecycle-linux-progress-narrow-terminal
+
+_lifecycle-39 - Linux - a terminal too narrow for a bar downloads quietly and says why_
+
+_Not run on any platform in this run._
+
+##### lifecycle-linux-progress-wget-fallback
+
+_lifecycle-40 - Linux - the wget fallback keeps its progress bar inside the terminal_
+
+_Not run on any platform in this run._
+
+##### lifecycle-linux-progress-piped-into-shell
+
+_lifecycle-41 - Linux - piping the installer into a shell still sizes the bar from the terminal_
+
+_Not run on any platform in this run._
+
+##### lifecycle-linux-progress-unsized-terminal
+
+_lifecycle-42 - Linux - a terminal reporting no size still gets a progress bar_
+
+_Not run on any platform in this run._
+
+##### lifecycle-linux-progress-zero-padded-columns
+
+_lifecycle-43 - Linux - a zero-padded COLUMNS does not abort the install_
 
 _Not run on any platform in this run._
 
@@ -3031,7 +5439,9 @@ _runtime-04 - Opting out of the torch alignment keeps the torch the user install
 - And the user has opted out of realigning torch
 - When the user installs the SDK again
 - Then the torch alignment reports the opt-out instead of rewriting torch
+- And the SDK install leaves the torch the runtime held as it was
 - And the install does not offer to reinstall the engine over the kept torch
+- And the runtime's device health is still reported
 
 ##### runtime-update-reports-freshness
 
@@ -3046,6 +5456,7 @@ _runtime-05 - The update check reports the active runtime's freshness_
 _runtime-06 - Previewing an install through a linked runtimes folder names the real folder_
 
 - Given a machine whose runtimes folder is a link to somewhere else
+- And a uv is already installed
 - When the user previews an SDK install
 - Then the planned runtime folder is inside the folder the link points at
 - And the planned runtime folder is not expressed through the link
@@ -3061,18 +5472,20 @@ _runtime-07 - Adopting a pre-existing ROCm install is rejected with guidance_
 
 ##### runtime-resolve-canonical-nightly
 
-_runtime-08 - Previewing a nightly SDK install reports canonical provenance_
+_runtime-08 - Previewing a nightly SDK install reports the newest layout's provenance_
 
+- Given a uv is already installed
 - When the user dry-runs a nightly SDK install for a known family
-- Then the SDK preview reports canonical nightly provenance
+- Then the SDK preview reports next-layout nightly provenance
 
 ##### runtime-resolve-canonical-release
 
-_runtime-09 - Previewing a release SDK install resolves the canonical aggregate for this GPU_
+_runtime-09 - Previewing a release SDK install resolves the newest layout's aggregate for this GPU_
 
 - Given a machine with an AMD GPU
+- And a uv is already installed
 - When the user dry-runs a release SDK install for this host
-- Then the SDK preview reports canonical release provenance
+- Then the SDK preview reports next-layout release provenance
 - And the SDK preview requests the device payload for this host's GPU
 
 ##### runtime-rollback-help-states-single-level-limit
@@ -3130,11 +5543,14 @@ _runtime-15 - Disclosing the consent added to a natural-language install approve
 
 ##### runtime-lemonade-backend-alignment-reported
 
-_runtime-16 - Reinstalling Lemonade reports whether its ROCm backend was aligned_
+_runtime-16 - Reinstalling Lemonade pairs its ROCm backend with the active SDK_
 
 - Given a managed runtime is active
+- And the lemonade engine is installed
+- And the selected Lemonade backend's llama-server binary has been deleted
 - When the user reinstalls the lemonade engine
-- Then the CLI reports that Lemonade's ROCm backend was aligned to the active SDK
+- Then Lemonade's ROCm backend is paired with the active SDK
+- And the selected Lemonade backend's llama-server binary is installed
 
 ##### runtime-lemonade-backend-alignment-opt-out
 
@@ -3165,6 +5581,132 @@ _runtime-19 - Asking for a GPU target ROCm does not build is refused outright_
 - When the user dry-runs an SDK install for the gfx90c Vega iGPU
 - Then the install is refused as having no ROCm build for that GPU
 - And the refusal offers no package family to install instead
+
+##### runtime-install-preview-notes-newer-host-rocm
+
+_runtime-20 - Previewing an install on a host with newer ROCm explains why the older SDK is selected_
+
+- Given a release tarball catalog whose newest ROCm is older than the host's
+- And a machine whose own ROCm install reports a newer version with a packaging build number
+- When the user previews a tarball SDK install
+- Then the preview explains that the host's newer ROCm is passed over for the selected SDK
+
+##### runtime-install-preview-ignores-unreadable-host-rocm
+
+_runtime-21 - Previewing an install on a host whose ROCm version cannot be read makes no newer-host claim_
+
+- Given a release tarball catalog whose newest ROCm is older than the host's
+- And a machine whose own ROCm install reports a version with an unreadable build suffix
+- When the user previews a tarball SDK install
+- Then the preview selects the newest SDK in the catalog
+- And the preview does not claim the host's ROCm is newer
+
+##### runtime-freeform-prefix-with-quote-is-one-argument
+
+_runtime-22 - A natural-language install into a folder named with a quote keeps the folder one argument_
+
+- Given the CLI cannot reach a usable Python
+- When the user approves a natural-language SDK install into a folder whose name has a quote
+- Then the request plan names that folder as a single argument
+- And the executed command names that folder as a single argument
+
+##### runtime-install-preview-prepares-no-python
+
+_runtime-23 - Previewing an SDK install on a host with no usable Python prepares no Python_
+
+- Given a canonical release pip index fixture
+- And a host with no usable Python and a recording uv
+- When the user previews a wheel SDK install for arch gfx1200 pinned to an earlier ROCm 7 release
+- Then the preview says a real install would prepare a managed Python
+- And the preview prepared no Python, as it says
+
+##### runtime-install-preview-refuses-unusable-managed-python
+
+_runtime-24 - Previewing an SDK install is refused when the install would refuse the managed Python version_
+
+- Given a canonical release pip index fixture
+- And a host with no usable Python and a recording uv
+- And the managed Python version is overridden to 3.13
+- When the user tries to preview a wheel SDK install for arch gfx1200 pinned to an earlier ROCm 7 release
+- Then the install fails
+- And the preview is refused because the install would refuse that Python
+
+##### runtime-install-preview-refuses-disabled-managed-python
+
+_runtime-25 - Previewing an SDK install is refused when managed Python is disabled and the host's Python is unusable_
+
+- Given a canonical release pip index fixture
+- And a host with no usable Python and a recording uv
+- And the only Python on the host's path is not usable
+- And managed Python bootstrap is disabled
+- When the user tries to preview a wheel SDK install for arch gfx1200 pinned to an earlier ROCm 7 release
+- Then the install fails
+- And the preview is refused because managed Python is disabled, without a promise
+
+##### runtime-adopt-outside-a-venv-asks-for-root
+
+_runtime-26 - Adopting a Python that sits outside any environment's bin folder asks for --root_
+
+- Given a Python interpreter that sits outside any environment's bin folder
+- When the user adopts that interpreter without naming an environment folder
+- Then the adoption is refused
+- And the refusal asks for the environment folder with --root
+- And no runtime is registered
+
+##### runtime-install-preview-of-rocm-10-uses-the-uv-that-is-present
+
+_runtime-27 - Previewing a ROCm 10 SDK install with a uv already present resolves the package versions with it_
+
+- Given a canonical release pip index fixture and a ROCm 10 pip index fixture
+- And a host with no usable Python and a recording uv
+- And the recording uv answers uv pip compile with the ROCm 10 fixture's versions
+- When the user previews a wheel SDK install for arch gfx1200 pinned to ROCm 10.0.0
+- Then the preview requests the gfx1200 device extras
+- And the preview resolved the versions with the uv that was present
+
+##### runtime-install-preview-of-rocm-10-fetches-no-uv
+
+_runtime-28 - Previewing a ROCm 10 SDK install on a host with no uv fetches none and says what it did not resolve_
+
+- Given a canonical release pip index fixture and a ROCm 10 pip index fixture
+- And a host with no uv and no usable Python
+- When the user previews a wheel SDK install for arch gfx1200 pinned to ROCm 10.0.0
+- Then the preview says it did not resolve the ROCm 10 package versions, as it says
+
+##### runtime-install-preview-of-rocm-10-honours-python-version
+
+_runtime-29 - Previewing a ROCm 10 SDK install with --python-version plans that Python and not the default_
+
+- Given a canonical release pip index fixture and a ROCm 10 pip index fixture
+- And a host with no usable Python and a recording uv
+- And the recording uv answers uv pip compile with the ROCm 10 fixture's versions
+- When the user previews a wheel SDK install for arch gfx1200 pinned to ROCm 10.0.0 on Python 3.12
+- Then the preview plans Python 3.12 and its cp312 wheel tag and not the default
+
+##### runtime-install-refuses-python-version-it-cannot-honour
+
+_runtime-30 - Previewing an SDK install with a --python-version the layout is not published for is refused_
+
+- Given a canonical release pip index fixture
+- And a host with no usable Python and a recording uv
+- When the user tries to preview a wheel SDK install for arch gfx1200 pinned to an earlier ROCm 7 release on Python 3.13
+- Then the install fails
+- And the preview is refused because the layout has no wheels for that Python, and prepared none
+
+##### runtime-resolve-earlier-nightly
+
+_runtime-31 - Previewing a nightly SDK install pinned to an earlier build reports the earlier stream's provenance_
+
+- When the user dry-runs a nightly SDK install pinned to a build from the earlier stream
+- Then the SDK preview reports canonical nightly provenance
+
+##### runtime-resolve-earlier-release
+
+_runtime-32 - Previewing a release SDK install pinned to an earlier ROCm 7 release reports the earlier stream's provenance_
+
+- Given a machine with an AMD GPU
+- When the user dry-runs a release SDK install pinned to an earlier ROCm 7 release
+- Then the SDK preview reports canonical release provenance
 
 #### Runtime lifecycle state machine
 
@@ -3218,10 +5760,12 @@ _runtime-lifecycle-06 - Importing a runtime, then rejecting a duplicate unless r
 - Given a runtime manifest to import
 - When the user imports the runtime
 - Then the runtime is registered as read-only
+- And the registry records the import and its folder gains no manifest file
 - When the user imports the same runtime again
 - Then the CLI refuses because it already exists
 - When the user imports it again allowing replacement
 - Then the import succeeds
+- And the registry records the import and its folder gains no manifest file
 
 ##### runtime-lifecycle-list-shows-marker-legend
 
@@ -3350,6 +5894,159 @@ _runtime-lifecycle-18 - A refused server restart is reported and the server stay
 - And the switch to the second runtime was kept
 - And the server record still names the first runtime
 
+##### runtime-lifecycle-side-by-side-across-packaging-change
+
+_runtime-lifecycle-19 - Runtimes installed before and after the ROCm 10 layout are used side by side_
+
+- Given a ROCm 7 runtime installed before the ROCm 10 layout existed, a ROCm 10 release runtime and a ROCm 10 nightly runtime, all for one GPU family
+- When the user lists the installed runtimes
+- Then all three runtimes are listed as ready, each under its own key
+- When the user activates each of the three runtimes in turn
+- Then each one becomes the runtime in use in turn
+- And none of the three runtimes' install records was rewritten
+
+##### runtime-lifecycle-side-by-side-uninstall-keeps-the-others
+
+_runtime-lifecycle-20 - Uninstalling one side-by-side runtime leaves the others usable_
+
+- Given a ROCm 7 runtime installed before the ROCm 10 layout existed, a ROCm 10 release runtime and a ROCm 10 nightly runtime, all for one GPU family
+- And the nightly runtime is in use after the ROCm 10 release runtime
+- When the user uninstalls the ROCm 10 release runtime
+- Then that runtime's folder and record are gone
+- And the other two runtimes keep their folders and unchanged records
+- And the nightly runtime is still in use, with no rollback target left
+- When the user uninstalls the runtime in use
+- Then no runtime is in use
+- When the user activates the ROCm 7 runtime
+- Then the ROCm 7 runtime is the runtime in use
+
+##### runtime-lifecycle-side-by-side-shared-name-refused
+
+_runtime-lifecycle-21 - A name shared by side-by-side runtimes is refused with each runtime named_
+
+- Given a ROCm 7 runtime installed before the ROCm 10 layout existed, a ROCm 10 release runtime and a ROCm 10 nightly runtime, all for one GPU family
+- When the user activates a runtime by the name the two release runtimes share
+- Then the CLI refuses and names both release runtimes
+- And no runtime is in use
+
+##### runtime-lifecycle-list-names-runtime-provenance
+
+_runtime-lifecycle-22 - Listing runtimes says which stream, source and GPU each runtime was installed from_
+
+- Given a registered nightly runtime installed for one exact GPU
+- And a registered runtime installed before its source layout and GPU target were recorded
+- And a registered runtime adopted from an environment ROCm CLI did not install
+- When the user lists the registered runtimes
+- Then the nightly runtime's listing names its channel, package source, source layout and exact GPU target
+- And its version shows its build date
+- And the older runtime's listing says which of those facts were not recorded instead of guessing
+- And the adopted runtime's listing says it has no recorded package source
+
+##### runtime-lifecycle-list-json-marks-active-and-rollback
+
+_runtime-lifecycle-23 - A script reads the runtime list as JSON_
+
+- Given two registered runtimes with the second active after the first
+- When the user lists the registered runtimes as JSON
+- Then the output is a single JSON document and nothing else
+- And the JSON lists both runtimes with their recorded values
+- And the JSON marks the second runtime active and the first as the rollback target
+- And the text listing marks the same runtimes as the JSON
+
+##### runtime-lifecycle-list-json-empty-registry
+
+_runtime-lifecycle-24 - Listing runtimes as JSON with none registered_
+
+- Given no ROCm runtime is registered
+- When the user lists the registered runtimes as JSON
+- Then the output is a single JSON document and nothing else
+- And the JSON lists no runtimes and no active runtime
+
+##### runtime-lifecycle-list-json-reports-unusable-runtime
+
+_runtime-lifecycle-25 - The JSON runtime list reports a runtime whose folder is gone as unusable_
+
+- Given two registered runtimes with the second active after the first
+- And the first runtime's folder has been deleted
+- When the user lists the registered runtimes as JSON
+- Then the output is a single JSON document and nothing else
+- And the JSON reports the first runtime unusable because its folder is missing
+- And the JSON reports the second runtime ready
+
+##### runtime-lifecycle-list-json-reports-missing-active-manifest
+
+_runtime-lifecycle-26 - The JSON runtime list says when the active runtime's registry entry is gone_
+
+- Given two registered runtimes with the second active after the first
+- And the second runtime's registry entry has been deleted
+- When the user lists the registered runtimes as JSON
+- Then the output is a single JSON document and nothing else
+- And the JSON reports that the active runtime key has no registered runtime
+- And the JSON marks no runtime active
+
+##### runtime-lifecycle-list-default-id-in-other-letter-case
+
+_runtime-lifecycle-27 - A default runtime set in other letter case is listed as active with no problem_
+
+- Given two registered runtimes and none active
+- When the user sets the default runtime to the first runtime's id in other letter case
+- And the user lists the registered runtimes as JSON
+- Then the output is a single JSON document and nothing else
+- And the JSON shows the default runtime as typed and no active runtime key
+- And the JSON marks only the first runtime active and reports no problem
+- And the text listing marks the first runtime active with no active_status line
+
+##### runtime-lifecycle-list-active-key-in-other-letter-case
+
+_runtime-lifecycle-28 - An active runtime named in other letter case is listed as the one examine reports_
+
+- Given two registered runtimes with the second active after the first
+- And the configuration names the first runtime as active in other letter case
+- When the user lists the registered runtimes as JSON
+- Then the output is a single JSON document and nothing else
+- And the JSON marks only the first runtime active and reports no problem
+- And the text listing marks the first runtime active with no active_status line
+- And examine reports the first runtime as the active one
+
+##### runtime-lifecycle-list-dead-active-key-falls-back-to-default
+
+_runtime-lifecycle-29 - A missing active runtime is reported while the default runtime the commands use is listed active_
+
+- Given two registered runtimes with the second active after the first
+- And the configuration names an unregistered runtime as active
+- When the user lists the registered runtimes as JSON
+- Then the output is a single JSON document and nothing else
+- And the JSON marks only the second runtime active
+- And the JSON reports that the active runtime key has no registered runtime
+- And the text listing marks the same runtimes as the JSON
+- And the text listing says the active runtime key has no registered runtime
+- And examine reports the second runtime as the active one
+
+##### runtime-lifecycle-list-json-failure-prints-nothing-on-stdout
+
+_runtime-lifecycle-30 - A runtime list that cannot be read fails as JSON with nothing on stdout_
+
+- Given two registered runtimes with the second active after the first
+- And the first runtime's registry entry cannot be read
+- When the user lists the registered runtimes as JSON
+- Then the list fails with nothing printed on stdout
+- And the error on stderr is plain text naming the unreadable registry entry
+
+##### runtime-lifecycle-list-json-names-runtime-provenance
+
+_runtime-lifecycle-31 - A script reads from the JSON runtime list which stream, source and GPU each runtime was installed from_
+
+- Given a registered nightly runtime installed for one exact GPU
+- And a registered runtime installed before its source layout and GPU target were recorded
+- And a registered runtime adopted from an environment ROCm CLI did not install
+- And ROCm CLI does not check for runtime updates when it starts
+- When the user lists the registered runtimes as JSON
+- Then the output is a single JSON document and nothing else
+- And the JSON names the nightly runtime's channel, package source, source layout and exact GPU target
+- And the JSON gives no value for each fact the older runtime did not record instead of guessing
+- And the JSON gives no package source for the adopted runtime
+- And the text listing names the same provenance as the JSON for every runtime
+
 #### Stopping a managed service
 
 ##### service-stop-yes-stops-a-running-service
@@ -3368,9 +6065,88 @@ _service-stop-02 - Stopping a running managed server confirms the stop and clean
 - Given a managed server whose recorded process is running
 - When the daemon's stop_server tool stops that server
 - Then the tool reports the server stopped, naming the process it stopped
+- And the tool asked the engine to stop and the engine answered
 - And the recorded process is no longer running
 - And the server's record reads stopped and names no process
 - And the server's endpoint key file is gone
+
+##### service-stop-unconfirmed-fails-and-keeps-the-record
+
+_service-stop-03 - A stop that cannot confirm the exit fails, keeps the server's record, and names no retry_
+
+- Given a managed server whose recorded process is running
+- And the next stop cannot confirm that process exited
+- When the user stops it with --yes
+- Then the CLI reports the stop as not confirmed for a process that did not exit
+- And the server's record still names its process and the stop request
+- And the report says the record and the endpoint key were kept, and the key file is still there
+
+##### service-stop-unverified-fails-without-a-retry
+
+_service-stop-04 - A stop that cannot verify its process fails, keeps the server's record, and names a check, not a retry_
+
+- Given a managed server whose recorded process is running
+- And the next stop cannot verify that process as the server's
+- When the user stops it with --yes
+- Then the CLI reports the stop as not confirmed for a process it could not verify
+- And the server's record still names its process and the stop request
+- And the report says the record and the endpoint key were kept, and the key file is still there
+
+##### service-stop-unconfirmed-keyless-keeps-only-the-record
+
+_service-stop-05 - An unconfirmed stop of a server without an endpoint key reports keeping only its record_
+
+- Given a managed server without an endpoint key whose recorded process is running
+- And the next stop cannot confirm that process exited
+- When the user stops it with --yes
+- Then the CLI reports the stop as not confirmed and names no stop command
+- And the server's record still names its process and the stop request
+- And the report says only the record was kept, and there is no key file
+
+##### service-stop-cli-confirms-a-stop-and-clears-the-record
+
+_service-stop-06 - `rocm services stop` of a running managed server confirms the stop and leaves no process in its record_
+
+- Given a managed server whose recorded process is running
+- When the user stops it with --yes
+- Then the CLI reports the service as stopped
+- And the recorded process is no longer running
+- And the server's record reads stopped and names no process
+- And the server's endpoint key file is gone
+
+##### service-stop-takes-down-the-whole-process-tree-on-windows
+
+_service-stop-07 - Stopping a managed server on Windows takes down its recorded process together with the process it started_
+
+- Given a managed server whose recorded process has started another process
+- When the user stops it with --yes
+- Then the CLI reports the service as stopped
+- And the report counts one stopped process
+- And the recorded process and the process it started are no longer running
+- And the server's record reads stopped and names no process
+- And the server's endpoint key file is gone
+
+##### service-stop-leaves-a-process-that-reused-the-recorded-pid-alone
+
+_service-stop-08 - Stopping a managed server whose recorded PID now belongs to another process leaves that process running_
+
+- Given a managed server whose recorded process id now belongs to a different process
+- When the user stops it with --yes
+- Then the CLI reports the service as stopped
+- And the process now holding the recorded process id is still running
+- And the server's record reads stopped and names no process
+- And the server's endpoint key file is gone
+
+#### Storage cleanup
+
+##### storage-remove-downloads-refused-without-yes-outside-terminal
+
+_storage-01 - Removing downloaded files without confirming outside a terminal is refused and removes nothing_
+
+- Given ROCm CLI has a downloaded file on disk
+- When the user removes the downloaded files without confirming
+- Then the removal is refused and the user is told to confirm explicitly
+- And the downloaded file is still there
 
 #### System dependency installs preserve ROCm
 
@@ -3439,23 +6215,33 @@ _skill-06 - The upstream tracker the CLI hands back is one the skill documents_
 - When an agent asks the CLI to diagnose that report for tooling
 - Then the CLI routes the report to a tracker the skill documents
 
+##### skill-required-contract-is-the-one-the-cli-publishes
+
+_skill-07 - The skill requires the same catalog contract that the CLI publishes_
+
+- Given the ROCm Doctor skill as it is published
+- When a tool asks the CLI for its catalog in machine-readable form
+- Then the contract the skill requires is the one the CLI publishes
+
 #### TheRock "next" ROCm 10 install layout
 
-##### therock-next-01-unpinned-release-stays-canonical
+##### therock-next-01-unpinned-release-reads-the-newest-layout
 
-_therock-next-01 - An unpinned release install stays on the canonical multi-arch source_
+_therock-next-01 - An unpinned release install reads the newest layout's source_
 
 - Given a canonical release pip index fixture and a ROCm 10 pip index fixture
+- And a uv is already installed
 - When the user previews a wheel SDK install for arch gfx1200 with no version pin
-- Then the preview resolves the canonical release pip index
-- And the preview reports the canonical multi-arch source layout generation
-- And the preview never mentions the ROCm 10 pip index
+- Then the preview resolves the ROCm 10 pip index
+- And the preview reports the next source layout generation
+- And the preview never mentions the canonical release pip index
 
 ##### therock-next-02-wheel-pins-raw-device-extras
 
 _therock-next-02 - A pinned ROCm 10 wheel install resolves the next index with raw device extras_
 
 - Given a canonical release pip index fixture and a ROCm 10 pip index fixture
+- And a uv is already installed
 - When the user previews a wheel SDK install for arch gfx1200 pinned to ROCm 10.0.0
 - Then the preview resolves the ROCm 10 pip index
 - And the preview reports the next source layout generation
@@ -3543,6 +6329,7 @@ _therock-next-09 - Installing vLLM against a live ROCm 10 preview runtime report
 _therock-next-10 - A pinned ROCm 10 wheel install adds the toolchain when asked_
 
 - Given a canonical release pip index fixture and a ROCm 10 pip index fixture
+- And a uv is already installed
 - When the user previews a wheel SDK install for arch gfx1200 pinned to ROCm 10.0.0 with the toolchain
 - Then the preview resolves the ROCm 10 pip index
 - And the preview requests the gfx1200 device extras with the toolchain
@@ -3552,6 +6339,7 @@ _therock-next-10 - A pinned ROCm 10 wheel install adds the toolchain when asked_
 _therock-next-11 - A ROCm 10 wheel install pinned below the newest build installs only that build_
 
 - Given a ROCm 10 pip index fixture that also publishes a newer ROCm 10 build
+- And a uv is already installed
 - When the user previews a wheel SDK install for arch gfx1200 pinned to ROCm 10.0.0
 - Then the preview resolves the ROCm 10 pip index
 - And every package in the preview is built for ROCm 10.0.0
@@ -3571,6 +6359,7 @@ _therock-next-12 - A ROCm 10 wheel install refuses when the pinned build publish
 _therock-next-13 - A ROCm 10 wheel install takes the hardware-verified torchaudio over a newer rebuild_
 
 - Given a ROCm 10 pip index fixture where several torchaudio rebuilds share one ROCm label
+- And a uv is already installed
 - When the user previews a wheel SDK install for arch gfx1200 pinned to ROCm 10.1.0
 - Then the preview installs the hardware-verified torchaudio for ROCm 10.1.0, not the newer rebuild
 
@@ -3584,6 +6373,92 @@ _therock-next-14 - A real ROCm 10 wheel install notes an unverified torchaudio i
 - When the user installs a wheel SDK for arch gfx1200 pinned to ROCm 10.0.0 without confirming
 - Then the install is refused without replacing the active default runtime
 - And the install log notes that its torchaudio is the newest build for ROCm 10.0.0 and not hardware-verified
+
+##### therock-next-15-dry-run-command-keeps-a-quoted-folder-whole
+
+_therock-next-15 - The dry-run command line keeps an install folder named with a quote as one argument_
+
+- Given a canonical release pip index fixture and a ROCm 10 pip index fixture
+- And a uv is already installed
+- When the user previews a wheel SDK install for arch gfx1200 into a folder whose name has a quote
+- Then the dry-run command line names that folder as a single argument
+
+##### therock-next-16-earlier-release-pin-reads-the-canonical-stream
+
+_therock-next-16 - A release install pinned to an earlier ROCm 7 release reads the canonical stream_
+
+- Given a canonical release pip index fixture and a ROCm 10 pip index fixture
+- When the user previews a wheel SDK install for arch gfx1200 pinned to an earlier ROCm 7 release
+- Then the preview resolves the canonical release pip index
+- And the preview reports the canonical multi-arch source layout generation
+- And the preview never mentions the ROCm 10 pip index
+
+##### therock-next-17-unpinned-group-family-refused-and-the-named-pin-works
+
+_therock-next-17 - An unpinned release install refuses a group family, and the earlier-release pin it names installs_
+
+- Given a canonical release pip index fixture and a ROCm 10 pip index fixture
+- When the user tries to preview a wheel SDK install for family gfx120X-all with no version pin
+- Then the install fails
+- And the failure asks for an exact GPU arch and names --family gfx1200
+- When the user previews a wheel SDK install for family gfx120X-all pinned to an earlier ROCm 7 release
+- Then the preview resolves the canonical release pip index
+
+##### therock-next-18-unpinned-tarball-reads-the-newest-catalog
+
+_therock-next-18 - An unpinned release tarball install reads the newest layout's catalog_
+
+- Given a canonical release tarball fixture and a ROCm 10 tarball fixture with a tests sibling
+- When the user previews a tarball SDK install for arch gfx1200 with no version pin
+- Then the preview resolves the ROCm 10 tarball catalog
+- And the preview reports the next source layout generation
+- And the preview selects the real tarball artifact
+- And the preview does not select the tests artifact
+
+##### therock-next-19-earlier-release-tarball-pin-points-to-wheel
+
+_therock-next-19 - A release tarball install pinned to an earlier ROCm 7 release points to a wheel install_
+
+- Given a canonical release pip index fixture and a ROCm 10 pip index fixture
+- When the user tries to preview a tarball SDK install for arch gfx1200 pinned to an earlier ROCm 7 release
+- Then the install fails
+- And the failure points to a wheel install for that earlier release
+
+##### therock-next-20-unpinned-nightly-reads-the-newest-layout-and-skips-an-unbuilt-build
+
+_therock-next-20 - An unpinned nightly install reads the newest layout's index at its newest installable build_
+
+- Given an earlier nightly pip index fixture and a newest-layout nightly pip index fixture whose newest build has no PyTorch wheels yet
+- And a uv is already installed
+- When the user previews a nightly wheel SDK install for arch gfx1200 with no version pin
+- Then the preview resolves the newest layout's nightly pip index at its newest installable build
+- And the preview warns that the newest nightly build has no PyTorch wheels and installs the build before it
+
+##### therock-next-21-earlier-nightly-pin-reads-the-canonical-stream
+
+_therock-next-21 - A nightly install pinned to the earlier stream's last build date reads the canonical stream_
+
+- Given an earlier nightly pip index fixture and a newest-layout nightly pip index fixture whose newest build has no PyTorch wheels yet
+- When the user previews a nightly wheel SDK install for arch gfx1200 pinned to the earlier stream's last build date
+- Then the preview resolves the earlier stream's nightly pip index
+
+##### therock-next-22-newer-nightly-pin-reads-the-newest-layout
+
+_therock-next-22 - A nightly install pinned to a build date from the newest layout reads that layout_
+
+- Given an earlier nightly pip index fixture and a newest-layout nightly pip index fixture whose newest build has no PyTorch wheels yet
+- And a uv is already installed
+- When the user previews a nightly wheel SDK install for arch gfx1200 pinned to a build date from the newest layout
+- Then the preview resolves the newest layout's nightly pip index for that build date
+
+##### therock-next-23-earlier-nightly-tarball-pin-points-to-wheel
+
+_therock-next-23 - A nightly tarball install pinned to the earlier stream's last build date points to a wheel install_
+
+- Given an earlier nightly pip index fixture and a newest-layout nightly pip index fixture whose newest build has no PyTorch wheels yet
+- When the user tries to preview a nightly tarball SDK install for arch gfx1200 pinned to the earlier stream's last build date
+- Then the install fails
+- And the failure names the first build date of the newer layout and points to a wheel install that resolves that earlier nightly
 
 #### Uninstall
 
@@ -3617,6 +6492,133 @@ _uninstall-03 - A cache folder that cannot be checked stops the uninstall before
 - When the user uninstalls the config and the cache
 - Then the uninstall fails
 - And the error names the cache folder it could not check
+- And the config folder still holds the user's files
+
+##### uninstall-refused-without-yes-outside-terminal
+
+_uninstall-04 - Uninstalling without confirming outside a terminal is refused and removes nothing_
+
+- Given the config folder holds the user's files
+- When the user uninstalls the config without confirming
+- Then the uninstall is refused and the user is told to confirm explicitly
+- And the config folder still holds the user's files
+
+##### uninstall-moved-data-folder-keeps-its-own-cache
+
+_uninstall-05 - With only the config and data folders set, the cache folder is the data folder's own_
+
+- Given a default install's cache folder in the user's home holds the user's files
+- And the data folder's own cache folder holds a cache file
+- When the user asks what ROCm CLI keeps on disk with only the config and data folders set
+- Then the storage report names the cache folder inside the data folder
+- When the user uninstalls with only the config and data folders set
+- Then the uninstall succeeds
+- And the uninstall does not name the default install's cache folder
+- And the data folder's own cache folder is gone
+- And the default install's cache folder still holds the user's files
+
+##### uninstall-dry-run-on-an-untouched-machine-creates-nothing
+
+_uninstall-06 - A dry run on a machine ROCm CLI never touched reports nothing to remove and creates nothing_
+
+- Given ROCm CLI has never created its folders in the user's home
+- When the user dry-runs an uninstall
+- Then the uninstall succeeds
+- And the uninstall reports that nothing would be removed
+- And ROCm CLI has still not created its folders
+
+##### uninstall-dry-run-at-a-terminal-says-to-run-it-again-to-remove
+
+_uninstall-07 - At a terminal, a dry run removes nothing and running it again without --dry-run removes what it listed_
+
+- Given the config folder holds the user's files
+- When the user dry-runs an uninstall of only the config at a terminal
+- Then the uninstall succeeds
+- And the dry run says to run it again without --dry-run
+- And the config folder still holds the user's files
+- When the user runs it again without --dry-run at a terminal and answers yes
+- Then the uninstall succeeds
+- And the config folder is gone
+
+##### uninstall-dry-run-outside-a-terminal-offers-no-next-step
+
+_uninstall-08 - Outside a terminal, a dry run lists what it would remove and offers no step to remove it_
+
+- Given the config folder holds the user's files
+- When the user dry-runs an uninstall of only the config
+- Then the uninstall succeeds
+- And the dry run lists the config folder
+- And the dry run offers no step to remove anything
+- And the config folder still holds the user's files
+
+##### uninstall-dry-run-with-nothing-to-remove-offers-no-next-step
+
+_uninstall-09 - At a terminal, a dry run with nothing to remove offers no step to remove it_
+
+- Given the config folder holds the user's files
+- When the user dry-runs an uninstall that keeps everything at a terminal
+- Then the uninstall succeeds
+- And the uninstall reports that nothing would be removed
+- And the dry run offers no step to remove anything
+- And the config folder still holds the user's files
+
+##### uninstall-mistyped-force-is-not-answered-with-a-destructive-flag
+
+_uninstall-10 - A mistyped --force is refused without pointing at the flag that removes development binaries_
+
+- Given the config folder holds the user's files
+- When the user uninstalls the config with --force
+- Then the uninstall is refused and told to use --yes instead
+- And the config folder still holds the user's files
+- When the user uninstalls the config with a near miss of --force
+- Then the error does not point at the flag that removes development binaries
+- And the config folder still holds the user's files
+
+##### uninstall-help-shows-a-dry-run-before-the-real-run
+
+_uninstall-11 - The uninstall help shows a dry run before the real run_
+
+- When the user asks for the uninstall help
+- Then the help shows a dry run before the real run
+
+##### uninstall-assistant-preview-says-removal-needs-approval
+
+_uninstall-12 - The assistant's uninstall preview lists what it would remove, says removal needs approval, and removes nothing_
+
+- Given the config folder holds the user's files
+- When the assistant previews an uninstall
+- Then the preview succeeds
+- And the preview lists the config folder
+- And the preview says removal needs approval
+- And the config folder still holds the user's files
+
+##### uninstall-unrecognized-answer-is-declined-and-said-so
+
+_uninstall-13 - An answer that is neither yes nor no is declined, and the user is told so_
+
+- Given the config folder holds the user's files
+- When the user is asked to confirm an uninstall on a real terminal and types an answer that is neither yes nor no
+- Then the user is told the answer was not understood and is treated as no
+- And the uninstall is reported as cancelled
+- And the config folder still holds the user's files
+
+##### uninstall-end-of-input-cancels-on-a-fresh-line
+
+_uninstall-14 - Ending the input at the confirmation prompt cancels on a fresh line_
+
+- Given the config folder holds the user's files
+- When the user is asked to confirm an uninstall on a real terminal and ends the input instead of answering
+- Then the cancellation is reported on its own line, not on the prompt line
+- And the config folder still holds the user's files
+
+##### uninstall-plain-no-is-declined-without-complaint
+
+_uninstall-15 - Answering no is declined without any complaint_
+
+- Given the config folder holds the user's files
+- When the user is asked to confirm an uninstall on a real terminal and types no
+- Then the uninstall is reported as cancelled
+- And the user is not told the answer was misunderstood
 - And the config folder still holds the user's files
 
 #### Update report
@@ -3687,6 +6689,38 @@ _update-08 - The update report offers nothing when the catalog has no newer vers
 - When the user checks for updates against that catalog
 - Then the report calls the runtime the catalog spells differently up to date
 - And the report offers no update for the four-component runtime that is ahead of the catalog
+
+##### update-check-prepares-no-python
+
+_update-09 - Checking for updates on a host with no usable Python prepares no Python_
+
+- Given a canonical release pip index fixture
+- And a host with no usable Python and a recording uv
+- And a registered wheel runtime older than the index with no recorded Python
+- When the user checks for updates against the pip index
+- Then the report offers the newer runtime and says it would prepare a managed Python
+- And the update check prepared no Python, as it says
+
+##### update-dry-run-prepares-no-python
+
+_update-10 - Previewing an update on a host with no usable Python prepares no Python_
+
+- Given a canonical release pip index fixture
+- And a host with no usable Python and a recording uv
+- And a registered wheel runtime older than the index with no recorded Python
+- When the user previews applying the update to that wheel runtime
+- Then the preview says a real install would prepare a managed Python
+- And the preview prepared no Python, as it says
+
+##### update-apply-keeps-a-grouped-family-runtime-on-its-recorded-stream
+
+_update-11 - Previewing an update of an earlier-stream runtime recorded with a family label keeps it on that stream_
+
+- Given a canonical release pip index fixture
+- And a host with no usable Python and a recording uv
+- And a registered wheel runtime of the earlier release stream with a grouped family
+- When the user previews applying the update to that wheel runtime
+- Then the preview resolves the canonical release pip index
 
 #### Working with GPU machines over a private network
 
@@ -3796,4 +6830,133 @@ _Not run on any platform in this run._
 _remote-15 - Serving again on an already-serving machine is refused with a working stop command_
 
 _Not run on any platform in this run._
+
+#### vLLM's tensorizer dependency must import before an install is reported usable
+
+##### vllm-tensorizer-upgraded-when-pin-cannot-import
+
+_vllm-tensorizer-01 - An unimportable tensorizer pin is upgraded and reported as a deliberate divergence_
+
+- Given a managed vLLM runtime whose pinned tensorizer cannot be imported
+- When the user installs the vLLM engine from that runtime
+- Then the install succeeds
+- And the user is told tensorizer was upgraded to 2.12.1
+- And the dependency check reports the tensorizer pin as an expected divergence
+- And tensorizer 2.12.1 is what the runtime now holds
+
+##### vllm-tensorizer-second-install-leaves-upgrade-alone
+
+_vllm-tensorizer-02 - Installing again keeps the upgraded tensorizer and does not reinstall vLLM_
+
+- Given a managed vLLM runtime whose pinned tensorizer cannot be imported
+- And the user has installed the vLLM engine from that runtime
+- When the user installs the vLLM engine from that runtime
+- Then the install succeeds
+- And the dependency check reports the tensorizer pin as an expected divergence
+- And tensorizer was upgraded only once and vLLM was not reinstalled
+
+##### vllm-tensorizer-warns-when-upgrade-does-not-help
+
+_vllm-tensorizer-03 - An upgrade that does not help only warns on a runtime this run did not install into_
+
+- Given a managed vLLM runtime whose tensorizer cannot be imported even after an upgrade
+- When the user installs the vLLM engine from that runtime
+- Then the install succeeds
+- And the install warns that tensorizer still cannot be imported and shows the KeyError
+
+##### vllm-tensorizer-coloured-traceback-still-upgraded
+
+_vllm-tensorizer-04 - A coloured traceback does not hide a broken tensorizer_
+
+- Given a managed vLLM runtime whose Python writes its tracebacks in colour
+- When the user installs the vLLM engine from that runtime
+- Then the install succeeds
+- And the user is told tensorizer was upgraded to 2.12.1
+- And tensorizer 2.12.1 is what the runtime now holds
+
+##### vllm-tensorizer-failed-upgrade-warns-on-existing-runtime
+
+_vllm-tensorizer-05 - A tensorizer that cannot be upgraded only warns on an existing runtime_
+
+- Given a managed vLLM runtime whose pinned tensorizer cannot be imported and cannot be upgraded
+- When the user installs the vLLM engine from that runtime
+- Then the install succeeds
+- And the install warns that tensorizer could not be upgraded
+
+##### vllm-tensorizer-failed-upgrade-refuses-reinstall
+
+_vllm-tensorizer-06 - A tensorizer that cannot be upgraded fails an install that reinstalls vLLM_
+
+- Given a managed vLLM runtime whose pinned tensorizer cannot be imported and cannot be upgraded
+- When the user reinstalls the vLLM engine from that runtime
+- Then the install is refused because tensorizer could not be upgraded
+
+##### vllm-tensorizer-probe-keeps-the-server-pythonpath
+
+_vllm-tensorizer-07 - The probe runs with the PYTHONPATH the server launches with_
+
+- Given a managed vLLM runtime that only imports with the server's PYTHONPATH
+- When the user installs the vLLM engine from that runtime
+- Then the install succeeds
+- And the user is told tensorizer was upgraded to 2.12.1
+- And tensorizer 2.12.1 is what the runtime now holds
+
+##### vllm-tensorizer-library-failure-is-left-alone
+
+_vllm-tensorizer-08 - A missing library below tensorizer does not trigger an upgrade_
+
+- Given a managed vLLM runtime whose import fails on a missing library below tensorizer
+- When the user installs the vLLM engine from that runtime
+- Then the install succeeds without changing tensorizer
+
+##### vllm-tensorizer-library-error-in-tensorizer-is-left-alone
+
+_vllm-tensorizer-09 - A missing-library error raised by tensorizer's own code does not trigger an upgrade_
+
+- Given a managed vLLM runtime whose tensorizer code raises a missing-library error
+- When the user installs the vLLM engine from that runtime
+- Then the install succeeds without changing tensorizer
+
+##### vllm-tensorizer-non-library-error-below-tensorizer-is-left-alone
+
+_vllm-tensorizer-10 - A non-library exception raised below tensorizer does not trigger an upgrade_
+
+- Given a managed vLLM runtime whose import raises a non-library error in torch below tensorizer
+- When the user installs the vLLM engine from that runtime
+- Then the install succeeds without changing tensorizer
+
+##### vllm-tensorizer-still-broken-after-reinstall-is-refused
+
+_vllm-tensorizer-11 - A reinstall whose tensorizer still cannot be imported says vLLM was installed_
+
+- Given a managed vLLM runtime whose tensorizer cannot be imported even after an upgrade
+- When the user reinstalls the vLLM engine from that runtime
+- Then the install is refused
+- And the refusal says the install ran and tensorizer still cannot be imported after the upgrade
+
+##### vllm-tensorizer-repair-clears-violation-and-keeps-upgrade
+
+_vllm-tensorizer-12 - Repairing a genuine violation beside the upgraded tensorizer keeps the upgrade_
+
+- Given a managed vLLM runtime with a genuine violation beside the upgraded tensorizer
+- When the user installs the vLLM engine from that runtime
+- Then the violation is cleared and tensorizer is upgraded again after vLLM was reinstalled
+
+##### vllm-tensorizer-advised-reinstall-clears-violation
+
+_vllm-tensorizer-13 - The advised reinstall clears a violation beside the upgraded tensorizer and keeps the upgrade_
+
+- Given a managed vLLM runtime whose violation beside the upgraded tensorizer only a reinstall clears
+- When the user installs the vLLM engine from that runtime
+- Then the install reports the violation and advises reinstalling vLLM
+- When the user runs the advised command
+- Then the advised reinstall cleared the violation and tensorizer was upgraded after it
+
+##### vllm-tensorizer-failed-upgrade-refuses-first-install
+
+_vllm-tensorizer-14 - A tensorizer that cannot be upgraded fails the first install of vLLM_
+
+- Given a managed runtime without vLLM whose pinned tensorizer cannot be imported and cannot be upgraded
+- When the user installs the vLLM engine from that runtime
+- Then the install is refused because tensorizer could not be upgraded
 
