@@ -2,9 +2,9 @@
 
 _Overwritten by the nightly workflow; do not edit by hand._
 
-- Run: [191](https://github.com/ROCm/rocm-cli/actions/runs/46115419629)
+- Run: [192](https://github.com/ROCm/rocm-cli/actions/runs/46232352686)
 - Commit: [`11b1995be95f`](https://github.com/ROCm/rocm-cli/commit/11b1995be95fad466fc7a8495cb933fd0aff7dbf)
-- Date: 2026-11-28 07:28 UTC
+- Date: 2026-11-29 07:21 UTC
 
 ## Release Readiness — ❌ NO-GO
 
@@ -13,11 +13,14 @@ Commits considered: since `v0.2.0`
 | Area | Evidence | Status |
 |---|---|:--:|
 | Build (Linux + Windows nightly) | nightly / windows-nightly jobs | ✅ |
-| E2E | 13 failure(s) across all platforms | ❌ |
+| E2E | 12 failure(s) across all platforms in the report (queue lanes missing, see below) | ❌ |
+
+⚠️ **The shared queue's GPU lanes are not in tonight's report** (no queue run on main finished in the last 24 hours (a run still going is not imported)). The E2E row above does not cover R9700, MI350P, W7900 or the queue's blocking lanes, and a queue that did not run is not a pass: the verdict is NO-GO.
 
 Failing gates:
-- E2E (13 failure(s))
+- E2E (12 failure(s))
 - E2E (lane report check: failure)
+- queue lanes absent: no queue run on main finished in the last 24 hours (a run still going is not imported)
 
 ### New Features (34)
 
@@ -227,36 +230,37 @@ _Unfiltered; see the narrative below for the issues judged relevant to end-user 
 
 ## Narrative (drafted by an LLM from public issue and commit text; not the verdict)
 
-> The summaries below cover the v0.2.0 changes. The Known Issues section lists only issues that would affect an end user.
+> The release adds Anthropic-compatible serving, wider Doctor reporting and a broader set of install and diagnostic options. The Anthropic-compatible `/v1/messages` endpoint (#883) now translates tool use (#986) and streaming requests (#987). The Doctor work covers a report on the Diagnose screen (#647), received-report counts (#751), the weekly trend (#775) and a note that report mail carries the sender's address (#758). The doctor skill now stops when the CLI predates the catalog contract (#641). Several additions concern installs and runtimes: install announcements and progress (#853), `--python-version` for ROCm 10 SDK installs (#989), a `pr-&lt;number&gt;` channel for a pull request's CI build (#1055), runtime provenance in list and examine (#1090) and `--json` for `rocm runtimes list` (#1098). A ROCm 10.2 discover row (#1109) and new default TheRock hosts (#1033) were also added. Diagnostics gained `--symptom-file`, `--engine`, per-match symptom attribution, exit-code descriptions (#1048, #1052, #1051, #1067), real GPU/backend support reporting (#678) and a Windows AMD driver version (#680). Other items are GGUF context and memory estimates (#826), recent throughput in the instance detail modal (#721), VRAM and power attribution for managed services (#1026), a quit confirmation while a model is serving (#595) and Windows in-process metrics (#715).
 > 
-> New Features: The release adds an Anthropic-compatible `/v1/messages` endpoint with tool-use and streaming translation (#883, #986, #987). Doctor reporting grows: the Diagnose screen offers a report (#647), the sender's address is disclosed (#758), received reports are counted from a mailbox export (#751), a weekly trend is shown (#775), and the doctor skill stops when the CLI predates the catalog contract (#641). Runtime and install tooling gains `--python-version` for ROCm 10 SDK installs (#989) and a ROCm 10.2 discover row (#1109). It also gains `pr-&lt;number&gt;` CI-build installs (#1055), install announcements and progress (#853), provenance in `list` and `examine` (#1090), `--json` for `rocm runtimes list` (#1098), and updated TheRock stable/nightly hosts (#1033). Diagnosis gains `--symptom-file` (#1048), `--engine` (#1052), per-match symptom contribution (#1051), and described exit codes (#1067). Hardware and telemetry changes include the AMD driver version on Windows (#680), in-process Windows GPU/memory metrics (#715), real GPU/backend support reporting (#678), APU memory-pool measurement (#1054), VRAM/power attribution to managed services (#1026), and shared node efficiency (#1017). Other additions cover a quit confirmation while a model is serving (#595), GGUF context and memory estimates (#826), serving throughput in the instance modal (#721), OOM guidance (#284), nicer progress output (#207), a caller-withheld endpoint key file (#1034), a service-reuse exemption from the no-GPU refusal (#703), and the nightly summary page (#655). The Python wheel is now built with publishing off (#1203).
+> Bug fixes are dominated by safety and robustness work.
+> - **Deletion and uninstall:** symlinked roots are unlinked instead of emptied (#562), protected roots are refused (#569), dry runs no longer create folders (#907), and ComfyUI reinstall replaces only its own code (#546).
+> - **State and config:** JSONL stores no longer lose records to concurrent writers (#738), service state and `config.json` writes are serialised (#1045, #1123), and a truncated `running.json` is recovered (#1061). An unreadable `config.json` is never replaced with defaults (#541).
+> - **Service lifecycle:** process identity is verified before a stop (#499), teardown escalates to SIGKILL (#1088), an unconfirmed stop is no longer reported as stopped (#799), and managed-serve crashes are logged and fail instead of exiting 0 (#854). A shared stop routine now serves rocm and rocmd (#960).
+> - **Security:** the endpoint key is required on every server route (#974, #1007), and model output can no longer rewrite the terminal (#983).
+> - **Windows:** the PATH wipe on a failed read is fixed (#691), and link opening, the installer's PATH undo and several printed commands are corrected (#733, #636, #677).
+> - **Install and runtime:** torch, vLLM and Lemonade pins and alignment were corrected (#630, #755, #855, #995, #1031, #1080, #1092), and `rocm update` no longer offers a downgrade (#566).
+> - **Reporting:** the release tag is reported instead of 0.1.0 (#818), fish is configured when it is not the login shell (#816), and the Lemonade context window is sized on integrated GPUs (#1186).
 > 
-> Bug Fixes: The fixes fall into several groups.
-> - **Service and process lifecycle:** identity checks before stopping a service (#499, #960), SIGKILL escalation on teardown (#1088), atomic locked state writes (#1045, #1123), recovery from a truncated `running.json` (#1061), and no unconfirmed stops reported as stopped (#799).
-> - **Install and uninstall safety:** symlinked roots (#562), protected-root refusal (#569), ComfyUI reinstall (#546), PATH handling (#636, #691), and unreadable `config.json` no longer replaced by defaults (#541).
-> - **Pins and alignment:** torch, vLLM, flash-attn and Lemonade pins and alignment behavior (#630, #755, #855, #995, #1031, #1080, #1087).
-> - **Platform correctness:** Windows, WSL, fish and os-release handling.
-> - **Security hardening:** endpoint key required on every route (#974, #1007).
-> - **Reliability and polish:** streaming errors, log tails, output sanitization, and many small UI and wording corrections.
-> 
-> Breaking Changes: none.
+> Breaking Changes: none in this range.
 > 
 > ## Known Issues
 > 
-> - #533: `install sdk` with a failing `bin/python` deletes the entire `--prefix`, even if it isn't rocm-owned (data loss).
-> - #537: `runtimes uninstall` deletes ComfyUI models, workflows and outputs stored inside the runtime without listing them (data loss).
-> - #539: `engines install lemonade --reinstall` removes the runtime before the new archive is extracted, so a failed extraction leaves no engine.
-> - #515: a corrupt `config.json` is silently overwritten with defaults when the managed Python is recorded.
-> - #536: accepting a detected chat endpoint in the dashboard overwrites an unreadable `config.toml`.
-> - #494: the runtime delete guard can be escaped via a symlink in the user's home.
-> - #1083: vLLM fails at startup on ROCm 10.1.0 (tensorizer `KeyError` under Python 3.14).
-> - #1132: vLLM crashes on gfx1151/WSL2 with a memory aperture violation on the ROCm 10.2 nightly.
-> - #1143: on WSL2 with ROCm SDK 10.2.0, `rocm serve` through Lemonade times out and fails.
-> - #1134: a fatal vLLM startup error takes 5–6 minutes to report and gives no cause.
+> - #1083: vLLM fails at startup on ROCm 10.1.0 with a tensorizer `KeyError` under Python 3.14, so the engine never starts.
+> - #1143: on WSL2 with ROCm SDK 10.2.0, pageable host/GPU copies are very slow, so a Lemonade `rocm serve` times out and fails.
+> - #1132: vLLM on gfx1151/WSL2 intermittently crashes while initialising the KV cache on the ROCm 10.2 nightly. It served every time with `--gpu-memory-utilization 0.3`.
+> - #1134: a fatal vLLM engine-core error during startup takes 5-6 minutes to report and gives no cause.
 > - #808: `rocm install sdk --version 10.1` searches the 7.x index and fails.
-> - #1133: `rocm chat --provider local` without `--model` reports no server running when a ready non-assistant server exists.
-> - #947: the startup update check can download uv and a managed Python and print its progress ahead of unrelated commands.
+> - #533: a failing `bin/python` makes the wheel install delete the whole `--prefix`, whether or not rocm owns it.
+> - #537: `rocm runtimes uninstall` deletes ComfyUI models, workflows and outputs stored inside the runtime without listing them.
+> - #539: `rocm engines install lemonade --reinstall` deletes `runtime/` before the new archive is extracted, so a failed extraction leaves no runtime.
+> - #494: the runtime delete guard can be escaped by a symlink inside the user's home.
+> - #515: a corrupt `config.json` is overwritten with defaults when the CLI records its managed Python.
+> - #536: accepting a detected chat endpoint in the dashboard overwrites an unreadable `config.toml` with defaults.
+> - #806: `rocm serve` ends on "not ready yet" after 45s with no load progress.
+> - #1129: registered models no longer serve through the direct route since the Lemonade 2026.44.1 pin. They go through the Lemonade router instead.
+> - #1133: `rocm chat --provider local` without `--model` says no server is running even when a ready non-assistant server exists.
+> - #947: the startup update check can download uv and a managed Python and print its progress ahead of an unrelated command.
 > 
 > ## Considerations for Next Release
 > 
-> The gate evidence shows two failing E2E gates: 13 E2E failures and a failed lane report check. The known-issues list includes several E2E lane problems (#1130, #1131, #1140, #1154–#1157, #1194), which may relate to these. Release managers may want to confirm that mapping. The feature set is large, and the Anthropic-compatible endpoint is new surface area. No breaking changes are listed. The user-facing known issues above are the main items to weigh. The deletion and overwrite issues (#533, #537, #539, #515, #536) concern data loss, and the ROCm 10.x and WSL2 serving problems (#1083, #1132, #1143) concern newer SDK paths.
+> The gate evidence shows 12 E2E failures, a failed E2E lane-report check, and no queue run on main finished in the last 24 hours. A run still going is not imported. The build was not skipped. No breaking changes are listed, but the fix bucket changes deletion, stop and state-handling behavior and the endpoint-key requirement, which may be worth confirming on both Linux and Windows. Of the known issues above, the vLLM and Lemonade startup failures on ROCm 10.1/10.2 and WSL2 (#1083, #1143, #1132, #1134) and the data-loss paths (#533, #537, #539) bear most directly on end users. Open E2E issues such as #1194, #1140 and #1154 may relate to the failing E2E gate, though the data does not link them to specific failures.
