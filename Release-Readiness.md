@@ -2,9 +2,9 @@
 
 _Overwritten by the nightly workflow; do not edit by hand._
 
-- Run: [197](https://github.com/ROCm/rocm-cli/actions/runs/47279418589)
-- Commit: [`9a9d72a8963e`](https://github.com/ROCm/rocm-cli/commit/9a9d72a8963e95d79bb84001efd57929c27613cf)
-- Date: 2026-12-04 07:28 UTC
+- Run: [198](https://github.com/ROCm/rocm-cli/actions/runs/47487573958)
+- Commit: [`72306d031f35`](https://github.com/ROCm/rocm-cli/commit/72306d031f356dd52639779e17e8c8f87df74f61)
+- Date: 2026-12-05 07:45 UTC
 
 ## Release Readiness — ❌ NO-GO
 
@@ -13,12 +13,12 @@ Commits considered: since `v0.2.0`
 | Area | Evidence | Status |
 |---|---|:--:|
 | Build (Linux + Windows nightly) | nightly / windows-nightly jobs | ✅ |
-| E2E | 5 failure(s) across all platforms in the report (queue lanes missing, see below) | ❌ |
+| E2E | 4 failure(s) across all platforms in the report (queue lanes missing, see below) | ❌ |
 
 ⚠️ **The shared queue's GPU lanes are not in tonight's report** (no queue run on main finished in the last 24 hours (a run still going is not imported)). The E2E row above does not cover R9700, MI350P, W7900 or the queue's blocking lanes, and a queue that did not run is not a pass: the verdict is NO-GO.
 
 Failing gates:
-- E2E (5 failure(s))
+- E2E (4 failure(s))
 - queue lanes absent: no queue run on main finished in the last 24 hours (a run still going is not imported)
 
 ### New Features (35)
@@ -195,7 +195,7 @@ Failing gates:
 
 _None._
 
-### Known Issues — raw list (38 open, `bug`-labeled)
+### Known Issues — raw list (37 open, `bug`-labeled)
 
 _Unfiltered; see the narrative below for the issues judged relevant to end-user experience._
 
@@ -228,7 +228,6 @@ _Unfiltered; see the narrative below for the issues judged relevant to end-user 
 - #971 Hardware panel shows disk and network throughput that the host collector never collects (👍 0)
 - #1083 vLLM fails at startup on ROCm 10.1.0: tensorizer KeyError under Python 3.14 (cp314 is the only published build) (👍 0)
 - #1132 vLLM on gfx1151/WSL2: ~98 GiB KV-cache fill faults with MEMORY\_APERTURE\_VIOLATION on ROCm 10.2 nightly (👍 0)
-- #1141 verify-commits pre-push hook checks release branches against origin/main (👍 0)
 - #1156 E2E: chat-06 and serve-53 send tools to an uncatalogued vLLM model that is launched without a tool-call parser (xfail EAI-7223) (👍 0)
 - #1194 E2E: serve-07 fails on main since #678 (backend device now rocm-stable) (👍 0)
 - #1248 dash: ROCm panel says "not detected" while an active runtime is listed beneath it (Windows) (👍 0)
@@ -240,24 +239,34 @@ _Unfiltered; see the narrative below for the issues judged relevant to end-user 
 
 ## Narrative (drafted by an LLM from public issue and commit text; not the verdict)
 
-> Since v0.2.0, new features focus on diagnostics, serving, and install tooling. The Doctor flow gained a report on the Diagnose screen (review first), received-report counting and a weekly trend. `rocm fix` gained `--symptom-file` and `--engine`, and it now says per match whether the symptom text contributed. Serving gained an Anthropic-compatible `/v1/messages` endpoint, including tool use and streaming. It also gained GGUF context and memory estimates, recent throughput in the instance detail modal, and VRAM and power attribution for managed services. Install and runtime work added `--python-version` for ROCm 10 SDK installs, a `pr-&lt;number&gt;` channel for CI builds, install progress and storage reporting, runtime provenance, and `rocm runtimes list --json`. Windows gained the AMD driver version with an old-driver flag, and in-process GPU and memory metrics. The chat tab now names the connected model, and quitting asks for confirmation while a model is still serving.
+> The release since v0.2.0 adds many user-facing capabilities. The Doctor workflow gains an in-TUI report with review-first sending, mailbox counting, a weekly trend, and `--symptom-file`, `--engine` and per-match symptom attribution. The Anthropic-compatible `/v1/messages` endpoint now handles basic requests, tool use and streaming. Install and runtime work includes announced install progress, `--python-version` for ROCm 10 SDK installs, a ROCm 10.2 discover row, `pr-&lt;number&gt;` CI-build channels, `--json` and runtime provenance in `rocm runtimes list` and `examine`, and a Python wheel build. Hardware and monitoring changes include the Windows AMD driver version, in-process Windows GPU/memory metrics, APU memory-pool measurement, VRAM and power attribution to managed services, serving throughput in the instance detail modal, GGUF context and memory estimates, and clearer GPU/backend support reporting. The dashboard also confirms before quitting while a model is serving, and the chat tab names the connected model.
 > 
-> Bug fixes are mostly about safety and robustness. Several protect user data: reinstalling ComfyUI replaces only its code, a symlinked root is unlinked rather than emptied, an unreadable `config.json` is never replaced by defaults, and protected roots are refused for runtime removal. Others make state handling concurrency-safe, with locked and atomic writes for the config and service state, recovery from a truncated `running.json`, and JSONL stores that no longer lose records. Service lifecycle is hardened: process identity is verified before a stop, teardown escalates to SIGKILL, managed-serve crashes now fail and are logged, and the endpoint key is required on every server route. Installer and runtime fixes cover PATH undo, fish configuration, release-tag version reporting, PEP 440 ordering, torch and vLLM pin alignment, and proxy support for downloads. Diagnostics and serving gained vLLM extension and memory-fault detection, GPU matching by PCI address, and integrated-GPU model and context sizing. There were also many TUI, Windows, and wording fixes.
+> Bug fixes cluster into several themes:
+> - **Safety and data protection.** Uninstall, reinstall and delete paths refuse protected roots and no longer follow symlinks. Reinstalling ComfyUI touches only its code. An unreadable `config.json` is no longer replaced with defaults. JSONL, service-state and config writes are made atomic or serialized. The Windows User PATH is no longer wiped on a failed read.
+> - **Service lifecycle.** Process identity is verified before a stop. Teardown escalates to SIGKILL. Stops are not reported unless confirmed. Managed-serve crashes are logged and fail instead of exiting 0. Ports are collision-safe.
+> - **Endpoint security.** The endpoint key is required on every server route.
+> - **Install and SDK alignment.** The fixes cover torch, torchvision, torchaudio, flash-attn and vLLM pins, version ordering, proxy support, and `--require-signatures` verification.
+> - **Hardware and platform reporting.** WSL, Windows and integrated-GPU detection, `os-release` parsing and fish shell configuration are corrected.
+> - **Output and TUI polish.** The changes cover chat timeouts, tool-output bounding, terminal-safe model output, Caps Lock shortcuts and progress display.
 > 
-> Breaking Changes: none in this range.
+> No breaking changes are listed.
 > 
 > ## Known Issues
 > 
-> - #533: a failing `bin/python` makes the SDK wheel install delete the whole `--prefix`, whether or not rocm owns it. This is data loss.
-> - #537: `runtimes uninstall` deletes ComfyUI models, workflows and outputs stored inside the runtime without listing them. This is data loss.
-> - #515 and #536: a corrupt or unreadable config is silently overwritten with defaults, when the CLI records its managed Python and when a chat endpoint is accepted in the dashboard.
-> - #494: a symlink inside the user's home can escape the runtime delete guard.
+> Only issues likely to affect a user's experience are listed:
 > - #1083: vLLM fails at startup on ROCm 10.1.0 because of a tensorizer `KeyError` under Python 3.14.
-> - #1132: vLLM on gfx1151/WSL2 can fault with `MEMORY_APERTURE_VIOLATION` while filling the KV cache on the ROCm 10.2 nightly.
-> - #808: `rocm install sdk --version 10.1` searches the wrong index and fails.
+> - #1132: vLLM on gfx1151/WSL2 can crash while filling a large KV cache on the ROCm 10.2 nightly.
 > - #1261: `rocm comfyui install` fails on a runtime that has vLLM, because uv finds no triton matching the pinned torch.
-> - #947: the startup update check can download uv and a managed Python and print progress ahead of an unrelated command.
+> - #533: a failing `bin/python` makes the wheel install delete the whole `--prefix`.
+> - #537: `runtimes uninstall` deletes ComfyUI models, workflows and outputs stored inside the runtime without listing them.
+> - #808: `rocm install sdk --version 10.1` searches the wrong index and fails.
+> - #806: `rocm serve` ends on "not ready yet" after 45 seconds with no load progress.
+> - #947: the startup update check can download uv and a managed Python, and print progress ahead of an unrelated command.
 > 
 > ## Considerations for Next Release
 > 
-> The E2E gate shows 5 failures. The known-issue list ties some of them to specific scenarios: serve-07 (#1194), and runtime-13, runtime-17 and runtime-33 (#1260). The queue lanes are absent, because no queue run on main finished in the last 24 hours, so hardware-lane results are not part of the evidence. The commit range has no breaking changes. A release manager should weigh the data-loss and config-overwrite issues (#533, #537, #515, #536), the vLLM startup and fault issues (#1083, #1132), and the SDK and ComfyUI install failures (#808, #1261) against the broad set of fixes in this range.
+> Two gates are failing:
+> - **E2E:** 4 failures are recorded. Open known issues point to the likely sources. #1260 reports runtime-13, runtime-17 and runtime-33 failing on the nightly channel since #1178, and #1194 reports serve-07 failing on main since #678.
+> - **Queue lanes:** no queue run on main finished in the last 24 hours, so there is no queue evidence for this window. A run still in progress is not imported.
+> 
+> The build was not skipped, and no breaking changes are listed. The release manager should also weigh the end-user known issues above. Several involve destructive behavior (#533, #537), vLLM startup and stability on newer ROCm builds (#1083, #1132), and ComfyUI install (#1261).
