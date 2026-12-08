@@ -2,9 +2,9 @@
 
 _Overwritten by the nightly workflow; do not edit by hand._
 
-- Run: [200](https://github.com/ROCm/rocm-cli/actions/runs/47762460462)
-- Commit: [`72306d031f35`](https://github.com/ROCm/rocm-cli/commit/72306d031f356dd52639779e17e8c8f87df74f61)
-- Date: 2026-12-07 07:23 UTC
+- Run: [201](https://github.com/ROCm/rocm-cli/actions/runs/48000159406)
+- Commit: [`21274b3adb2e`](https://github.com/ROCm/rocm-cli/commit/21274b3adb2e7e3a361ce6dc0b82dd909d11366b)
+- Date: 2026-12-08 07:20 UTC
 
 ## Release Readiness — ❌ NO-GO
 
@@ -13,10 +13,10 @@ Commits considered: since `v0.2.0`
 | Area | Evidence | Status |
 |---|---|:--:|
 | Build (Linux + Windows nightly) | nightly / windows-nightly jobs | ✅ |
-| E2E | 10 failure(s) across all platforms | ❌ |
+| E2E | 12 failure(s) across all platforms | ❌ |
 
 Failing gates:
-- E2E (10 failure(s))
+- E2E (12 failure(s))
 
 ### New Features (35)
 
@@ -192,7 +192,7 @@ Failing gates:
 
 _None._
 
-### Known Issues — raw list (37 open, `bug`-labeled)
+### Known Issues — raw list (38 open, `bug`-labeled)
 
 _Unfiltered; see the narrative below for the issues judged relevant to end-user experience._
 
@@ -217,7 +217,6 @@ _Unfiltered; see the narrative below for the issues judged relevant to end-user 
 - #560 uninstall: remove a directory symlink or junction root on Windows with remove\_dir (👍 0)
 - #575 e2e: a Given's command\_env is lost on a scenario's second rocm run (👍 0)
 - #805 Linux installer leaves fish unconfigured unless fish is the login shell (👍 0)
-- #806 rocm serve ends on "not ready yet" after 45s with no load progress (👍 0)
 - #807 rocm version reports 0.1.0 for every build, including main and tagged releases (👍 0)
 - #808 rocm install sdk --version 10.1 searches the 7.x index and fails (👍 0)
 - #947 The startup update check can download uv and a managed Python and print its progress ahead of an unrelated command (👍 0)
@@ -233,32 +232,39 @@ _Unfiltered; see the narrative below for the issues judged relevant to end-user 
 - #1256 test(e2e): serve-47 pins port 11436 after only probing it, so a concurrent bind fails the scenario (👍 0)
 - #1260 E2E nightly channel: runtime-13, runtime-17 and runtime-33 fail with "runtime Python executable is missing" since #1178 (👍 0)
 - #1261 rocm comfyui install fails on a runtime that has vLLM: uv finds no triton matching the pinned torch (comfyui-14, Instinct lanes) (👍 0)
+- #1279 Flaky test: uv::tests::an\_installed\_managed\_uv\_is\_found\_where\_the\_install\_puts\_it (👍 0)
+- #1280 rocmd supervise: an external kill of the supervisor leaves its engine child running (👍 0)
 
 ## Narrative (drafted by an LLM from public issue and commit text; not the verdict)
 
-> The v0.2.0 window adds Anthropic-compatible `/v1/messages` support (#883, #986, #987), a pr-&lt;number&gt; install channel (#1055), `--python-version` for ROCm 10 SDK installs (#989), and `--json` for `rocm runtimes list` (#1098). Doctor report tooling grows: a review-first report on the Diagnose screen (#647), a weekly trend with a sharp-rise flag (#775), `--symptom-file` (#1048), `--engine` (#1052), and per-match symptom attribution (#1051). Hardware and telemetry additions include in-process GPU/memory metrics on Windows (#715), the AMD driver version with old-driver flagging (#680), real GPU/backend support reporting (#678), APU pool measurement (#1054), and VRAM/power attribution to managed `rocm serve` services (#1026). Smaller additions: a quit confirmation while a model is serving (#595), throughput in the instance detail modal (#721), GGUF context and memory estimates (#826), install progress announcements (#853), the connected model's name in the chat tab (#1240), and runtime provenance in list and examine (#1090).
+> Since v0.2.0, new features include confirm-before-quit while a model is serving. Doctor reporting is richer: a report offer on the Diagnose screen, mailbox-export counts, a weekly trend, and a clearer sender-address notice. Windows gained an AMD driver version display with old-driver flags, in-process GPU/memory metrics, and more accurate GPU/backend support reporting. Serving and API work adds an Anthropic-compatible /v1/messages endpoint with tool-use and streaming translation, GGUF context and memory estimates, recent throughput in the instance detail modal, and VRAM and power attribution for managed services. Installs and diagnostics gained several options: `--python-version` for ROCm 10 SDK installs, a `pr-&lt;number&gt;` channel for CI builds, `--symptom-file` and `--engine`, `--json` for `rocm runtimes list`, runtime provenance display, a ROCm 10.2 discover row, and a chat-tab model name.
 > 
-> Bug fixes are numerous and cluster into several themes:
-> - **Service lifecycle and state safety:** process identity checks before stopping a managed service (#499), shared stop routines with Windows hardening (#960), SIGKILL escalation for Lemonade and vLLM teardown (#1088), atomic service-state writes under a lock (#1045), recovery from a truncated running.json (#1061), and serialised config.json read-modify-write (#1123).
-> - **Data and filesystem safety:** symlinked roots are unlinked rather than emptied (#562), ComfyUI reinstall touches only code (#546), protected roots are refused (#569), an unreadable config.json is never replaced with defaults (#541), and dry runs no longer create folders (#907).
-> - **Security:** the endpoint key is now required on every server route (#974, #1007), `--require-signatures` actually verifies (#550), and model output can no longer rewrite the terminal (#983).
-> - **Install and runtime handling:** torch and torchvision pins for the ROCm 10 SDK (#630, #1080, #995, #1031, #1210), vLLM extension load failure detection (#695, #1111), proxy variable support for downloads (#1214), and keeping the installed runtime until the reinstall is extracted (#1216).
-> - **Windows and WSL:** PATH handling (#636, #691, #710) and link opening (#733).
-> - **Serving and chat:** collision-safe ports (#243), a default 2-minute chat reply wait (#1021), and chatting with the served model rather than the first one listed (#1219).
+> Bug fixes are numerous and cluster into a few themes:
+> - **Safety of destructive operations:** safer handling of symlinked roots and protected roots, process-identity checks before stopping services, and ComfyUI reinstalls that no longer touch user files.
+> - **State and concurrency:** atomic or locked writes for service state, config, and JSONL stores, plus recovery from truncated records.
+> - **Windows:** PATH handling, link opening, and process teardown.
+> - **Install, SDK, and runtime pinning:** torch, flash-attn, Lemonade, and vLLM pins, and keeping the installed runtime until its replacement is extracted.
+> - **Server and security:** endpoint-key enforcement on every server route and bounded chat tool output.
+> - **Interface and diagnostics:** clearer CLI and TUI output, and more accurate diagnostics for GPU, vLLM, and WSL.
 > 
-> Breaking Changes: none in this window.
+> Breaking Changes: none in this range.
 > 
 > ## Known Issues
 > 
-> - #533: `install sdk` with a failing `bin/python` deletes the entire `--prefix` directory, whether or not rocm created it. This is a data-loss risk.
-> - #537: `runtimes uninstall` deletes ComfyUI models, workflows and outputs stored inside the runtime without listing them. This is a data-loss risk.
-> - #515 and #536: a corrupt `config.json` or `config.toml` is silently overwritten with defaults in specific flows (recording the managed Python, accepting a detected chat endpoint in the dashboard).
+> Issues that would plausibly affect an end user:
+> 
+> - #533: a failing `bin/python` makes the SDK wheel install delete the entire `--prefix`, a data-loss risk.
+> - #537: `runtimes uninstall` deletes ComfyUI models, workflows, and outputs stored inside the runtime without listing them.
+> - #494: the runtime delete guard can be escaped through a symlink in the user's home directory.
+> - #515 and #536: a corrupt config file is silently overwritten with defaults.
 > - #1083: vLLM fails at startup on ROCm 10.1.0 because of a tensorizer `KeyError` under Python 3.14.
-> - #1132: vLLM on gfx1151/WSL2 intermittently crashes on the ROCm 10.2 nightly during the KV-cache fill.
+> - #1132: vLLM crashes intermittently on gfx1151/WSL2 with ROCm 10.2 nightly during the KV-cache fill.
 > - #808: `rocm install sdk --version 10.1` searches the wrong index and fails.
-> - #1261: `rocm comfyui install` fails on a runtime that has vLLM on the Instinct lanes.
-> - #1260: runtimes report "runtime Python executable is missing" since #1178. The excerpt describes this only through E2E failures, so the end-user impact is unconfirmed.
+> - #1261: `rocm comfyui install` fails on a runtime that has vLLM on Instinct lanes.
+> - #1260: runtime scenarios fail with "runtime Python executable is missing" since #1178, which suggests a managed-runtime regression.
+> - #1280: killing the `rocmd supervise` process externally leaves its engine child running.
+> - #947: the startup update check can download uv and a managed Python and print progress ahead of an unrelated command.
 > 
 > ## Considerations for Next Release
 > 
-> The E2E gate shows 10 failures. The known issues connected to these failures are #1260 (runtime-13, runtime-17 and runtime-33 failing since #1178), #1261 (comfyui-14 on Instinct lanes), #1194 (serve-07 since #678), and #1156 (chat-06 and serve-53 on gfx942/gfx950). The JSON does not map each of the 10 failures to a specific issue. There are no breaking changes in the window. Several open issues describe data loss (#533, #537) or config overwrite (#515, #536). Others describe startup or install failures on newer ROCm 10.x stacks (#808, #1083, #1132, #1261). A release manager may want to weigh these alongside the E2E evidence.
+> The E2E gate shows 12 failures. Several known issues touch the same areas: the nightly-channel runtime scenarios (#1260), the Instinct ComfyUI install (#1261), and the serve-07 and chat-06/serve-53 failures (#1194, #1156). Their bodies point to specific causes, but this data does not map each of the 12 failures to an issue. The release contains many fixes and no breaking changes. The end-user-relevant open issues above include data-loss and install-path problems (#533, #537, #808), vLLM startup and crash failures (#1083, #1132), and a managed-runtime regression (#1260), so the release manager should weigh these together with the E2E evidence.
