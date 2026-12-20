@@ -2,9 +2,9 @@
 
 _Overwritten by the nightly workflow; do not edit by hand._
 
-- Run: [212](https://github.com/ROCm/rocm-cli/actions/runs/50452639335)
+- Run: [213](https://github.com/ROCm/rocm-cli/actions/runs/50589545834)
 - Commit: [`2ec3cdec8f90`](https://github.com/ROCm/rocm-cli/commit/2ec3cdec8f90f7b8d84ade63a0521f8239ef754b)
-- Date: 2026-12-19 07:57 UTC
+- Date: 2026-12-20 07:44 UTC
 
 ## Release Readiness — ✅ GO
 
@@ -282,26 +282,29 @@ _Unfiltered; see the narrative below for the issues judged relevant to end-user 
 
 ## Narrative (drafted by an LLM from public issue and commit text; not the verdict)
 
-> New Features: This release adds a large set of user-facing capabilities. Serving gains an Anthropic-compatible `/v1/messages` endpoint with tool-use and streaming translation (#883, #986, #987). There are also confirmations before quitting or stopping a running server (#595, #1303), instance throughput and VRAM/power attribution (#721, #1026), and GGUF context and memory estimates (#826). Doctor and diagnose improve with a Doctor report on the Diagnose screen (#647), `--symptom-file`, `--engine` and per-match symptom attribution (#1048, #1052, #1051), a scriptable readiness check (#1394), and short-by-default output with `--verbose` (#1334). Runtime handling adds `--python-version` for ROCm 10 SDK installs (#989), `--json` and provenance in runtime listings (#1098, #1090), `pr-&lt;number&gt;` CI-build channels (#1055), a ROCm 10.2 discover row (#1109), and recognition of distribution-packaged SDKs (#1374). Hardware reporting covers the Windows AMD driver version and in-process metrics (#680, #715), real GPU/backend support (#678), APU memory sizing (#1054, #1201), and mixed AMD/NVIDIA CUDA device lists (#1309).
+> New Features: This release adds a wide set of capabilities. Doctor and diagnostics gain report offers on the Diagnose screen, mailbox report counts, a weekly trend, `--symptom-file`, `--engine`, per-match symptom attribution, described exit codes, a short default result with `--verbose`, and a scriptable readiness check. Hardware reporting gains the Windows AMD driver version with old-driver flags, in-process Windows GPU/memory metrics, real GPU/backend support, APU memory sizing (GTT aperture, SVM mapping failures), mixed AMD/NVIDIA CUDA device lists, and recognition of distribution-packaged ROCm SDKs. Serving gains an Anthropic-compatible `/v1/messages` endpoint with tool-use and streaming translation, GGUF context and memory estimates, recent throughput in the instance detail modal, VRAM and power attribution to managed services, and backend ROCm version naming. Installs gain progress and completion banners, `--python-version` for ROCm 10 SDK installs, `pr-&lt;number&gt;` CI-build channels, a ROCm 10.2 discover row, flash-attn smoke tests, and runtime provenance with `rocm runtimes list --json`. Confirmation prompts now appear before quitting or stopping a serving model. Several contributor-tooling changes are also included.
 > 
-> Bug Fixes: Fixes cluster around:
-> - **Safety of removal and state files:** symlinked or junction roots are unlinked rather than emptied (#562, #1421), protected roots are refused (#569), config, JSONL, service-state and manifest writes are atomic or locked (#541, #1123, #738, #1045, #1396), and Windows PATH wiping on a failed read is prevented (#691).
-> - **Service lifecycle and security:** process identity is verified before stop, with escalation to SIGKILL (#499, #960, #1088), every server route requires the endpoint key (#974, #1007), and managed-serve crashes no longer exit 0 (#854).
-> - **Install and alignment:** torch, torchvision, flash-attn and uv pinning (#630, #755, #1080, #1432), dry-run accuracy (#906, #954, #1268), and proxy support (#1214).
-> - **Serving and chat:** readiness detection, vLLM failure recognition and chat model selection (#1181, #1366, #1111, #1219).
-> - **Terminal, TUI and JSON output polish:** for example the update check no longer pollutes `--json` (#1372).
+> Bug Fixes: The fixes fall into a few groups.
+> - **Safety and data integrity:** Safer uninstall and removal (symlink and junction roots, protected roots, install-record paths, ComfyUI user files), atomic and locked writes for config, service state, manifests and JSONL stores, and refusal to overwrite an unreadable config.
+> - **Service lifecycle:** Process identity checks, SIGKILL escalation, tree-kill hardening on Windows, and no false "stopped" reports.
+> - **Security:** The endpoint key is now required on every server route.
+> - **Install and serving:** Many ROCm 10 SDK pinning and torch/triton/vLLM alignment fixes, plus better dry-run behavior.
+> - **Detection and diagnostics:** More accurate GPU, APU and WSL detection, and routing of diagnostic ranking.
+> - **Terminal UI and output:** Fixes to the dashboard, chat, progress and prompts, and clearer messages.
+> - **Network:** Proxy variable support and bounded subprocess output handling.
 > 
 > Breaking Changes: None in this range.
 > 
-> Known Issues
+> ## Known Issues
 > 
-> - #808: `rocm install sdk --version 10.1` searches the 7.x index and fails, which blocks that install path.
+> - #808: `rocm install sdk --version 10.1` searches the wrong index and fails.
 > - #1343: `rocm serve` fails to load GGUFs that need a newer llama.cpp than the pinned Lemonade backend, for example the Qwen4 pre-tokenizer.
-> - #537: `rocm runtimes uninstall` deletes ComfyUI models, workflows and outputs stored inside the runtime without listing them, which risks user data loss.
-> - #536: accepting a detected chat endpoint in the dashboard overwrites an unreadable `config.toml` with defaults.
-> - #494: the runtime delete guard can be escaped by a symlink inside the user's home.
-> - #1429: some install subprocess waits have no deadline, so a hung tool can hold the command forever.
-> - #1441: `rocm update` on a ROCm 10 runtime can let `uv` download its own Python when the machine has none.
-> - #1248: the dashboard ROCm panel says "not detected" while an active runtime is listed (Windows).
+> - #537: `rocm runtimes uninstall` deletes ComfyUI models, workflows and outputs stored in the runtime without listing them (data loss).
+> - #1441: `rocm update` on a ROCm 10 runtime can let uv download a Python when the machine has none.
+> - #1429: Some subprocess waits in the runtime and ComfyUI installs have no deadline, so a hung tool can hold the command forever.
+> - #536: Accepting a detected chat endpoint in the dashboard overwrites an unreadable `config.toml` with defaults.
+> - #1430: `rocm comfyui stop` can kill a reused process id without checking it is still ComfyUI.
 > 
-> Considerations for Next Release: No gates are recorded as failing, E2E failures total 0, and the build was not skipped. The queue-related fields are null, so no queue evidence is reported. The feature and fix buckets are large, which widens the surface to review since v0.2.0. No breaking changes are listed. The end-user-relevant known issues above include one install-path failure (#808), one model-loading failure (#1343), and data-loss or config-overwrite risks (#537, #536, #494). #1429 and #1441 are install and update behavior concerns.
+> ## Considerations for Next Release
+> 
+> No gates are failing, E2E failures total 0, and the build was not skipped. No queue discrepancies were reported. There are no breaking changes since v0.2.0. A release manager should weigh the breadth of the change set (about 45 features and many fixes, several touching install, service lifecycle and security routes). They should also weigh the end-user-relevant known issues above: the ROCm 10.1 SDK install failure, the GGUF load failure on newer models, ComfyUI data loss on runtime uninstall, and the missing install deadlines.
