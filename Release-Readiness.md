@@ -2,9 +2,9 @@
 
 _Overwritten by the nightly workflow; do not edit by hand._
 
-- Run: [215](https://github.com/ROCm/rocm-cli/actions/runs/50987743289)
-- Commit: [`dc6b1ed348aa`](https://github.com/ROCm/rocm-cli/commit/dc6b1ed348aad210308c6dd591c27d55768252cb)
-- Date: 2026-12-22 08:05 UTC
+- Run: [216](https://github.com/ROCm/rocm-cli/actions/runs/51263110689)
+- Commit: [`132da32c4bcc`](https://github.com/ROCm/rocm-cli/commit/132da32c4bccdad6dc3ffbc6464d91f33dbb8623)
+- Date: 2026-12-23 07:55 UTC
 
 ## Release Readiness — ❌ NO-GO
 
@@ -13,12 +13,14 @@ Commits considered: since `v0.2.0`
 | Area | Evidence | Status |
 |---|---|:--:|
 | Build (Linux + Windows nightly) | nightly / windows-nightly jobs | ✅ |
-| E2E | 1 failure(s) across all platforms | ❌ |
+| E2E | 0 failure(s) across all platforms in the report (queue lanes missing, see below) | ✅ |
+
+⚠️ **The shared queue's GPU lanes are not in tonight's report** (no queue run on main finished in the last 24 hours (a run still going is not imported)). The E2E row above does not cover R9700, MI350P, W7900 or the queue's blocking lanes, and a queue that did not run is not a pass: the verdict is NO-GO.
 
 Failing gates:
-- E2E (1 failure(s))
+- queue lanes absent: no queue run on main finished in the last 24 hours (a run still going is not imported)
 
-### New Features (48)
+### New Features (50)
 
 - confirm before quitting while a model is still serving (#595)
 - offer a Doctor report on the Diagnose screen, review first (#647)
@@ -68,8 +70,10 @@ Failing gates:
 - recognise a distribution-packaged ROCm SDK (ROCMAI-1362) (#1374)
 - end on a next step, plain words for WSL driver (ROCMAI-775) (#1367)
 - let a script test whether a machine is ready (ROCMAI-776) (#1394)
+- end sdk install with a short summary, details behind --verbose (ROCMAI-780) (#1353)
+- note in the service log how and why a managed engine ended (#1439)
 
-### Bug Fixes (172)
+### Bug Fixes (177)
 
 - serialize concurrent managed-uv bootstraps (#609)
 - unlink a symlinked root instead of emptying its target (#562)
@@ -243,12 +247,17 @@ Failing gates:
 - leave an entry behind a planned link in place and say so (#1305)
 - say when the Linux fact probes timed out or came back short (#1440)
 - say which install step failed and name ROCm 10 and newer in words (#1412)
+- publish a session record through the shared atomic writer (#1403)
+- say when the Windows and WSL fact probes timed out or came back short (#1462)
+- list the install files and say what the signature check verified (ROCMAI-787) (#1466)
+- say what to do when a proxy that re-signs HTTPS breaks the package lookups (#1463)
+- stop the Updates tile waiting forever on a hung update check (#1422)
 
 ### Breaking Changes (0)
 
 _None._
 
-### Known Issues — raw list (36 open, `bug`-labeled)
+### Known Issues — raw list (34 open, `bug`-labeled)
 
 _Unfiltered; see the narrative below for the issues judged relevant to end-user experience._
 
@@ -261,7 +270,6 @@ _Unfiltered; see the narrative below for the issues judged relevant to end-user 
 - #537 runtimes uninstall: deletes ComfyUI models, workflows and outputs stored inside the runtime without listing them (👍 0)
 - #538 comfyui: install --reinstall never fetches a newer ComfyUI once an archive is cached (👍 0)
 - #547 comfyui: stop and the reinstall guard trust a bare PID (👍 0)
-- #551 Windows: a --prefix ending in a space stores an install\_root and pip\_cache\_dir that disagree (👍 0)
 - #575 e2e: a Given's command\_env is lost on a scenario's second rocm run (👍 0)
 - #808 rocm install sdk --version 10.1 searches the 7.x index and fails (👍 0)
 - #969 dashboard: bench-run overlay starts rocm bench load without approval and opens no job console (👍 0)
@@ -276,11 +284,8 @@ _Unfiltered; see the narrative below for the issues judged relevant to end-user 
 - #1314 uninstall: an entry behind a linked folder is matched by spelling, so some holders and spellings are missed (👍 0)
 - #1343 rocm serve fails to load GGUFs that need a newer llama.cpp than the pinned Lemonade backend (qwen4 pre-tokenizer) (👍 0)
 - #1345 e2e: the MI325X queue lane fails a different vLLM serve or chat scenario from run to run on heads that contain the install fix (👍 0)
-- #1360 E2E: serve-01 and serve-02 serve a short name on vLLM with no managed runtime and fail on every lane (xfail EAI-7219) (👍 0)
 - #1419 e2e queue lane: vLLM serve scenarios fail with Address already in use on the serve port (👍 0)
-- #1420 e2e queue lane: served engine is gone right after it reports ready (👍 0)
 - #1429 install: some subprocess waits in the runtime and ComfyUI installs have no deadline (👍 0)
-- #1430 comfyui stop: the saved process id is killed without checking it is still the process rocm started (👍 0)
 - #1433 dash daemon: lemonade\_never\_seen\_absent\_external\_endpoint\_is\_quiet failed in the pre-push hook but passes alone (👍 0)
 - #1441 rocm update lets uv download a Python on a ROCm 10 runtime when the machine has none (👍 0)
 - #1448 runtimes uninstall and storage remove-old-installs report a symlinked runtime folder as removed while its contents stay (👍 0)
@@ -288,34 +293,34 @@ _Unfiltered; see the narrative below for the issues judged relevant to end-user 
 - #1453 examine: a failed wait of a fact probe does not say why (👍 0)
 - #1456 Flaky test: gguf\_source a\_repository\_read\_that\_runs\_out\_of\_budget\_stops\_requesting fails under load (👍 0)
 - #1465 diagnose --distro: a cut-short WSL distribution list can send the user to a healthy distribution (👍 0)
+- #1472 rocmd loads service records without normalizing their paths for the host, unlike the CLI (👍 0)
+- #1473 \[Issue\]: rocm examine reports an unknown ROCm Core SDK version with the TheRock directory layout (👍 0)
 
 ## Narrative (drafted by an LLM from public issue and commit text; not the verdict)
 
-> The release-readiness narrative below is prose only, as the task specifies.
+> The release since v0.2.0 adds many features, grouped here by theme.
 > 
-> Since v0.2.0 the release adds many features. Serving and chat gain an Anthropic-compatible `/v1/messages` endpoint (#883, #986, #987), a confirmation before quitting or stopping a running server (#595, #1303), recent throughput in the instance detail modal (#721), GGUF context and memory estimates (#826), and a chat tab that names the connected model (#1240). Doctor and diagnose gain report offers, weekly trends, and a `--symptom-file` option (#647, #775, #1048). They also gain `--engine`, a `--verbose` full report, and a script-friendly readiness check (#1052, #1334, #1394). Hardware and runtime reporting gains the Windows AMD driver version (#680) and in-process Windows GPU metrics (#715). It also gains APU memory sizing (#1054, #1201), runtime provenance (#1090), and `rocm runtimes list --json` (#1098). Install and SDK flows gain `--python-version` for ROCm 10 (#989), the `pr-&lt;number&gt;` channel (#1055), install progress (#853), and a flash-attn smoke test (#1324). The release also adds the nightly readiness wiki page itself (#655).
+> **New Features.** Serving and the model API gain an Anthropic-compatible `/v1/messages` endpoint, with tool-use and streaming translation (#883, #986, #987). Context size and memory can be estimated for a GGUF model (#826), and the service log now notes how and why a managed engine ended (#1439). Installation gains install progress and announcements (#853), a `--python-version` option for ROCm 10 SDK installs (#989), installing a pull request's CI build via the `pr-&lt;number&gt;` channel (#1055), a smoke test of the flash-attn wheel (#1324), and a short result by default with `--verbose` for the full report (#1334, #1353). Hardware reporting covers AMD driver versions and old-driver flags on Windows (#680), in-process GPU and memory metrics on Windows (#715), real GPU/backend support reporting (#678), and APU memory sizing and measurement (#1054, #1201). It also covers distribution-packaged SDK recognition (#1374), a CUDA device list on mixed AMD/NVIDIA machines (#1309), and runtime provenance and `--json` in runtime listings (#1090, #1098). Diagnose and the Doctor flow add `--symptom-file`, `--engine` and per-match symptom attribution (#1048, #1052, #1051), a scripted readiness check (#1394), documented exit codes (#1067), and Doctor report review, counting and trend features (#647, #751, #758, #775). The dashboard and chat gain a quit confirmation while serving (#595), confirmation before stopping or restarting a server (#1303), serving throughput in the instance modal (#721), and the connected model shown in the chat tab (#1240). Other additions are contributor tooling and the nightly summary (#655, #1322).
 > 
-> The bug-fix bucket is large and clusters into a few themes:
-> - **Safety of destructive operations:** symlinked roots are unlinked instead of emptied (#562, #1421). Reinstall keeps user files (#546, #1216). Protected roots are refused (#569). Process identity is verified before a service is stopped (#499, #960). Config is never replaced by defaults when unreadable (#541).
-> - **State and concurrency:** JSONL, config, service state and runtime manifests are written atomically or under locks (#738, #1045, #1123, #1396).
-> - **Serving reliability:** managed-serve crashes now fail instead of exiting 0 (#854), dead engines are detected sooner (#1366), and the endpoint key is required on every route (#974, #1007).
-> - **Install and backend alignment:** torch, triton, vLLM and flash-attn pins are corrected (#630, #755, #1080, #1329).
-> - **Windows, WSL and platform detection:** PATH handling, link opening, GPU identification and WSL CPU/GPU reporting are fixed (#691, #733, #870, #1405).
-> - **Messages and exit codes:** clearer errors and exit codes, including usage errors for an unknown `--channel` (#1406).
+> **Bug Fixes.** Fixes fall into several groups:
+> - **Process and service lifecycle:** more reliable stopping, identity checks, and crash and readiness handling for managed services (#499, #960, #1088, #1039, #1366, #854).
+> - **State and file safety:** atomic and locked writes for config, manifests, service state and session records, and guards against deleting through symlinks or protected roots (#541, #1123, #1045, #1396, #562, #569, #1421, #1398).
+> - **Install and runtime pinning:** torch, vLLM, uv, Lemonade and flash-attn alignment and pinning, plus dry-run accuracy (#630, #755, #1080, #1432, #855, #906, #1268).
+> - **Windows and WSL:** PATH handling, link opening, probe timeouts and ADLX handling (#691, #710, #733, #1020, #1462).
+> - **Diagnostics and GPU identification:** more accurate ranking and device identification (#521, #1037, #1196, #1311).
+> - **Security and API:** the endpoint key is now required on every server route (#974, #1007).
+> - **Dashboard and CLI output:** many terminal, dashboard and wording fixes, including `--json` parsing with the update check (#1372).
 > 
-> Breaking changes: none in this range.
+> **Breaking Changes.** None are listed.
 > 
-> ## Known Issues
+> **Known Issues**
 > 
-> - **#537:** `rocm runtimes uninstall` deletes ComfyUI models, workflows and outputs stored inside the runtime, without listing them. This is a data-loss risk.
-> - **#1448:** `rocm runtimes uninstall` and `rocm storage remove-old-installs` report a symlinked runtime folder as removed while its contents stay. This is a misleading result for a destructive operation.
-> - **#494:** the runtime delete guard can be bypassed through a symlink inside the user's home. This is a deletion-safety gap.
-> - **#536:** accepting a detected chat endpoint in the dashboard overwrites an unreadable `config.toml` with defaults. This is config loss.
-> - **#808:** `rocm install sdk --version 10.1` searches the 7.x index and fails. This is a broken install path.
-> - **#1343:** `rocm serve` fails to load GGUFs that need a newer llama.cpp than the pinned Lemonade backend, for example the Qwen4 pre-tokenizer. The model cannot be served.
-> - **#547, #1430:** `rocm comfyui stop` trusts a bare PID, which could end an unrelated process.
-> - **#1429:** some runtime and ComfyUI install subprocess waits have no deadline, so a hung tool can block the command with no output.
+> - #808: `rocm install sdk --version 10.1` searches the 7.x index and fails, which blocks that install path.
+> - #1343: `rocm serve` fails to load GGUFs that need a newer llama.cpp than the pinned Lemonade backend, for example the qwen4 pre-tokenizer.
+> - #537: `runtimes uninstall` deletes ComfyUI models, workflows and outputs stored inside the runtime without listing them, which risks data loss.
+> - #1441: `rocm update` on a ROCm 10 runtime can let uv download its own Python when the machine has none.
+> - #536: accepting a detected chat endpoint in the dashboard overwrites an unreadable `config.toml` with defaults.
+> - #1448: `runtimes uninstall` and `storage remove-old-installs` report a symlinked runtime folder as removed while its contents stay.
+> - #494: the delete guard can be escaped by a symlink inside the user's home.
 > 
-> ## Considerations for Next Release
-> 
-> The mechanical gates show one failing gate: E2E, with 1 failure. The build was not skipped. No queue information is available, since both queue fields are null. The commit range has no breaking changes, but it contains many changes to destructive paths (uninstall, reinstall, stop, config and state writes). A release manager may want to weigh these together with the open end-user issues above, especially the uninstall and data-loss reports (#537, #1448, #494), the SDK 10.1 install failure (#808), and the GGUF serving failure (#1343). The other open issues in the list read as CI, test or internal-tooling concerns, or as non-blocking polish, and are omitted.
+> **Considerations for Next Release.** One gate shows evidence of absence: no queue run on main finished in the last 24 hours, so queue lanes have no results to import. E2E failures total 0 and the build was not skipped. Two known issues cover the queue lane (#1345, #1419) but are CI-only. There are no breaking changes. The feature and fix volume is large, with substantial changes to install pinning, service lifecycle and file-write paths, plus new Anthropic endpoint and Windows metrics code. The end-user known issues above are install, data-loss and serving-compatibility items that a release manager may want to weigh, notably #808, #1343 and #537.
