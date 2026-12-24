@@ -2,9 +2,9 @@
 
 _Overwritten by the nightly workflow; do not edit by hand._
 
-- Run: [216](https://github.com/ROCm/rocm-cli/actions/runs/51263110689)
-- Commit: [`132da32c4bcc`](https://github.com/ROCm/rocm-cli/commit/132da32c4bccdad6dc3ffbc6464d91f33dbb8623)
-- Date: 2026-12-23 07:55 UTC
+- Run: [217](https://github.com/ROCm/rocm-cli/actions/runs/51524123472)
+- Commit: [`9727c888192d`](https://github.com/ROCm/rocm-cli/commit/9727c888192d5960c21284ef8009df3854955bb5)
+- Date: 2026-12-24 07:25 UTC
 
 ## Release Readiness — ❌ NO-GO
 
@@ -73,7 +73,7 @@ Failing gates:
 - end sdk install with a short summary, details behind --verbose (ROCMAI-780) (#1353)
 - note in the service log how and why a managed engine ended (#1439)
 
-### Bug Fixes (177)
+### Bug Fixes (182)
 
 - serialize concurrent managed-uv bootstraps (#609)
 - unlink a symlinked root instead of emptying its target (#562)
@@ -252,6 +252,11 @@ Failing gates:
 - list the install files and say what the signature check verified (ROCMAI-787) (#1466)
 - say what to do when a proxy that re-signs HTTPS breaks the package lookups (#1463)
 - stop the Updates tile waiting forever on a hung update check (#1422)
+- say when the rpm package query timed out (ROCMAI-2041) (#1478)
+- finish the proxy certificate guidance from #1463 (#1485)
+- drop the notice that pointed users at their own uv cache (ROCMAI-786) (#1476)
+- say when the group list, the kernel build line and the runtime package query did not answer (ROCMAI-2042) (#1486)
+- bound the uv metadata lookup when a descendant holds its pipes (#1491)
 
 ### Breaking Changes (0)
 
@@ -298,29 +303,21 @@ _Unfiltered; see the narrative below for the issues judged relevant to end-user 
 
 ## Narrative (drafted by an LLM from public issue and commit text; not the verdict)
 
-> The release since v0.2.0 adds many features, grouped here by theme.
+> Since v0.2.0 the CLI gained a lot of Doctor, serving and install functionality. Doctor reporting and diagnosis now has a Diagnose-screen report offered for review first, a weekly report trend, `--symptom-file`, `--engine`, and per-match symptom attribution. Quit and stop prompts now confirm before ending a model that is still serving. The Anthropic-compatible `/v1/messages` endpoint arrived with tool-use and streaming translation. Install and runtime tooling grew `--python-version` for ROCm 10 SDK installs, a `pr-&lt;number&gt;` channel, install progress, and a ROCm 10.2 discover row. Platform and hardware reporting now includes the AMD driver version on Windows, in-process Windows metrics, APU memory sizing and measurement, backend and GPU support reporting, ROCm backend versions for servers, and `--json` for `rocm runtimes list`. CLI output is more concise by default, with details behind `--verbose`, and there is a script-friendly readiness check.
 > 
-> **New Features.** Serving and the model API gain an Anthropic-compatible `/v1/messages` endpoint, with tool-use and streaming translation (#883, #986, #987). Context size and memory can be estimated for a GGUF model (#826), and the service log now notes how and why a managed engine ended (#1439). Installation gains install progress and announcements (#853), a `--python-version` option for ROCm 10 SDK installs (#989), installing a pull request's CI build via the `pr-&lt;number&gt;` channel (#1055), a smoke test of the flash-attn wheel (#1324), and a short result by default with `--verbose` for the full report (#1334, #1353). Hardware reporting covers AMD driver versions and old-driver flags on Windows (#680), in-process GPU and memory metrics on Windows (#715), real GPU/backend support reporting (#678), and APU memory sizing and measurement (#1054, #1201). It also covers distribution-packaged SDK recognition (#1374), a CUDA device list on mixed AMD/NVIDIA machines (#1309), and runtime provenance and `--json` in runtime listings (#1090, #1098). Diagnose and the Doctor flow add `--symptom-file`, `--engine` and per-match symptom attribution (#1048, #1052, #1051), a scripted readiness check (#1394), documented exit codes (#1067), and Doctor report review, counting and trend features (#647, #751, #758, #775). The dashboard and chat gain a quit confirmation while serving (#595), confirmation before stopping or restarting a server (#1303), serving throughput in the instance modal (#721), and the connected model shown in the chat tab (#1240). Other additions are contributor tooling and the nightly summary (#655, #1322).
+> Bug fixes mostly harden reliability, safety and diagnostics. Managed services now stop only after their process identity is verified and are torn down more firmly. Service state, config, session records, manifests and JSONL stores are written atomically or under locks, so concurrent writers no longer lose or corrupt them. Several destructive-path guards were tightened: symlinked roots are unlinked rather than emptied, protected roots are refused, and reinstalls keep user files. The endpoint key is now required on every server route. Installs and serving were improved around SDK torch, vLLM and flash-attn pinning, Lemonade backend handling, and APU memory. Many probes and messages now report timeouts and short answers rather than failing silently. Smaller fixes cover terminal and dashboard behavior, Windows and WSL handling, proxy and certificate guidance, and exit codes.
 > 
-> **Bug Fixes.** Fixes fall into several groups:
-> - **Process and service lifecycle:** more reliable stopping, identity checks, and crash and readiness handling for managed services (#499, #960, #1088, #1039, #1366, #854).
-> - **State and file safety:** atomic and locked writes for config, manifests, service state and session records, and guards against deleting through symlinks or protected roots (#541, #1123, #1045, #1396, #562, #569, #1421, #1398).
-> - **Install and runtime pinning:** torch, vLLM, uv, Lemonade and flash-attn alignment and pinning, plus dry-run accuracy (#630, #755, #1080, #1432, #855, #906, #1268).
-> - **Windows and WSL:** PATH handling, link opening, probe timeouts and ADLX handling (#691, #710, #733, #1020, #1462).
-> - **Diagnostics and GPU identification:** more accurate ranking and device identification (#521, #1037, #1196, #1311).
-> - **Security and API:** the endpoint key is now required on every server route (#974, #1007).
-> - **Dashboard and CLI output:** many terminal, dashboard and wording fixes, including `--json` parsing with the update check (#1372).
+> Breaking changes: none in this range.
 > 
-> **Breaking Changes.** None are listed.
-> 
-> **Known Issues**
+> ## Known Issues
 > 
 > - #808: `rocm install sdk --version 10.1` searches the 7.x index and fails, which blocks that install path.
 > - #1343: `rocm serve` fails to load GGUFs that need a newer llama.cpp than the pinned Lemonade backend, for example the qwen4 pre-tokenizer.
-> - #537: `runtimes uninstall` deletes ComfyUI models, workflows and outputs stored inside the runtime without listing them, which risks data loss.
-> - #1441: `rocm update` on a ROCm 10 runtime can let uv download its own Python when the machine has none.
+> - #537: `rocm runtimes uninstall` deletes ComfyUI models, workflows and outputs stored inside the runtime without listing them, which is data loss.
 > - #536: accepting a detected chat endpoint in the dashboard overwrites an unreadable `config.toml` with defaults.
-> - #1448: `runtimes uninstall` and `storage remove-old-installs` report a symlinked runtime folder as removed while its contents stay.
-> - #494: the delete guard can be escaped by a symlink inside the user's home.
+> - #1448: `rocm runtimes uninstall` and `rocm storage remove-old-installs` report a symlinked runtime folder as removed while its contents remain.
+> - #1441: `rocm update` can let uv download its own Python on a ROCm 10 runtime when the machine has none.
 > 
-> **Considerations for Next Release.** One gate shows evidence of absence: no queue run on main finished in the last 24 hours, so queue lanes have no results to import. E2E failures total 0 and the build was not skipped. Two known issues cover the queue lane (#1345, #1419) but are CI-only. There are no breaking changes. The feature and fix volume is large, with substantial changes to install pinning, service lifecycle and file-write paths, plus new Anthropic endpoint and Windows metrics code. The end-user known issues above are install, data-loss and serving-compatibility items that a release manager may want to weigh, notably #808, #1343 and #537.
+> ## Considerations for Next Release
+> 
+> The only failing gate is the queue lanes: no queue run on main finished in the last 24 hours, so there is no queue-lane evidence for this window. A run still going is not imported. End-to-end failures total 0 and the build was not skipped. There are no breaking changes. A release manager may want to weigh the six end-user-relevant known issues above, especially the data-loss and failed-install-path ones (#537 and #808), alongside the large volume of fixes and features since v0.2.0.
